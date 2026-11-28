@@ -1,5 +1,5 @@
 {
- "updated": 1795887424,
+ "updated": 1795909436,
  "sources": {
   "openai": {
    "name": "OpenAI",
@@ -5613,45 +5613,6 @@
    "brief": "OpenAI 摘录创作者、学者、无障碍倡导者及法律专家法庭意见，论述合理使用如何支持 AI 训练与创新。",
    "why": "反映 AI 训练版权争议走向，影响企业内容与数据合规预期。",
    "score": 6
-  },
-  {
-   "id": "https://aws.amazon.com/blogs/machine-learning/how-the-uk-amazon-quick-user-group-grew-in-2026/",
-   "source": "aws-ml",
-   "sourceName": "AWS 机器学习",
-   "title": "How the UK Amazon Quick User Group grew in 2026",
-   "link": "https://aws.amazon.com/blogs/machine-learning/how-the-uk-amazon-quick-user-group-grew-in-2026/",
-   "summary": "The UK Amazon Quick User Group's 2026 roundup: three quarterly meetups, 150+ attendees, and customer stories from Arriva, Carsa, and Propulse Lab on using agentic AI and Amazon Quick to turn data into faster decisions, higher satisfaction, and scalable growth.",
-   "ts": 1793305000,
-   "zh": "英国 Amazon Quick 用户组2026年回顾",
-   "brief": "英国 Amazon Quick 用户组2026年回顾：三场季度聚会、150+参会者，Arriva、Carsa、Propulse Lab 分享用智能体AI和 Quick 加速决策的案例。",
-   "why": "展示企业用智能体AI做数据分析的落地案例，可作培训素材。",
-   "score": 6
-  },
-  {
-   "id": "https://aws.amazon.com/blogs/machine-learning/building-intent-driven-ui-testing-with-amazon-nova-act/",
-   "source": "aws-ml",
-   "sourceName": "AWS 机器学习",
-   "title": "Building intent-driven UI testing with Amazon Nova Act",
-   "link": "https://aws.amazon.com/blogs/machine-learning/building-intent-driven-ui-testing-with-amazon-nova-act/",
-   "summary": "Epsilon's Agentic Platform team delivers UI testing as a managed, multi-tenant service built on Amazon Nova Act and Amazon Bedrock AgentCore Browser Tool. Tests are written in plain English and run on browsers managed by AWS, giving every product team resilient, intent-driven testing with zero per-team infrastructure overhead.",
-   "ts": 1793298027,
-   "zh": "用Amazon Nova Act构建意图驱动UI测试",
-   "brief": "Epsilon团队基于Nova Act与Bedrock AgentCore浏览器工具，用自然语言编写并运行UI测试。",
-   "why": "展示AI代理替代人工测试的落地方式，可作企业降本案例。",
-   "score": 7
-  },
-  {
-   "id": "https://aws.amazon.com/blogs/machine-learning/build-a-repeatable-php-to-java-migration-engine-with-kiro/",
-   "source": "aws-ml",
-   "sourceName": "AWS 机器学习",
-   "title": "Build a repeatable PHP-to-Java migration engine with Kiro",
-   "link": "https://aws.amazon.com/blogs/machine-learning/build-a-repeatable-php-to-java-migration-engine-with-kiro/",
-   "summary": "Turn a PHP-to-Java migration from a one-time leap of faith into a measurable, repeatable process with Kiro. This post walks through a reusable engine: a mechanical discovery scanner and an eight-phase, parity-first workflow that treats the original PHP application as the specification and verifies the Java port with a parity harness.",
-   "ts": 1793297657,
-   "zh": "用Kiro打造可复用的PHP转Java迁移引擎",
-   "brief": "介绍基于Kiro的八阶段迁移流程，以原PHP应用为规范并验证结果。",
-   "why": "老系统迁移是中小企业常见痛点，可讲AI改造存量系统。",
-   "score": 7
   }
  ]
 }
