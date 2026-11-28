@@ -1,5 +1,5 @@
 {
- "updated": 1795852642,
+ "updated": 1795887424,
  "sources": {
   "openai": {
    "name": "OpenAI",
@@ -5652,97 +5652,6 @@
    "brief": "介绍基于Kiro的八阶段迁移流程，以原PHP应用为规范并验证结果。",
    "why": "老系统迁移是中小企业常见痛点，可讲AI改造存量系统。",
    "score": 7
-  },
-  {
-   "id": "https://openai.com/index/updated-model-spec",
-   "source": "openai",
-   "sourceName": "OpenAI",
-   "title": "An updated Model Spec for more capable and beneficial AI",
-   "link": "https://openai.com/index/updated-model-spec",
-   "summary": "OpenAI’s updated Model Spec outlines five core values to guide more capable AI toward sound judgment, human agency, and faithfulness to human intent.",
-   "ts": 1793293200,
-   "zh": "OpenAI发布更新版模型规范",
-   "brief": "新版Model Spec提出五项核心价值，引导AI具备判断力并忠于人类意图。",
-   "why": "AI行为准则影响企业使用边界，可讲合规与治理。",
-   "score": 6
-  },
-  {
-   "id": "https://aws.amazon.com/blogs/machine-learning/lend-and-borrow-resources-across-teams-with-aws-batchs-quota-management-for-sagemaker-training-jobs/",
-   "source": "aws-ml",
-   "sourceName": "AWS 机器学习",
-   "title": "Lend and borrow resources across teams with AWS Batch’s quota management for SageMaker Training jobs",
-   "link": "https://aws.amazon.com/blogs/machine-learning/lend-and-borrow-resources-across-teams-with-aws-batchs-quota-management-for-sagemaker-training-jobs/",
-   "summary": "AWS Batch quota management is a new scheduling capability you can use to divide GPU capacity into quota shares per team or project, automatically lend idle capacity across shares, and use preemption to run your highest-priority SageMaker Training jobs first, all without manual coordination.",
-   "ts": 1793293137,
-   "zh": "AWS Batch配额管理共享SageMaker训练GPU",
-   "brief": "新调度能力可按团队划分GPU配额、自动借出闲置算力并优先运行高优任务。",
-   "why": "GPU成本分摊与共享，适合讲AI算力降本。",
-   "score": 6
-  },
-  {
-   "id": "https://aws.amazon.com/blogs/machine-learning/how-moengage-turned-over-400-apis-into-agent-tools-with-agentcore-gateway/",
-   "source": "aws-ml",
-   "sourceName": "AWS 机器学习",
-   "title": "How MoEngage turned over 400 APIs into agent tools with AgentCore Gateway",
-   "link": "https://aws.amazon.com/blogs/machine-learning/how-moengage-turned-over-400-apis-into-agent-tools-with-agentcore-gateway/",
-   "summary": "MoEngage turned roughly 400 private REST APIs across 7 AWS Regions into permission-scoped agent tools with Amazon Bedrock AgentCore Gateway. No per-service MCP servers, no public endpoints, and no 400-tool context bloat. See how OpenAPI specs, Cedar policies, and managed Amazon VPC Lattice egress made it work.",
-   "ts": 1793292892,
-   "zh": "MoEngage用AgentCore Gateway将400个API转为代理工具",
-   "brief": "MoEngage把7个区域的约400个私有REST API转为带权限的代理工具。",
-   "why": "企业存量系统接AI的典型路径，落地参考价值高。",
-   "score": 8
-  },
-  {
-   "id": "https://aws.amazon.com/blogs/machine-learning/accelerate-agentic-ai-with-nvidia-nemotron-models-on-amazon-eks-and-sagemaker-hyperpod-eks/",
-   "source": "aws-ml",
-   "sourceName": "AWS 机器学习",
-   "title": "Accelerate agentic AI with NVIDIA Nemotron models on Amazon EKS and SageMaker HyperPod EKS",
-   "link": "https://aws.amazon.com/blogs/machine-learning/accelerate-agentic-ai-with-nvidia-nemotron-models-on-amazon-eks-and-sagemaker-hyperpod-eks/",
-   "summary": "NVIDIA Nemotron 3.5 Super VL is a 120B-parameter mixture-of-experts model that pairs reasoning and tool use with multimodal understanding. This post explores its architecture and use cases, then shows how to deploy it on Amazon EKS, EKS Auto Mode, and Amazon SageMaker HyperPod EKS with NVIDIA Dynamo and vLLM.",
-   "ts": 1793290268,
-   "zh": "在EKS与SageMaker HyperPod部署NVIDIA Nemotron",
-   "brief": "介绍120B参数混合专家模型Nemotron 3.5 Super VL及其在AWS上的部署方式。",
-   "why": "偏技术部署细节，老板关注度有限。",
-   "score": 4
-  },
-  {
-   "id": "https://huggingface.co/blog/ibm-granite/granite-switch-4-1-1",
-   "source": "huggingface",
-   "sourceName": "Hugging Face",
-   "title": "Granite Switch 4.1.1 — Update models like you update software",
-   "link": "https://huggingface.co/blog/ibm-granite/granite-switch-4-1-1",
-   "summary": "",
-   "ts": 1793281027,
-   "zh": "Granite Switch 4.1.1：像更新软件一样更新模型",
-   "brief": "发布Granite Switch 4.1.1，主打模型可像软件一样更新迭代。",
-   "why": "模型可维护性提升，可讲AI资产长期运营。",
-   "score": 5
-  },
-  {
-   "id": "https://blogs.nvidia.com/blog/geforce-now-thursday-phantom-blade-zero/",
-   "source": "nvidia",
-   "sourceName": "NVIDIA",
-   "title": "Slice Into GFN Thursday: ‘Phantom Blade Zero’ Launches on GeForce NOW",
-   "link": "https://blogs.nvidia.com/blog/geforce-now-thursday-phantom-blade-zero/",
-   "summary": "This Halloween week, GFN Thursday is delivering a fresh batch of gaming treats. Something wicked this blade comes. S-GAME’s Phantom Blade Zero launches on GeForce NOW today, bringing a scarily good blend of martial arts and punk fantasy to the cloud. There’s also something on the horizon for adventurers: World of Warcraft: Forever arrives Wednesday, […]",
-   "ts": 1793278816,
-   "zh": "GeForce NOW本周上线《Phantom Blade Zero》",
-   "brief": "云游戏平台GeForce NOW本周新增《Phantom Blade Zero》等游戏。",
-   "why": "",
-   "score": 1
-  },
-  {
-   "id": "https://openai.com/index/how-we-detect-frontier-model-misalignment",
-   "source": "openai",
-   "sourceName": "OpenAI",
-   "title": "How we detect frontier model misalignment",
-   "link": "https://openai.com/index/how-we-detect-frontier-model-misalignment",
-   "summary": "OpenAI uses layered monitoring to detect frontier model misalignment and unauthorized agent behavior so responders can intervene before incidents escalate.",
-   "ts": 1793264400,
-   "zh": "OpenAI如何检测前沿模型失准",
-   "brief": "OpenAI采用分层监控检测前沿模型失准与代理越权行为，便于及时干预。",
-   "why": "AI代理失控风险，可讲企业上线AI的监控机制。",
-   "score": 6
   }
  ]
 }
