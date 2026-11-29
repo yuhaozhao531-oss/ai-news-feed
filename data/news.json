@@ -1,5 +1,5 @@
 {
- "updated": 1795909436,
+ "updated": 1795937862,
  "sources": {
   "openai": {
    "name": "OpenAI",
@@ -5599,19 +5599,6 @@
    "zh": "OpenAI发布社区安全报告并加强青少年保护",
    "brief": "OpenAI强化ChatGPT暴力预防措施，提前干预并承诺公开安全报告。",
    "why": "AI安全合规动向，涉及企业使用AI的风险管理。",
-   "score": 6
-  },
-  {
-   "id": "https://openai.com/index/fair-use-benefits-everyone",
-   "source": "openai",
-   "sourceName": "OpenAI",
-   "title": "Fair use benefits everyone",
-   "link": "https://openai.com/index/fair-use-benefits-everyone",
-   "summary": "OpenAI shares excerpts from court briefs by creators, academics, accessibility advocates, and legal experts, among others, on how fair use supports AI training and innovation.",
-   "ts": 1793318400,
-   "zh": "OpenAI 发文主张合理使用惠及所有人",
-   "brief": "OpenAI 摘录创作者、学者、无障碍倡导者及法律专家法庭意见，论述合理使用如何支持 AI 训练与创新。",
-   "why": "反映 AI 训练版权争议走向，影响企业内容与数据合规预期。",
    "score": 6
   }
  ]
