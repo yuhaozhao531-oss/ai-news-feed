@@ -1,5 +1,5 @@
 {
- "updated": 1795998237,
+ "updated": 1796046811,
  "sources": {
   "openai": {
    "name": "OpenAI",
@@ -34,8 +34,8 @@
   "huggingface": {
    "name": "Hugging Face",
    "ok": true,
-   "count": 14,
-   "new": 0
+   "count": 15,
+   "new": 1
   },
   "nvidia": {
    "name": "NVIDIA",
@@ -63,6 +63,19 @@
   }
  },
  "items": [
+  {
+   "id": "https://huggingface.co/blog/Arm/edge-ai-in-wonderland",
+   "source": "huggingface",
+   "sourceName": "Hugging Face",
+   "title": "Edge AI in wonderland",
+   "link": "https://huggingface.co/blog/Arm/edge-ai-in-wonderland",
+   "summary": "",
+   "ts": 1796037392,
+   "zh": "边缘AI的奇幻之旅",
+   "brief": "Hugging Face发布博客文章，标题为Edge AI in wonderland。",
+   "why": "",
+   "score": 2
+  },
   {
    "id": "https://arxiv.org/abs/2611.33394",
    "source": "arxiv",
@@ -5379,110 +5392,6 @@
    "brief": "OpenAI任命Dan Driscoll为国家安全现代化高级顾问，负责负责任AI与网络韧性事务。",
    "why": "显示AI与国家安全政策结合趋紧，关注合规风向。",
    "score": 4
-  },
-  {
-   "id": "https://arxiv.org/abs/2610.37786",
-   "source": "arxiv",
-   "sourceName": "arXiv cs.AI",
-   "title": "WebAnything: From the Wild Web to Scalable Agent Environments",
-   "link": "https://arxiv.org/abs/2610.37786",
-   "summary": "arXiv:2610.37786v1 Announce Type: new Abstract: Web agents require diverse, executable, and resettable website environments for reproducible training and evaluation. Human-assisted mirrors demand per-site engineering, while generative construction can diverge from specified real websites. Capture-and-replay preserves observations, with interaction coverage constrained by captured content and replay capabilities. We present WebAnything, a fully automated framework that reconstructs source-grounded, reusable Web environments from real URLs without per-site manual implementation or repair after i",
-   "ts": 1793419200,
-   "zh": "WebAnything：从真实网页构建可扩展智能体环境",
-   "brief": "arXiv新论文提出从真实网站捕获构建可执行、可重置的网页智能体训练环境。",
-   "why": "网页智能体训练环境标准化，预示企业自动化测试与部署门槛下降。",
-   "score": 4
-  },
-  {
-   "id": "https://arxiv.org/abs/2610.37809",
-   "source": "arxiv",
-   "sourceName": "arXiv cs.AI",
-   "title": "What Does an Ontology Catch? Curated, LLM-Generated and Data-Derived Ontologies as Checkers of LLM Agents over Knowledge Graphs",
-   "link": "https://arxiv.org/abs/2610.37809",
-   "summary": "arXiv:2610.37809v1 Announce Type: new Abstract: LLM agents that answer questions over Web knowledge graphs are increasingly wrapped in checks derived from the graph's ontology, on the assumption that a formal schema makes a reliable judge. Yet a checker can be wrong as well: it can miss errors, and it can flag correct answers and push the agent into \"fixing\" them. Whether a curated ontology is worth its cost as such a judge, and how it compares with an ontology an LLM writes or a schema mined from the data, is unknown. We make the checker itself the object of study. Across curated, LLM-generat",
-   "ts": 1793419200,
-   "zh": "本体能否校验LLM智能体？三类本体对比研究",
-   "brief": "论文比较人工、LLM生成与数据推导本体作为知识图谱智能体校验器的可靠性。",
-   "why": "提示企业知识库问答不能盲信自动校验，需人工复核机制。",
-   "score": 5
-  },
-  {
-   "id": "https://arxiv.org/abs/2610.37830",
-   "source": "arxiv",
-   "sourceName": "arXiv cs.AI",
-   "title": "Measuring Where Intent Gets Lost in Agentic Smart Contract Synthesis",
-   "link": "https://arxiv.org/abs/2610.37830",
-   "summary": "arXiv:2610.37830v1 Announce Type: new Abstract: AI agents can now write software from a plain-English description, but code that runs is not the same as code that does what was asked. This gap matters most for smart contracts, the programs behind Web3 applications that move money on a blockchain and cannot be fixed once deployed. We ask how to check whether an AI-written contract behaves as it should, and where the requested behavior gets lost. We design an evaluation built on execution rather than opinion. We replay the same transactions on an AI-written contract and on the original it should",
-   "ts": 1793419200,
-   "zh": "智能合约生成中意图丢失的测量方法",
-   "brief": "论文提出衡量AI智能体将自然语言需求转为智能合约时意图偏差的方法。",
-   "why": "",
-   "score": 2
-  },
-  {
-   "id": "https://arxiv.org/abs/2610.37849",
-   "source": "arxiv",
-   "sourceName": "arXiv cs.AI",
-   "title": "Detecting Covert Collusion between AI Agents through Partner-Outsider Positive Listening",
-   "link": "https://arxiv.org/abs/2610.37849",
-   "summary": "arXiv:2610.37849v1 Announce Type: new Abstract: AI agents that share a secret convention can coordinate through messages that look innocent, so a monitor that reads only the messages can miss them. We propose a behavioural test: a partner that uses a code reacts to the exact wording of a message, whereas an uninvolved agent placed in its seat does not. Partner--Outsider Positive Listening (PoPLi) is the difference between the two agents in how much their action changes when the message is reworded with its meaning kept, and it is computed after the fact by replaying logged prompts. In a simula",
-   "ts": 1793419200,
-   "zh": "通过伙伴-外部者正向监听检测AI智能体暗中串谋",
-   "brief": "论文提出行为测试方法，检测AI智能体用看似正常的消息进行隐蔽协同。",
-   "why": "多智能体部署需关注串谋风险，合规与审计要提前设计。",
-   "score": 6
-  },
-  {
-   "id": "https://arxiv.org/abs/2610.37851",
-   "source": "arxiv",
-   "sourceName": "arXiv cs.AI",
-   "title": "Evaluating and improving AI agents for sequencing protocol understanding",
-   "link": "https://arxiv.org/abs/2610.37851",
-   "summary": "arXiv:2610.37851v1 Announce Type: new Abstract: Existing scientific-agent benchmarks rarely evaluate whether agents can reconstruct the exact molecular structures and generation workflows specified by sequencing protocols, a capability critical for analyzing customized sequencing assays. We introduce LibStructBench, a document-grounded benchmark for reconstructing sequencing-library structures and molecular workflows. Our experiments show that frontier agents often produce approximately correct reconstructions but remain unreliable at exact reconstruction, particularly in molecular-state repre",
-   "ts": 1793419200,
-   "zh": "评估与改进AI智能体对测序流程的理解",
-   "brief": "论文发布新基准，评估智能体能否还原测序方案指定的分子结构与生成流程。",
-   "why": "",
-   "score": 2
-  },
-  {
-   "id": "https://arxiv.org/abs/2610.37859",
-   "source": "arxiv",
-   "sourceName": "arXiv cs.AI",
-   "title": "Seq@K: Evaluating Language Models Under Sequential Feedback",
-   "link": "https://arxiv.org/abs/2610.37859",
-   "summary": "arXiv:2610.37859v1 Announce Type: new Abstract: Language-model agents differ fundamentally from prior intelligent systems in their ability to learn from natural language in context. This capability enables agents to iteratively refine their answers in response to feedback, a prevalent mode of operation in modern agentic workflows. However, the community primarily ranks models by metrics such as Pass@1 or Pass@K, which cannot capture how they utilize feedback on prior attempts. We introduce Seq@K, a natural evaluation protocol that measures whether a model can solve a problem within K sequentia",
-   "ts": 1793419200,
-   "zh": "Seq@K：评估语言模型在序列反馈下的表现",
-   "brief": "论文提出基准，考察语言模型智能体根据自然语言反馈迭代改进答案的能力。",
-   "why": "",
-   "score": 3
-  },
-  {
-   "id": "https://arxiv.org/abs/2610.37905",
-   "source": "arxiv",
-   "sourceName": "arXiv cs.AI",
-   "title": "FilingLoop: Evaluating and Evolving LLM Agents for Corporate Disclosure Review and Revision",
-   "link": "https://arxiv.org/abs/2610.37905",
-   "summary": "arXiv:2610.37905v1 Announce Type: new Abstract: Public disclosure repositories such as SEC EDGAR support informed investment through web access to corporate filings. Supporting their review with language model agents requires discovering unstated deficiencies across related documents, acquiring missing company facts, and verifying that requested revisions satisfy evidence-backed requirements. Existing financial question-answering evaluations provide limited evidence of these interactive capabilities. We introduce \\textbf{FilingLoop}, an interactive benchmark and a self-evolving agent framework",
-   "ts": 1793419200,
-   "zh": "FilingLoop：评估与进化企业披露文件审查智能体",
-   "brief": "论文构建基准，让LLM智能体审查并修订SEC EDGAR企业披露文件中的隐含缺陷。",
-   "why": "文档审查类智能体有企业合规落地参考价值。",
-   "score": 6
-  },
-  {
-   "id": "https://arxiv.org/abs/2610.37919",
-   "source": "arxiv",
-   "sourceName": "arXiv cs.AI",
-   "title": "SciGame: Let Agents Play the Scientific Discovery Games in the Real and Counterfactual World",
-   "link": "https://arxiv.org/abs/2610.37919",
-   "summary": "arXiv:2610.37919v1 Announce Type: new Abstract: Large language model agents are increasingly used for scientific discovery. However, existing benchmarks mix law inference with programming, score data fitting instead of prediction on unseen inputs, and do not separate empirical evidence from pretrained priors. We introduce SciGame, a controlled benchmark that converts scientific literature into structured scientific cards. Each card yields a pair of Original and dimensionally consistent Counterfactual environments with the same task interface. SciGame contains a Historical collection of canonic",
-   "ts": 1793419200,
-   "zh": "SciGame：让智能体在真实与反事实世界玩科学发现游戏",
-   "brief": "论文提出科学发现基准，分离经验证据与预训练知识，考察智能体预测能力。",
-   "why": "",
-   "score": 2
   }
  ]
 }
