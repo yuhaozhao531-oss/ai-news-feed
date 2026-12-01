@@ -1,11 +1,11 @@
 {
- "updated": 1796046811,
+ "updated": 1796104268,
  "sources": {
   "openai": {
    "name": "OpenAI",
    "ok": true,
-   "count": 30,
-   "new": 0
+   "count": 29,
+   "new": 3
   },
   "anthropic": {
    "name": "Anthropic",
@@ -28,26 +28,26 @@
   "google-ai": {
    "name": "Google AI",
    "ok": true,
-   "count": 7,
-   "new": 0
+   "count": 8,
+   "new": 2
   },
   "huggingface": {
    "name": "Hugging Face",
    "ok": true,
-   "count": 15,
-   "new": 1
+   "count": 17,
+   "new": 4
   },
   "nvidia": {
    "name": "NVIDIA",
    "ok": true,
-   "count": 15,
+   "count": 7,
    "new": 0
   },
   "aws-ml": {
    "name": "AWS 机器学习",
    "ok": true,
    "count": 20,
-   "new": 0
+   "new": 1
   },
   "qwen": {
    "name": "通义千问",
@@ -58,11 +58,206 @@
   "arxiv": {
    "name": "arXiv cs.AI",
    "ok": true,
-   "count": 0,
-   "new": 0
+   "count": 8,
+   "new": 8
   }
  },
  "items": [
+  {
+   "id": "https://arxiv.org/abs/2611.35062",
+   "source": "arxiv",
+   "sourceName": "arXiv cs.AI",
+   "title": "Toward Social World Models: Emergent Stories and Playable Cinematic Worlds",
+   "link": "https://arxiv.org/abs/2611.35062",
+   "summary": "arXiv:2611.35062v1 Announce Type: new Abstract: We envision social world models that sustain persistent, evolving virtual societies, where autonomous characters accumulate experiences, develop relationships, and create stories that people can watch, enter, and influence. Realizing this vision requires preserving the social causes and consequences that connect events, relationships, and user actions over time. We present Zoooo-WM, a step toward this vision built around three key capabilities: long-horizon social evolution, explicit state control, and multi-agent interaction. These capabilities ",
+   "ts": 1796101200,
+   "zh": "迈向社交世界模型：涌现故事与可玩电影世界",
+   "brief": "arXiv新论文提出社交世界模型构想，让自主角色积累经验、发展关系并生成可观看可介入的故事。",
+   "why": "",
+   "score": 2
+  },
+  {
+   "id": "https://arxiv.org/abs/2611.35150",
+   "source": "arxiv",
+   "sourceName": "arXiv cs.AI",
+   "title": "Trident: A Tri-LLM Architecture for Securing Dynamic Agentic AI Systems",
+   "link": "https://arxiv.org/abs/2611.35150",
+   "summary": "arXiv:2611.35150v1 Announce Type: new Abstract: AI agents are ubiquitous and form a central part of many systems, from software development to autonomous vehicles. They are most useful for data-dependent tasks, where external untrusted data can legitimately determine their next action. However, indirect prompt injection attacks exploit this dependency. Existing system-level defenses limit these attacks with planning restrictions, information-flow control, tool policies, and human approval. In this paper, we present TRIDENT, a secure agentic AI framework that supports data-dependent replanning,",
+   "ts": 1796101200,
+   "zh": "Trident：保护动态智能体系统的三LLM架构",
+   "brief": "arXiv新论文提出Trident三LLM架构，用于防御智能体系统被外部不可信数据操纵。",
+   "why": "企业部署AI智能体时需关注安全防护架构",
+   "score": 5
+  },
+  {
+   "id": "https://arxiv.org/abs/2611.35156",
+   "source": "arxiv",
+   "sourceName": "arXiv cs.AI",
+   "title": "A Preregistered Replication of TreeOPSD on Qwen3-4B",
+   "link": "https://arxiv.org/abs/2611.35156",
+   "summary": "arXiv:2611.35156v1 Announce Type: new Abstract: We preregister and run a replication of TreeOPSD (arXiv:2610.23181) on Qwen3-4B-Thinking-2507, training a search agent on HotpotQA and measuring transfer to BrowseComp-Plus (BC+, 830 questions). Against the paper's own control, unclipped TreePO, the pooled question-bootstrap exact-match gaps are +3.76 [+2.81, +4.76] on the four-set multi-hop QA average and +3.45 [+2.17, +4.78] on BC+, which passes our preregistered EM bars. It is not a mechanism pass. The posterior term changes the per-update target by a median 1.05% at the paper's dose, below ou",
+   "ts": 1796101200,
+   "zh": "TreeOPSD在Qwen3-4B上的预注册复现研究",
+   "brief": "arXiv论文对TreeOPSD方法在Qwen3-4B上进行预注册复现，测试搜索智能体迁移效果。",
+   "why": "",
+   "score": 1
+  },
+  {
+   "id": "https://arxiv.org/abs/2611.35233",
+   "source": "arxiv",
+   "sourceName": "arXiv cs.AI",
+   "title": "From Bounded to Unbounded RTL Proofs via Agentic Construction of Helper Assertions",
+   "link": "https://arxiv.org/abs/2611.35233",
+   "summary": "arXiv:2611.35233v1 Announce Type: new Abstract: Constructing helper assertions is a major challenge in scaling formal verification (FV) to complex RTL designs. Target properties can remain unresolved even if running the engine for months, and recent LLM-based approaches have had limited success on large designs. We study this challenge through proof graphs that capture dependencies among target properties and helper assertions. Our analysis identifies three recurring failure modes of LLM agents. To address them, we combine behavioral modeling and spurious-loop search to construct proofs with h",
+   "ts": 1796101200,
+   "zh": "智能体自动构造辅助断言实现无界RTL证明",
+   "brief": "arXiv论文用智能体自动生成辅助断言，将形式验证从有界扩展到无界RTL证明。",
+   "why": "",
+   "score": 1
+  },
+  {
+   "id": "https://arxiv.org/abs/2611.35311",
+   "source": "arxiv",
+   "sourceName": "arXiv cs.AI",
+   "title": "An agentic system for automated evidence-grounded echocardiography interpretation",
+   "link": "https://arxiv.org/abs/2611.35311",
+   "summary": "arXiv:2611.35311v1 Announce Type: new Abstract: Echocardiography is performed millions of times each year to monitor valvular disease, heart failure and ventricular function. Its interpretation is a demanding multi-step process requiring years of expertise and practice. The analysis is fundamentally challenging because each study comprises over a hundred videos acquired from multiple standardized views. Clinicians must gather decisive evidence across acquisition views, assess structural and functional abnormalities, and decide the next examination before making a diagnosis. Yet existing founda",
+   "ts": 1796101200,
+   "zh": "基于证据的超声心动图智能体解读系统",
+   "brief": "arXiv论文提出智能体系统，自动完成有证据支撑的超声心动图多步解读。",
+   "why": "医疗AI落地案例，可参考智能体在专业场景的应用",
+   "score": 4
+  },
+  {
+   "id": "https://arxiv.org/abs/2611.35363",
+   "source": "arxiv",
+   "sourceName": "arXiv cs.AI",
+   "title": "Knowledge Graph-Guided Temporal Behavior Interpretation with a Local LLM Agent in Smart Homes",
+   "link": "https://arxiv.org/abs/2611.35363",
+   "summary": "arXiv:2611.35363v1 Announce Type: new Abstract: With the rise in aging populations and single-person households, privacy-preserving smart-home behavior monitoring is increasingly essential for daily living analysis and home-care applications. Smart-home sensors continuously record daily activities; however, these data are typically stored as low-level event logs, which are not directly interpretable as meaningful behavioral patterns. This paper presents a knowledge graph (KG)-guided local large language model (LLM) agent for temporal behavior interpretation in smart homes. The proposed system ",
+   "ts": 1796101200,
+   "zh": "智能家居中知识图谱引导的本地LLM行为解读",
+   "brief": "arXiv论文用知识图谱加本地LLM智能体，在保护隐私前提下解读智能家居行为数据。",
+   "why": "",
+   "score": 2
+  },
+  {
+   "id": "https://arxiv.org/abs/2611.35443",
+   "source": "arxiv",
+   "sourceName": "arXiv cs.AI",
+   "title": "When Does a Memory Descendant Need Repair? Structural Lineage vs. Stale State in Persistent Agent Memory",
+   "link": "https://arxiv.org/abs/2611.35443",
+   "summary": "arXiv:2611.35443v1 Announce Type: new Abstract: Persistent LLM agents reuse intermediate conclusions stored across interactions. When a source fact is corrected, these conclusions may remain active and mislead later answers. Dependency-guided repair traces the source's structural descendants, but does reliable repair require recording the full lineage? We distinguish historical dependency, update sensitivity, and stored-state error, then compare provenance graphs under a fixed repair operator in controlled memory lifecycles and public multi-hop tasks. In the controlled testbed, LLM material-su",
+   "ts": 1796101200,
+   "zh": "持久智能体记忆何时需要修复：结构谱系与陈旧状态",
+   "brief": "arXiv论文研究持久LLM智能体记忆在源事实被更正后，哪些衍生结论需要修复。",
+   "why": "",
+   "score": 3
+  },
+  {
+   "id": "https://arxiv.org/abs/2611.35455",
+   "source": "arxiv",
+   "sourceName": "arXiv cs.AI",
+   "title": "FINDER: Studying and Repairing What Test-Time Learning Changes in Deep-Research Agents",
+   "link": "https://arxiv.org/abs/2611.35455",
+   "summary": "arXiv:2611.35455v1 Announce Type: new Abstract: Test-time learning (TTL) lets a frozen language-model agent keep improving after deployment by turning its own experience into natural-language lessons read from its context. Its accuracy gains, however, do not reveal what the learned experience changes; this question remains under-explored for deep research, where an agent must repeatedly search, verify evidence, and decide when to answer. We present a process-level study on BrowseComp-Plus: we assign every incorrect trajectory from three frozen backbones a primary failure family and use the sam",
+   "ts": 1796101200,
+   "zh": "FINDER：修复深度研究智能体测试时学习带来的变化",
+   "brief": "arXiv论文研究测试时学习让智能体自我改进后，经验究竟改变了什么并如何修复。",
+   "why": "",
+   "score": 2
+  },
+  {
+   "id": "https://huggingface.co/blog/huggingface/state-of-os-hf-fall-2026",
+   "source": "huggingface",
+   "sourceName": "Hugging Face",
+   "title": "State of Open Source on Hugging Face: Fall 2026",
+   "link": "https://huggingface.co/blog/huggingface/state-of-os-hf-fall-2026",
+   "summary": "",
+   "ts": 1796076902,
+   "zh": "Hugging Face开源生态现状报告（2026年秋）",
+   "brief": "Hugging Face发布2026年秋季开源生态现状报告。",
+   "why": "开源模型生态趋势可作企业选型参考",
+   "score": 6
+  },
+  {
+   "id": "https://aws.amazon.com/blogs/machine-learning/navigating-eu-ai-act-requirements-for-llm-fine-tuning-on-amazon-sagemaker-ai/",
+   "source": "aws-ml",
+   "sourceName": "AWS 机器学习",
+   "title": "Navigating EU AI Act requirements for LLM fine-tuning on Amazon SageMaker AI",
+   "link": "https://aws.amazon.com/blogs/machine-learning/navigating-eu-ai-act-requirements-for-llm-fine-tuning-on-amazon-sagemaker-ai/",
+   "summary": "In this post, we show you how to set up FLOPs tracking during LLM fine-tuning using the open source Fine-Tuning FLOPs Meter toolkit on Amazon SageMaker AI. You learn how to determine your compliance status with a single configuration flag and generate audit-ready documentation.",
+   "ts": 1796064954,
+   "zh": "Amazon SageMaker微调LLM如何满足欧盟AI法案",
+   "brief": "AWS介绍在SageMaker上微调LLM时用开源工具追踪FLOPs，生成合规审计文档。",
+   "why": "欧盟AI法案合规是企业出海与AI治理的实操要点",
+   "score": 8
+  },
+  {
+   "id": "https://blog.google/innovation-and-ai/technology/developers-tools/google-antigravity-varun-mohan/",
+   "source": "google-ai",
+   "sourceName": "Google AI",
+   "title": "How agents are reshaping software engineering",
+   "link": "https://blog.google/innovation-and-ai/technology/developers-tools/google-antigravity-varun-mohan/",
+   "summary": "Portrait of Google Antigravity lead Varun Mohan smiling outdoors, wearing glasses and a dark green knit polo shirt.",
+   "ts": 1796058000,
+   "zh": "智能体如何重塑软件工程",
+   "brief": "Google发布文章，介绍智能体对软件工程流程的重塑及Antigravity项目负责人观点。",
+   "why": "研发团队提效与组织变革的参考素材",
+   "score": 6
+  },
+  {
+   "id": "https://huggingface.co/blog/allenai/olmicro",
+   "source": "huggingface",
+   "sourceName": "Hugging Face",
+   "title": "Introducing Olmicro: Small, efficient hybrid models built in the open",
+   "link": "https://huggingface.co/blog/allenai/olmicro",
+   "summary": "",
+   "ts": 1796055459,
+   "zh": "Olmicro：开源构建的小型高效混合模型",
+   "brief": "Hugging Face发布Olmicro系列小型高效混合模型，以开放方式构建。",
+   "why": "小模型降低企业私有化部署成本",
+   "score": 6
+  },
+  {
+   "id": "https://huggingface.co/blog/ibm-granite/granite-docling-v2-compact-vision-language-models",
+   "source": "huggingface",
+   "sourceName": "Hugging Face",
+   "title": "Granite Docling V2: Compact Vision-Language Models for End-to-End Document Conversion",
+   "link": "https://huggingface.co/blog/ibm-granite/granite-docling-v2-compact-vision-language-models",
+   "summary": "",
+   "ts": 1796051401,
+   "zh": "Granite Docling V2：端到端文档转换的紧凑视觉语言模型",
+   "brief": "Hugging Face发布Granite Docling V2，用紧凑视觉语言模型实现端到端文档转换。",
+   "why": "文档数字化可低成本落地，适合企业知识库与流程自动化场景。",
+   "score": 6
+  },
+  {
+   "id": "https://blog.google/products-and-platforms/products/search/search-services-history-controls/",
+   "source": "google-ai",
+   "sourceName": "Google AI",
+   "title": "We're rolling out a new model training control for Search Services History.",
+   "link": "https://blog.google/products-and-platforms/products/search/search-services-history-controls/",
+   "summary": "Manage your Google data with a new setting that lets you opt out of AI training while keeping your Search, Maps, and Shopping history. Update yours.",
+   "ts": 1796050800,
+   "zh": "谷歌推出搜索历史AI训练控制开关",
+   "brief": "谷歌新增设置，用户可退出AI训练同时保留搜索、地图和购物历史。",
+   "why": "数据合规与AI训练边界受关注，可作企业数据治理话题。",
+   "score": 6
+  },
+  {
+   "id": "https://huggingface.co/blog/nvidia/autofa",
+   "source": "huggingface",
+   "sourceName": "Hugging Face",
+   "title": "AutoFA: Towards Targeted AI Improvement",
+   "link": "https://huggingface.co/blog/nvidia/autofa",
+   "summary": "",
+   "ts": 1796046970,
+   "zh": "AutoFA：面向定向AI改进的方法",
+   "brief": "Hugging Face发布AutoFA，介绍一种面向定向AI改进的技术方法。",
+   "why": "",
+   "score": 3
+  },
   {
    "id": "https://huggingface.co/blog/Arm/edge-ai-in-wonderland",
    "source": "huggingface",
@@ -75,6 +270,45 @@
    "brief": "Hugging Face发布博客文章，标题为Edge AI in wonderland。",
    "why": "",
    "score": 2
+  },
+  {
+   "id": "https://openai.com/business/customer-stories/netomi-2026",
+   "source": "openai",
+   "sourceName": "OpenAI",
+   "title": "Netomi unlocks the agentic web for the enterprise",
+   "link": "https://openai.com/business/customer-stories/netomi-2026",
+   "summary": "Netomi’s Agentic Digital Experience Studio uses OpenAI’s frontier intelligence to shape a brand’s digital world as each customer explores it.",
+   "ts": 1796025600,
+   "zh": "Netomi用OpenAI打造企业智能体数字体验",
+   "brief": "Netomi的Agentic Digital Experience Studio基于OpenAI前沿智能构建品牌数字体验。",
+   "why": "企业客服与营销智能体落地案例，可作行业参考。",
+   "score": 7
+  },
+  {
+   "id": "https://openai.com/index/people-must-remain-in-control-of-the-future",
+   "source": "openai",
+   "sourceName": "OpenAI",
+   "title": "People must remain in control of the future",
+   "link": "https://openai.com/index/people-must-remain-in-control-of-the-future",
+   "summary": "OpenAI proposes a starting point for shared AI safety standards to help ensure people remain in control as AI becomes more capable.",
+   "ts": 1795996800,
+   "zh": "OpenAI提出共享AI安全标准起点",
+   "brief": "OpenAI提出共享AI安全标准的起点方案，确保AI能力提升时人仍掌握控制权。",
+   "why": "AI安全与治理风向，影响企业合规预期与采购决策。",
+   "score": 7
+  },
+  {
+   "id": "https://openai.com/business/customer-stories/smart-biz-it-dots",
+   "source": "openai",
+   "sourceName": "OpenAI",
+   "title": "Smart Biz iT builds a cyber coach for small businesses with dots",
+   "link": "https://openai.com/business/customer-stories/smart-biz-it-dots",
+   "summary": "Founder Shawn Thornton’s dot coordinates tasks and follow-ups and catches issues, helping his small team serve clients while developing SecuriNav.",
+   "ts": 1795996800,
+   "zh": "Smart Biz iT用dots为小企业打造网络教练",
+   "brief": "创始人Shawn Thornton用dot协调任务与跟进，帮小团队服务客户并开发SecuriNav。",
+   "why": "小企业用AI智能体提效的真实案例，适合讲给老板听。",
+   "score": 7
   },
   {
    "id": "https://arxiv.org/abs/2611.33394",
