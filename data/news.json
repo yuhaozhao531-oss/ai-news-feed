@@ -1,16 +1,16 @@
 {
- "updated": 1796104268,
+ "updated": 1796179881,
  "sources": {
   "openai": {
    "name": "OpenAI",
    "ok": true,
-   "count": 29,
-   "new": 3
+   "count": 26,
+   "new": 1
   },
   "anthropic": {
    "name": "Anthropic",
    "ok": true,
-   "count": 2,
+   "count": 1,
    "new": 0
   },
   "anthropic-eng": {
@@ -22,32 +22,32 @@
   "deepmind": {
    "name": "Google DeepMind",
    "ok": true,
-   "count": 4,
-   "new": 0
+   "count": 6,
+   "new": 2
   },
   "google-ai": {
    "name": "Google AI",
    "ok": true,
-   "count": 8,
-   "new": 2
+   "count": 7,
+   "new": 0
   },
   "huggingface": {
    "name": "Hugging Face",
    "ok": true,
-   "count": 17,
-   "new": 4
+   "count": 15,
+   "new": 2
   },
   "nvidia": {
    "name": "NVIDIA",
    "ok": true,
-   "count": 7,
-   "new": 0
+   "count": 18,
+   "new": 14
   },
   "aws-ml": {
    "name": "AWS 机器学习",
    "ok": true,
    "count": 20,
-   "new": 1
+   "new": 0
   },
   "qwen": {
    "name": "通义千问",
@@ -59,10 +59,257 @@
    "name": "arXiv cs.AI",
    "ok": true,
    "count": 8,
-   "new": 8
+   "new": 0
   }
  },
  "items": [
+  {
+   "id": "https://blogs.nvidia.com/blog/gtc-washington-dc-rev-lebaredian/",
+   "source": "nvidia",
+   "sourceName": "NVIDIA",
+   "title": "NVIDIA’s Rev Lebaredian: America’s Factory Comeback Pairs Humans With Machines",
+   "link": "https://blogs.nvidia.com/blog/gtc-washington-dc-rev-lebaredian/",
+   "summary": "The last few technology waves were digital. The next one is physical, Rev Lebaredian, vice president of physical AI simulation at NVIDIA, said Tuesday at GTC Washington, D.C., where he announced new open models for humanoid robots and navigation, a safety-certified robot chip and a research humanoid built with Agile Robots. “We have to actually […]",
+   "ts": 1796174340,
+   "zh": "英伟达发布人形机器人开放模型与安全芯片",
+   "brief": "英伟达在GTC发布人形机器人与导航开放模型、安全认证机器人芯片及研究型人形机器人。",
+   "why": "物理AI走向工厂，制造业老板可关注自动化升级窗口。",
+   "score": 6
+  },
+  {
+   "id": "https://blogs.nvidia.com/blog/gtc-washington-dc-kari-briski-open-models/",
+   "source": "nvidia",
+   "sourceName": "NVIDIA",
+   "title": "NVIDIA’s Kari Briski: Open Models Are Driving a ‘Fundamental Shift in Developing and Building Software’",
+   "link": "https://blogs.nvidia.com/blog/gtc-washington-dc-kari-briski-open-models/",
+   "summary": "“We’re going through a fundamental shift in developing and building software,” said Kari Briski, vice president of open models and software at NVIDIA, opening her spotlight session today at GTC Washington, D.C. For almost 30 years now, “developers were programming logic and instructions into computers,” she said, “and now we have software that reasons and […]",
+   "ts": 1796166837,
+   "zh": "英伟达：开放模型正改变软件开发方式",
+   "brief": "英伟达高管称软件开发正从编写逻辑指令转向开放模型驱动的基本转变。",
+   "why": "提示企业软件开发与人才技能需求将变，培训方向可调整。",
+   "score": 6
+  },
+  {
+   "id": "https://blogs.nvidia.com/blog/gtc-washington-dc-justin-boitano-agents-security/",
+   "source": "nvidia",
+   "sourceName": "NVIDIA",
+   "title": "NVIDIA’s Justin Boitano: Building the Technology Foundation for Safe, Secure Agents",
+   "link": "https://blogs.nvidia.com/blog/gtc-washington-dc-justin-boitano-agents-security/",
+   "summary": "Putting agents to work requires secure, trusted infrastructure — and NVIDIA and its partners are collaborating to build these systems for every industry, shared Justin Boitano, the company’s vice president of enterprise, Tuesday at NVIDIA GTC Washington, D.C. “Agents are the new applications putting tokens to work. Trust requires infrastructure controls built specifically for agents,” […]",
+   "ts": 1796163830,
+   "zh": "英伟达联合伙伴构建安全可信智能体基础设施",
+   "brief": "英伟达表示正与伙伴为各行业构建安全可信的基础设施以部署智能体。",
+   "why": "智能体落地需安全底座，企业选型可关注合规与信任。",
+   "score": 6
+  },
+  {
+   "id": "https://blogs.nvidia.com/blog/ian-buck-gtc-dc-26/",
+   "source": "nvidia",
+   "sourceName": "NVIDIA",
+   "title": "NVIDIA’s Ian Buck: America’s SI Infrastructure Is Being Built at Home, and Headed to Orbit",
+   "link": "https://blogs.nvidia.com/blog/ian-buck-gtc-dc-26/",
+   "summary": "NVIDIA will send its Vera Rubin supercomputer into orbit next year, NVIDIA’s Ian Buck said Tuesday at GTC Washington, D.C. Buck unveiled NVIDIA Kyber Galaxy, a full Vera Rubin NVL72 system redesigned with SpaceX for orbital computing, launching in 2027. Buck, vice president of hyperscale and high-performance computing, spoke at a livestreamed spotlight session in […]",
+   "ts": 1796163179,
+   "zh": "英伟达将把Vera Rubin超算送入轨道",
+   "brief": "英伟达宣布与SpaceX合作设计轨道计算系统，2027年发射。",
+   "why": "",
+   "score": 2
+  },
+  {
+   "id": "https://blogs.nvidia.com/blog/aws-vera-rubin-general-availability-amazon-ec2-agentic-physical-ai/",
+   "source": "nvidia",
+   "sourceName": "NVIDIA",
+   "title": "NVIDIA and AWS Bring Vera Rubin to General Availability on Amazon EC2, Advancing Agentic and Physical AI",
+   "link": "https://blogs.nvidia.com/blog/aws-vera-rubin-general-availability-amazon-ec2-agentic-physical-ai/",
+   "summary": "Amazon EC2 P7 UltraServers and instances powered by the NVIDIA Vera Rubin platform, including Vera Rubin NVL72 systems, are now generally available, expanding AWS customers’ access to accelerated computing for model training, inference and agentic AI. The new EC2 P7 UltraServers and instances give customers access to NVIDIA’s latest infrastructure through the AWS services and […]",
+   "ts": 1796148022,
+   "zh": "英伟达Vera Rubin在AWS EC2正式可用",
+   "brief": "基于英伟达Vera Rubin的AWS EC2 P7实例全面可用，支持训练、推理与智能体AI。",
+   "why": "企业可更快在云上获得更强算力，降低自建门槛。",
+   "score": 7
+  },
+  {
+   "id": "https://deepmind.google/blog/cellgemma-predicting-cell-responses-to-help-accelerate-cancer-research/",
+   "source": "deepmind",
+   "sourceName": "Google DeepMind",
+   "title": "CellGemma: Predicting cell responses to help accelerate cancer research",
+   "link": "https://deepmind.google/blog/cellgemma-predicting-cell-responses-to-help-accelerate-cancer-research/",
+   "summary": "",
+   "ts": 1796144506,
+   "zh": "DeepMind推出CellGemma预测细胞反应",
+   "brief": "谷歌DeepMind发布CellGemma，用于预测细胞反应以加速癌症研究。",
+   "why": "",
+   "score": 2
+  },
+  {
+   "id": "https://deepmind.google/blog/scientific-data-curation-citation-verification-with-google-antigravity/",
+   "source": "deepmind",
+   "sourceName": "Google DeepMind",
+   "title": "Accurate scientific data curation and citation verification with Google Antigravity",
+   "link": "https://deepmind.google/blog/scientific-data-curation-citation-verification-with-google-antigravity/",
+   "summary": "New Scientific Literature customizations to turn papers into datasets and verified manuscripts.",
+   "ts": 1796144309,
+   "zh": "谷歌Antigravity新增科研数据整理与引用核验",
+   "brief": "谷歌Antigravity推出科学文献定制功能，可将论文转为数据集并核验稿件。",
+   "why": "",
+   "score": 3
+  },
+  {
+   "id": "https://openai.com/index/openai-aws-reinvent-2026",
+   "source": "openai",
+   "sourceName": "OpenAI",
+   "title": "OpenAI and AWS expand partnership at re:Invent",
+   "link": "https://openai.com/index/openai-aws-reinvent-2026",
+   "summary": "OpenAI and AWS are expanding their partnership to help enterprises strengthen cyber defenses and bring AI into production.",
+   "ts": 1796142600,
+   "zh": "OpenAI与AWS在re:Invent扩大合作",
+   "brief": "OpenAI与AWS扩大合作，帮助企业强化网络防御并将AI投入生产。",
+   "why": "企业AI生产化路径增多，可关注云厂商组合方案。",
+   "score": 7
+  },
+  {
+   "id": "https://huggingface.co/blog/allenai/dr-tulu2",
+   "source": "huggingface",
+   "sourceName": "Hugging Face",
+   "title": "Introducing DR Tulu 2: An open deep research agent trained in diverse simulated environments",
+   "link": "https://huggingface.co/blog/allenai/dr-tulu2",
+   "summary": "",
+   "ts": 1796140615,
+   "zh": "Hugging Face发布开放深度研究智能体DR Tulu 2",
+   "brief": "Hugging Face推出在多样模拟环境中训练的开放深度研究智能体DR Tulu 2。",
+   "why": "",
+   "score": 3
+  },
+  {
+   "id": "https://huggingface.co/blog/ibm-research/cuga-lessons-from-vakra",
+   "source": "huggingface",
+   "sourceName": "Hugging Face",
+   "title": "Harness Engineering Through Configuration: What VAKRA Taught CUGA",
+   "link": "https://huggingface.co/blog/ibm-research/cuga-lessons-from-vakra",
+   "summary": "",
+   "ts": 1796140226,
+   "zh": "VAKRA对CUGA的配置化工程实践启示",
+   "brief": "文章通过VAKRA案例探讨如何通过配置进行智能体工程化。",
+   "why": "",
+   "score": 2
+  },
+  {
+   "id": "https://blogs.nvidia.com/blog/wireless-networks-physical-ai/",
+   "source": "nvidia",
+   "sourceName": "NVIDIA",
+   "title": "NVIDIA Advances Wireless Networks as Platforms for Physical AI",
+   "link": "https://blogs.nvidia.com/blog/wireless-networks-physical-ai/",
+   "summary": "Wireless networks are built to connect devices, but the same signals can also help them understand the physical world. NVIDIA Aerial Sense, a new open source portfolio announced today, extracts information from 5G and in future 6G signals to detect, track and locate objects without dedicated radar hardware. Aerial Sense includes software, developer tools, datasets […]",
+   "ts": 1796119252,
+   "zh": "英伟达推Aerial Sense让无线网络感知物理世界",
+   "brief": "英伟达发布开源Aerial Sense，从5G及未来6G信号中检测定位物体。",
+   "why": "",
+   "score": 3
+  },
+  {
+   "id": "https://blogs.nvidia.com/blog/geonemo-open-toolkit/",
+   "source": "nvidia",
+   "sourceName": "NVIDIA",
+   "title": "NVIDIA GeoNeMo Helps Developers Build Agents to Speed Geospatial Intelligence from Earth to Orbit",
+   "link": "https://blogs.nvidia.com/blog/geonemo-open-toolkit/",
+   "summary": "Satellite data helps communities detect wildfires, monitor crops and respond to disasters, but turning observations into actionable insights can take hours or days, delaying response and potentially putting lives at risk. NVIDIA GeoNeMo is a new open toolkit that helps developers build geospatial foundation models and agents to speed satellite data analysis across ground and […]",
+   "ts": 1796119247,
+   "zh": "英伟达GeoNeMo助力地理空间智能体开发",
+   "brief": "英伟达发布开源工具包GeoNeMo，帮助开发者构建地理空间智能体。",
+   "why": "",
+   "score": 3
+  },
+  {
+   "id": "https://blogs.nvidia.com/blog/genesis-mission-fusion-research/",
+   "source": "nvidia",
+   "sourceName": "NVIDIA",
+   "title": "NVIDIA Expands Its Genesis Mission Work With New Fusion Technology to Advance Discovery of New Energy Sources",
+   "link": "https://blogs.nvidia.com/blog/genesis-mission-fusion-research/",
+   "summary": "Fusion could become a new source of abundant energy, but harnessing it requires scientists to understand and control some of the most extreme conditions on Earth. To accelerate the calculations behind fusion research, NVIDIA is introducing cuPlasma, a new NVIDIA CUDA-X library for simulating how plasma responds to magnetic fields and radiation. It’s being developed […]",
+   "ts": 1796119231,
+   "zh": "英伟达扩展Genesis计划，推出聚变仿真库cuPlasma",
+   "brief": "英伟达发布CUDA-X新库cuPlasma，用于模拟等离子体，加速聚变能源研究计算。",
+   "why": "",
+   "score": 2
+  },
+  {
+   "id": "https://blogs.nvidia.com/blog/healthcare-leaders-patients-better-treatments-speed-research/",
+   "source": "nvidia",
+   "sourceName": "NVIDIA",
+   "title": "Patients Move Closer to Better Treatments as NVIDIA and Healthcare Leaders Speed Research",
+   "link": "https://blogs.nvidia.com/blog/healthcare-leaders-patients-better-treatments-speed-research/",
+   "summary": "NVIDIA and U.S. life sciences leaders are using AI to advance biomedical research, develop potential treatments and bring specialized care closer to patients. Being showcased at GTC Washington, D.C., the projects connect biological data, scientific reasoning and laboratory experiments, and extend physical AI into medical robotics. Bringing Specialized Stroke Care Closer to Patients For someone […]",
+   "ts": 1796119226,
+   "zh": "英伟达与医疗领袖合作加速生物医学研究",
+   "brief": "英伟达与美生命科学机构在GTC展示用AI连接生物数据、科研推理与实验的项目。",
+   "why": "医疗AI落地案例，可讲行业应用前景",
+   "score": 6
+  },
+  {
+   "id": "https://blogs.nvidia.com/blog/america-safer-robots-grow-build-produce/",
+   "source": "nvidia",
+   "sourceName": "NVIDIA",
+   "title": "From Factory Floors to Farm Fields, Robots Take On the Heavy Lifting With NVIDIA Technologies",
+   "link": "https://blogs.nvidia.com/blog/america-safer-robots-grow-build-produce/",
+   "summary": "Robots are expanding what American workers can accomplish, with advancements in physical AI — and a focus on safety engineered into every layer — helping these machines take on demanding work and offload dangerous tasks. For developers building robots, NVIDIA Halos is the only full-stack safety platform for physical AI, combining the NVIDIA IGX Thor […]",
+   "ts": 1796119208,
+   "zh": "英伟达技术推动机器人承担重体力与危险工作",
+   "brief": "英伟达介绍物理AI进展及Halos全栈安全平台，用于工厂与农田机器人。",
+   "why": "",
+   "score": 4
+  },
+  {
+   "id": "https://blogs.nvidia.com/blog/america-industrial-expansion-chip-production-jobs-local-suppliers/",
+   "source": "nvidia",
+   "sourceName": "NVIDIA",
+   "title": "America’s Industrial Expansion Accelerates With NVIDIA and Partners, Supporting Chip Production, Jobs and Local Suppliers",
+   "link": "https://blogs.nvidia.com/blog/america-industrial-expansion-chip-production-jobs-local-suppliers/",
+   "summary": "Across the U.S., NVIDIA and its partners are expanding manufacturing capacity to meet demand for accelerated computing. In addition, NVIDIA is working with industrial software partners to help reinvent American manufacturing — from how engineers design products and factories to how workers improve production, quality and safety. These investments are creating jobs across skilled trades, […]",
+   "ts": 1796119205,
+   "zh": "英伟达与伙伴扩大美国芯片制造与工业软件合作",
+   "brief": "英伟达与伙伴扩大美国制造产能，并与工业软件商合作重塑制造业流程。",
+   "why": "",
+   "score": 3
+  },
+  {
+   "id": "https://blogs.nvidia.com/blog/open-model-risk-management-framework/",
+   "source": "nvidia",
+   "sourceName": "NVIDIA",
+   "title": "NVIDIA Announces Model Risk Bench to Help Identify and Mitigate Safety Risks",
+   "link": "https://blogs.nvidia.com/blog/open-model-risk-management-framework/",
+   "summary": "NVIDIA is introducing Model Risk Bench, a suite that builds on joint risk-management and evaluation work with Microsoft and contributions from the broader ecosystem, helping developers and enterprises assess model risks and evaluate potential mitigations. Working with partners across the Open Secure AI Alliance and the broader ecosystem, the Model Risk Bench brings together shared […]",
+   "ts": 1796119204,
+   "zh": "英伟达发布Model Risk Bench评估模型安全风险",
+   "brief": "英伟达推出Model Risk Bench套件，帮开发者与企业评估模型风险及缓解措施。",
+   "why": "企业AI合规与风险管理可作内容素材",
+   "score": 7
+  },
+  {
+   "id": "https://blogs.nvidia.com/blog/us-quantum-groq-3-lpx-error-correction/",
+   "source": "nvidia",
+   "sourceName": "NVIDIA",
+   "title": "NVIDIA Strengthens US Quantum Leadership With Groq 3 LPX Breakthrough in Quantum Error Correction",
+   "link": "https://blogs.nvidia.com/blog/us-quantum-groq-3-lpx-error-correction/",
+   "summary": "A first-of-its-kind approach to quantum error correction using NVIDIA Groq 3 LPX systems delivers up to 5x higher accuracy and nearly 14x faster performance running the critical quantum error-correction decoding algorithms needed to build useful quantum supercomputers. Originally designed for inference, the LPX has delivered a breakthrough in decoding for quantum computing, NVIDIA research has […]",
+   "ts": 1796119202,
+   "zh": "英伟达Groq 3 LPX实现量子纠错突破",
+   "brief": "英伟达称其Groq 3 LPX系统使量子纠错解码精度提升5倍、速度提升近14倍。",
+   "why": "",
+   "score": 2
+  },
+  {
+   "id": "https://blogs.nvidia.com/blog/local-ai-openshell-rtx-spark-gtc-dc/",
+   "source": "nvidia",
+   "sourceName": "NVIDIA",
+   "title": "NVIDIA Local AI Systems Give America Private, Secure Access to Open Source Models, Agents and Operating Systems Running on Device",
+   "link": "https://blogs.nvidia.com/blog/local-ai-openshell-rtx-spark-gtc-dc/",
+   "summary": "As agents begin to act on a user’s behalf, open source technologies enable users to control what models they run, as well as where and how they run them — including on their local hardware — helping make technological advancements more accessible, affordable and secure. The latest local AI hardware — including NVIDIA RTX Spark, […]",
+   "ts": 1796119202,
+   "zh": "英伟达本地AI系统让美国用户私密安全用开源模型",
+   "brief": "英伟达推出本地AI硬件，支持在设备上私密、安全地运行开源模型与智能体。",
+   "why": "本地部署方案，契合企业数据安全诉求",
+   "score": 7
+  },
   {
    "id": "https://arxiv.org/abs/2611.35062",
    "source": "arxiv",
@@ -5600,32 +5847,6 @@
    "brief": "推出LifeVal基准，衡量AI帮助人们完成找托育、理财、政府文书等日常任务的能力。",
    "why": "衡量AI实用性的新基准，可讲AI能力边界。",
    "score": 5
-  },
-  {
-   "id": "https://openai.com/index/qodo-codex-plugin",
-   "source": "openai",
-   "sourceName": "OpenAI",
-   "title": "Qodo builds context into AI code review with Codex",
-   "link": "https://openai.com/index/qodo-codex-plugin",
-   "summary": "Qodo brings company knowledge and coding standards into Codex, helping developers catch P0 issues across repositories before opening a pull request.",
-   "ts": 1793577600,
-   "zh": "Qodo用Codex增强AI代码审查上下文",
-   "brief": "Qodo将企业知识与编码规范引入Codex，帮助开发者在提PR前发现P0问题。",
-   "why": "研发团队AI落地案例，可讲企业知识注入AI工具。",
-   "score": 6
-  },
-  {
-   "id": "https://openai.com/index/dan-driscoll-joins-openai",
-   "source": "openai",
-   "sourceName": "OpenAI",
-   "title": "OpenAI appoints Dan Driscoll as Senior Counselor for National Security Modernization",
-   "link": "https://openai.com/index/dan-driscoll-joins-openai",
-   "summary": "OpenAI appoints Dan Driscoll to advise on responsible AI for national security modernization, cyber resilience, and collaboration with U.S. allies.",
-   "ts": 1793577600,
-   "zh": "OpenAI任命国家安全现代化高级顾问",
-   "brief": "OpenAI任命Dan Driscoll为国家安全现代化高级顾问，负责负责任AI与网络韧性事务。",
-   "why": "显示AI与国家安全政策结合趋紧，关注合规风向。",
-   "score": 4
   }
  ]
 }
