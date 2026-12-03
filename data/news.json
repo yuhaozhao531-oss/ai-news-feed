@@ -1,11 +1,11 @@
 {
- "updated": 1796179881,
+ "updated": 1796265099,
  "sources": {
   "openai": {
    "name": "OpenAI",
    "ok": true,
-   "count": 26,
-   "new": 1
+   "count": 23,
+   "new": 6
   },
   "anthropic": {
    "name": "Anthropic",
@@ -22,26 +22,26 @@
   "deepmind": {
    "name": "Google DeepMind",
    "ok": true,
-   "count": 6,
-   "new": 2
+   "count": 4,
+   "new": 0
   },
   "google-ai": {
    "name": "Google AI",
    "ok": true,
-   "count": 7,
+   "count": 6,
    "new": 0
   },
   "huggingface": {
    "name": "Hugging Face",
    "ok": true,
    "count": 15,
-   "new": 2
+   "new": 3
   },
   "nvidia": {
    "name": "NVIDIA",
    "ok": true,
    "count": 18,
-   "new": 14
+   "new": 1
   },
   "aws-ml": {
    "name": "AWS 机器学习",
@@ -58,11 +58,76 @@
   "arxiv": {
    "name": "arXiv cs.AI",
    "ok": true,
-   "count": 8,
+   "count": 0,
    "new": 0
   }
  },
  "items": [
+  {
+   "id": "https://blogs.nvidia.com/blog/doe-genesis-mission-gtc-dc-26/",
+   "source": "nvidia",
+   "sourceName": "NVIDIA",
+   "title": "‘What Matters Is Doing It’: US Department of Energy’s Darío Gil and NVIDIA’s Ian Buck on Genesis Mission’s First Year",
+   "link": "https://blogs.nvidia.com/blog/doe-genesis-mission-gtc-dc-26/",
+   "summary": "In just one year, the U.S. Department of Energy (DOE)’s Genesis Mission has gone from executive order to hundreds of projects ranging from fusion energy to critical materials. Darío Gil, under secretary for science at the U.S. DOE, and Ian Buck, vice president of hyperscale and high-performance computing at NVIDIA, took stock of the Genesis […]",
+   "ts": 1796248698,
+   "zh": "美能源部Genesis Mission首年进展",
+   "brief": "美能源部与NVIDIA高管回顾Genesis Mission一年内从行政令到数百个项目的进展。",
+   "why": "政府主导AI科研加速，可作政策与前沿趋势素材。",
+   "score": 5
+  },
+  {
+   "id": "https://openai.com/index/the-demand-for-frontier-intelligence",
+   "source": "openai",
+   "sourceName": "OpenAI",
+   "title": "The demand for frontier intelligence",
+   "link": "https://openai.com/index/the-demand-for-frontier-intelligence",
+   "summary": "OpenAI Economic Research examines how business use of frontier reasoning models is growing and how usage varies across roles and capabilities.",
+   "ts": 1796241600,
+   "zh": "OpenAI研究：前沿推理模型企业需求增长",
+   "brief": "OpenAI经济研究分析企业使用前沿推理模型的增长及不同岗位使用差异。",
+   "why": "直接说明企业AI采用趋势，适合给老板讲落地节奏。",
+   "score": 9
+  },
+  {
+   "id": "https://openai.com/business/customer-stories/leave-a-nest",
+   "source": "openai",
+   "sourceName": "OpenAI",
+   "title": "How Leave a Nest’s CIO caught an outdated slide with his dot",
+   "link": "https://openai.com/business/customer-stories/leave-a-nest",
+   "summary": "The day before a seminar, George Yoshida’s dot spotted an outdated slide. The CIO of Leave a Nest shares how his dot also helps him handle IT requests in Slack.",
+   "ts": 1796241600,
+   "zh": "Leave a Nest CIO用dots发现过期幻灯片",
+   "brief": "Leave a Nest的CIO分享其dots助手在研讨会前发现过期幻灯片并处理Slack IT请求。",
+   "why": "具体企业日常AI助手案例，可作落地场景举例。",
+   "score": 6
+  },
+  {
+   "id": "https://huggingface.co/blog/allenai/molmoweb2",
+   "source": "huggingface",
+   "sourceName": "Hugging Face",
+   "title": "Introducing MolmoWeb 2: Advancing open visual web agents with reinforcement learning",
+   "link": "https://huggingface.co/blog/allenai/molmoweb2",
+   "summary": "",
+   "ts": 1796227163,
+   "zh": "MolmoWeb 2：强化学习推进开放视觉网页智能体",
+   "brief": "Hugging Face发布MolmoWeb 2，用强化学习提升开放视觉网页智能体能力。",
+   "why": "",
+   "score": 3
+  },
+  {
+   "id": "https://huggingface.co/blog/ServiceNow-AI/eva-bench-goes-multilingual",
+   "source": "huggingface",
+   "sourceName": "Hugging Face",
+   "title": "EVA-Bench Goes Multilingual: What English Scores Don't Tell You",
+   "link": "https://huggingface.co/blog/ServiceNow-AI/eva-bench-goes-multilingual",
+   "summary": "",
+   "ts": 1796224007,
+   "zh": "EVA-Bench推出多语言版本",
+   "brief": "Hugging Face介绍EVA-Bench多语言版本，指出英文分数无法反映其他语言表现。",
+   "why": "",
+   "score": 3
+  },
   {
    "id": "https://blogs.nvidia.com/blog/gtc-washington-dc-rev-lebaredian/",
    "source": "nvidia",
@@ -75,6 +140,71 @@
    "brief": "英伟达在GTC发布人形机器人与导航开放模型、安全认证机器人芯片及研究型人形机器人。",
    "why": "物理AI走向工厂，制造业老板可关注自动化升级窗口。",
    "score": 6
+  },
+  {
+   "id": "https://openai.com/index/expanding-our-salesforce-partnership",
+   "source": "openai",
+   "sourceName": "OpenAI",
+   "title": "OpenAI and Salesforce expand partnership to bring Salesforce workflows to ChatGPT and dots",
+   "link": "https://openai.com/index/expanding-our-salesforce-partnership",
+   "summary": "OpenAI and Salesforce expand their partnership to bring sales, marketing, and revenue operations workflows to ChatGPT and dots through the updated plugin.",
+   "ts": 1796173500,
+   "zh": "OpenAI与Salesforce扩大合作",
+   "brief": "双方扩大合作，通过更新插件把Salesforce销售、营销和营收运营工作流接入ChatGPT和dots。",
+   "why": "主流SaaS接入AI助手，企业系统集成方向参考。",
+   "score": 8
+  },
+  {
+   "id": "https://openai.com/business/customer-stories/godaddy",
+   "source": "openai",
+   "sourceName": "OpenAI",
+   "title": "How GoDaddy brings OpenAI Daybreak into everyday security work",
+   "link": "https://openai.com/business/customer-stories/godaddy",
+   "summary": "GoDaddy uses OpenAI Daybreak to accelerate code review and vulnerability triage, strengthen red teaming, and integrate security testing into product development.",
+   "ts": 1796169600,
+   "zh": "GoDaddy用OpenAI Daybreak做安全",
+   "brief": "GoDaddy用OpenAI Daybreak加速代码审查和漏洞分类，强化红队测试并融入产品开发。",
+   "why": "安全场景AI落地案例，可讲给技术管理者。",
+   "score": 7
+  },
+  {
+   "id": "https://openai.com/business/customer-stories/momentic",
+   "source": "openai",
+   "sourceName": "OpenAI",
+   "title": "Momentic builds software tests that adapt as products change",
+   "link": "https://openai.com/business/customer-stories/momentic",
+   "summary": "Using GPT-6.2 Sol and GPT-6 Luna, Momentic’s agents test workflows, bug-bash apps, diagnose failures, and more, freeing engineers to build.",
+   "ts": 1796169600,
+   "zh": "Momentic用GPT模型构建自适应软件测试",
+   "brief": "Momentic用GPT-6.2 Sol和GPT-6 Luna的智能体测试工作流、诊断故障，释放工程师精力。",
+   "why": "AI替代测试人力，研发降本案例可引用。",
+   "score": 7
+  },
+  {
+   "id": "https://openai.com/index/bringing-dots-to-more-people-in-chatgpt",
+   "source": "openai",
+   "sourceName": "OpenAI",
+   "title": "Bringing dots to more people in ChatGPT",
+   "link": "https://openai.com/index/bringing-dots-to-more-people-in-chatgpt",
+   "summary": "Dots are now available with ChatGPT Plus worldwide. Get a proactive assistant that handles everyday tasks, works across your apps, and helps at home and at work.",
+   "ts": 1796169600,
+   "zh": "ChatGPT Plus全球上线dots助手",
+   "brief": "dots现随ChatGPT Plus全球开放，可跨应用处理日常任务，兼顾家庭与工作。",
+   "why": "助手能力向个人与企业普及，影响员工工具选择。",
+   "score": 7
+  },
+  {
+   "id": "https://huggingface.co/blog/voice-code-bench",
+   "source": "huggingface",
+   "sourceName": "Hugging Face",
+   "title": "Voice Code Bench joins the Open ASR Leaderboard",
+   "link": "https://huggingface.co/blog/voice-code-bench",
+   "summary": "",
+   "ts": 1796169600,
+   "zh": "Voice Code Bench加入开放ASR排行榜",
+   "brief": "Hugging Face宣布Voice Code Bench加入Open ASR Leaderboard。",
+   "why": "",
+   "score": 2
   },
   {
    "id": "https://blogs.nvidia.com/blog/gtc-washington-dc-kari-briski-open-models/",
@@ -5678,175 +5808,6 @@
    "brief": "arXiv论文综述具身AI中的记忆机制，探讨历史经验如何影响智能体行动。",
    "why": "",
    "score": 2
-  },
-  {
-   "id": "https://huggingface.co/blog/transformers-mic",
-   "source": "huggingface",
-   "sourceName": "Hugging Face",
-   "title": "Transformers Model Integration Contracts",
-   "link": "https://huggingface.co/blog/transformers-mic",
-   "summary": "",
-   "ts": 1793664000,
-   "zh": "Transformers 模型集成契约",
-   "brief": "Hugging Face 发布 Transformers 模型集成契约文档，规范模型接入方式。",
-   "why": "",
-   "score": 2
-  },
-  {
-   "id": "https://openai.com/index/jill-hazelbaker-chief-corporate-affairs-officer",
-   "source": "openai",
-   "sourceName": "OpenAI",
-   "title": "OpenAI appoints Jill Hazelbaker as Chief Corporate Affairs Officer",
-   "link": "https://openai.com/index/jill-hazelbaker-chief-corporate-affairs-officer",
-   "summary": "Jill Hazelbaker will join OpenAI as Chief Corporate Affairs Officer, leading the company’s global communications and corporate positioning.",
-   "ts": 1793664000,
-   "zh": "OpenAI任命Jill Hazelbaker为首席企业事务官",
-   "brief": "Jill Hazelbaker将加入OpenAI任首席企业事务官，负责全球传播与公司定位。",
-   "why": "",
-   "score": 2
-  },
-  {
-   "id": "https://huggingface.co/blog/cwe-bench",
-   "source": "huggingface",
-   "sourceName": "Hugging Face",
-   "title": "CWE-bench v2: More coverage, quality, and transparency",
-   "link": "https://huggingface.co/blog/cwe-bench",
-   "summary": "",
-   "ts": 1793664000,
-   "zh": "CWE-bench v2：覆盖更广、质量更高",
-   "brief": "Hugging Face发布CWE-bench v2，提升漏洞评测基准的覆盖范围、质量与透明度。",
-   "why": "",
-   "score": 2
-  },
-  {
-   "id": "https://openai.com/index/rewarding-defenders-with-bigger-bug-bounties",
-   "source": "openai",
-   "sourceName": "OpenAI",
-   "title": "Rewarding defenders with bigger bug bounties",
-   "link": "https://openai.com/index/rewarding-defenders-with-bigger-bug-bounties",
-   "summary": "OpenAI is raising Security Bug Bounty rewards and introducing report quality, loyalty, and priority campaign bonuses for independent security researchers.",
-   "ts": 1793642400,
-   "zh": "OpenAI提高安全漏洞赏金奖励",
-   "brief": "OpenAI提高安全漏洞赏金金额，并新增报告质量、忠诚度和专项活动奖金。",
-   "why": "反映AI厂商对安全投入加码，企业选型可关注供应商安全机制。",
-   "score": 4
-  },
-  {
-   "id": "https://openai.com/index/preparing-our-next-security-sprint-to-harden-openai",
-   "source": "openai",
-   "sourceName": "OpenAI",
-   "title": "Preparing our next security sprint to harden OpenAI",
-   "link": "https://openai.com/index/preparing-our-next-security-sprint-to-harden-openai",
-   "summary": "OpenAI is preparing its next internal security sprint with Cathedral Systems to test and strengthen its defenses using AI.",
-   "ts": 1793642400,
-   "zh": "OpenAI筹备下一轮安全加固冲刺",
-   "brief": "OpenAI与Cathedral Systems合作筹备内部安全冲刺，用AI测试和强化防御。",
-   "why": "",
-   "score": 3
-  },
-  {
-   "id": "https://blog.google/innovation-and-ai/technology/ai/google-ai-updates-october-2026/",
-   "source": "google-ai",
-   "sourceName": "Google AI",
-   "title": "The latest AI news we announced in October 2026",
-   "link": "https://blog.google/innovation-and-ai/technology/ai/google-ai-updates-october-2026/",
-   "summary": "Animated carousel of images from AI posts in October",
-   "ts": 1793641500,
-   "zh": "谷歌2026年10月AI发布汇总",
-   "brief": "谷歌发布10月AI新闻汇总，以图片轮播形式呈现当月AI动态。",
-   "why": "",
-   "score": 3
-  },
-  {
-   "id": "https://aws.amazon.com/blogs/machine-learning/prepare-web-content-for-amazon-bedrock-knowledge-bases-with-crawl4ai/",
-   "source": "aws-ml",
-   "sourceName": "AWS 机器学习",
-   "title": "Prepare web content for Amazon Bedrock Knowledge Bases with Crawl4AI",
-   "link": "https://aws.amazon.com/blogs/machine-learning/prepare-web-content-for-amazon-bedrock-knowledge-bases-with-crawl4ai/",
-   "summary": "This post shows how to use Crawl4AI, an open source web crawler, as a content preparation layer for Amazon Bedrock Knowledge Bases, handling JavaScript rendering, selective extraction, and custom metadata enrichment before web content reaches an Amazon S3 data source.",
-   "ts": 1793639481,
-   "zh": "用Crawl4AI为Bedrock知识库准备网页内容",
-   "brief": "介绍用开源爬虫Crawl4AI作为Bedrock知识库内容预处理层，处理JS渲染与元数据。",
-   "why": "企业搭建知识库时的网页数据清洗方案，可作落地技术参考。",
-   "score": 5
-  },
-  {
-   "id": "https://aws.amazon.com/blogs/machine-learning/build-efficient-agents-with-knowledge-distillation-on-amazon-sagemaker-ai/",
-   "source": "aws-ml",
-   "sourceName": "AWS 机器学习",
-   "title": "Build efficient agents with knowledge distillation on Amazon SageMaker AI",
-   "link": "https://aws.amazon.com/blogs/machine-learning/build-efficient-agents-with-knowledge-distillation-on-amazon-sagemaker-ai/",
-   "summary": "Agentic assistants built on frontier models run a multi-step tool loop, and paying frontier prices on every step is hard to sustain at production scale. This post shows how to use sequence-level knowledge distillation (SeqKD) to transfer a frontier teacher's agentic behavior into a small, lower-cost student on Amazon SageMaker AI.",
-   "ts": 1793638891,
-   "zh": "在SageMaker上用知识蒸馏构建高效智能体",
-   "brief": "介绍用序列级知识蒸馏把前沿模型的智能体行为迁移到小模型以降低成本。",
-   "why": "智能体规模化成本过高，蒸馏降本是老板关心的落地账。",
-   "score": 7
-  },
-  {
-   "id": "https://aws.amazon.com/blogs/machine-learning/agentic-engineering-intelligence-with-amazon-nova-multimodal-embeddings-and-amazon-bedrock-agentcore/",
-   "source": "aws-ml",
-   "sourceName": "AWS 机器学习",
-   "title": "Agentic engineering intelligence with Amazon Nova Multimodal Embeddings and Amazon Bedrock AgentCore",
-   "link": "https://aws.amazon.com/blogs/machine-learning/agentic-engineering-intelligence-with-amazon-nova-multimodal-embeddings-and-amazon-bedrock-agentcore/",
-   "summary": "Learn how to build a multi-agent engineering assistant that compresses aerospace component substitution evaluation from days to minutes, using Amazon Nova Multimodal Embeddings, Amazon Bedrock AgentCore, and the Strands Agents SDK to assemble substitution evidence while keeping the engineer as the decision-maker.",
-   "ts": 1793638876,
-   "zh": "Nova多模态嵌入与AgentCore做工程智能",
-   "brief": "用Nova多模态嵌入、Bedrock AgentCore和Strands SDK构建多智能体工程助手，将评估从数天缩至数分钟。",
-   "why": "制造业多智能体落地案例，可讲给老板听降本增效。",
-   "score": 8
-  },
-  {
-   "id": "https://aws.amazon.com/blogs/machine-learning/how-circle-k-accelerated-devops-incident-triage-to-under-15-minutes-with-amazon-bedrock/",
-   "source": "aws-ml",
-   "sourceName": "AWS 机器学习",
-   "title": "How Circle K accelerated DevOps incident triage to under 15 minutes with Amazon Bedrock",
-   "link": "https://aws.amazon.com/blogs/machine-learning/how-circle-k-accelerated-devops-incident-triage-to-under-15-minutes-with-amazon-bedrock/",
-   "summary": "Circle K's DevOps team cut incident triage from 45-60 minutes to under 15 by building an agentic triage system on Amazon Bedrock. This post walks through the architecture, the initial Amazon Bedrock Flows implementation, the migration to Amazon Bedrock AgentCore, and the lessons learned from scaling it.",
-   "ts": 1793638858,
-   "zh": "Circle K用Bedrock将故障排查缩至15分钟",
-   "brief": "Circle K在Bedrock上构建智能体分诊系统，故障排查从45-60分钟降至15分钟内。",
-   "why": "零售企业AI运维落地案例，有前后对比数据，适合做内容。",
-   "score": 9
-  },
-  {
-   "id": "https://openai.com/index/scaling-git-at-openai",
-   "source": "openai",
-   "sourceName": "OpenAI",
-   "title": "Scaling Git at OpenAI",
-   "link": "https://openai.com/index/scaling-git-at-openai",
-   "summary": "How OpenAI built Pando, a Git-compatible backend designed for the scale of development that Codex makes possible.",
-   "ts": 1793633400,
-   "zh": "OpenAI如何为Codex规模扩展Git",
-   "brief": "OpenAI介绍自研Git兼容后端Pando，支撑Codex带来的大规模开发需求。",
-   "why": "",
-   "score": 3
-  },
-  {
-   "id": "https://openai.com/index/grid-protectors-program",
-   "source": "openai",
-   "sourceName": "OpenAI",
-   "title": "Introducing the Grid Protectors Program",
-   "link": "https://openai.com/index/grid-protectors-program",
-   "summary": "OpenAI’s Grid Protectors Program will work with utilities to help future compute campuses support grid reliability and protect consumer electricity costs.",
-   "ts": 1793631600,
-   "zh": "OpenAI推出电网保护者计划",
-   "brief": "OpenAI将与公用事业公司合作，帮助未来算力园区支持电网可靠性并保护用户电费。",
-   "why": "AI算力与能源成本议题，可关联企业AI基础设施趋势。",
-   "score": 4
-  },
-  {
-   "id": "https://openai.com/index/lifeval",
-   "source": "openai",
-   "sourceName": "OpenAI",
-   "title": "LifeVal",
-   "link": "https://openai.com/index/lifeval",
-   "summary": "Introducing LifeVal, a benchmark measuring how well AI helps people complete everyday tasks, from finding childcare to managing finances and government paperwork.",
-   "ts": 1793610000,
-   "zh": "OpenAI发布LifeVal日常任务基准",
-   "brief": "推出LifeVal基准，衡量AI帮助人们完成找托育、理财、政府文书等日常任务的能力。",
-   "why": "衡量AI实用性的新基准，可讲AI能力边界。",
-   "score": 5
   }
  ]
 }
