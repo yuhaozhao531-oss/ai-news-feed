@@ -1,11 +1,11 @@
 {
- "updated": 1796396292,
+ "updated": 1796423599,
  "sources": {
   "openai": {
    "name": "OpenAI",
    "ok": true,
-   "count": 23,
-   "new": 0
+   "count": 24,
+   "new": 1
   },
   "anthropic": {
    "name": "Anthropic",
@@ -34,8 +34,8 @@
   "huggingface": {
    "name": "Hugging Face",
    "ok": true,
-   "count": 16,
-   "new": 0
+   "count": 17,
+   "new": 1
   },
   "nvidia": {
    "name": "NVIDIA",
@@ -46,8 +46,8 @@
   "aws-ml": {
    "name": "AWS 机器学习",
    "ok": true,
-   "count": 10,
-   "new": 0
+   "count": 8,
+   "new": 1
   },
   "qwen": {
    "name": "通义千问",
@@ -59,10 +59,49 @@
    "name": "arXiv cs.AI",
    "ok": true,
    "count": 8,
-   "new": 8
+   "new": 0
   }
  },
  "items": [
+  {
+   "id": "https://openai.com/index/expanding-ai-access-california-government",
+   "source": "openai",
+   "sourceName": "OpenAI",
+   "title": "Expanding AI access for California’s public servants",
+   "link": "https://openai.com/index/expanding-ai-access-california-government",
+   "summary": "Eligible California state and local agencies can get ChatGPT Enterprise with no monthly platform fee per user and 50% off usage. Learn how to request a quote.",
+   "ts": 1796400000,
+   "zh": "OpenAI向加州公共机构开放企业版优惠",
+   "brief": "加州州及地方机构可免ChatGPT Enterprise每用户月平台费，用量费五折。",
+   "why": "政府客户采购模式与折扣力度，可作企业谈判与预算参考。",
+   "score": 7
+  },
+  {
+   "id": "https://aws.amazon.com/blogs/machine-learning/monitor-aws-quick-and-kiro-usage-and-adoption-across-your-organization/",
+   "source": "aws-ml",
+   "sourceName": "AWS 机器学习",
+   "title": "Monitor AWS Quick and Kiro usage and adoption across your organization",
+   "link": "https://aws.amazon.com/blogs/machine-learning/monitor-aws-quick-and-kiro-usage-and-adoption-across-your-organization/",
+   "summary": "AWS Quick provides native usage datasets that record who uses Quick and Kiro, how much, and where agent hours go. This post shows how to set up the four usage datasets, ask questions about them in plain language, control who can read them, and extend them with Kiro and organizational data.",
+   "ts": 1796399256,
+   "zh": "AWS推出Quick与Kiro使用监控数据集",
+   "brief": "AWS Quick提供原生用量数据集，记录谁在用、用多少、智能体工时去向。",
+   "why": "企业可量化AI工具使用与投入产出，适合讲AI治理与ROI。",
+   "score": 6
+  },
+  {
+   "id": "https://huggingface.co/blog/MultiverseComputingCAI/ash-a-compact-robot-model",
+   "source": "huggingface",
+   "sourceName": "Hugging Face",
+   "title": "Ash: a leading Physical AI model built for the edge",
+   "link": "https://huggingface.co/blog/MultiverseComputingCAI/ash-a-compact-robot-model",
+   "summary": "",
+   "ts": 1796398206,
+   "zh": "Hugging Face发布边缘端物理AI模型Ash",
+   "brief": "Hugging Face发布面向边缘设备的物理AI模型Ash。",
+   "why": "",
+   "score": 3
+  },
   {
    "id": "https://arxiv.org/abs/2612.04372",
    "source": "arxiv",
@@ -5795,84 +5834,6 @@
    "brief": "OpenAI案例：该机构从股票研究入手，开发AI工作流辅助组合经理比较观点、评估风险。",
    "why": "金融企业AI工作流落地样本，适合讲AI如何嵌入专业岗位。",
    "score": 7
-  },
-  {
-   "id": "https://aws.amazon.com/blogs/machine-learning/use-decision-models-with-amazon-bedrock-agentcore-evaluations/",
-   "source": "aws-ml",
-   "sourceName": "AWS 机器学习",
-   "title": "Use decision models with Amazon Bedrock AgentCore Evaluations",
-   "link": "https://aws.amazon.com/blogs/machine-learning/use-decision-models-with-amazon-bedrock-agentcore-evaluations/",
-   "summary": "Some agent-evaluation questions are narrow and repeatable, and decision models answer exactly that kind of question. This post shows how to connect two decision models, Jev and Strands Decider, to Amazon Bedrock AgentCore Evaluations through code-based evaluators, and how to validate a decision-model check before you gate a release on it.",
-   "ts": 1793817996,
-   "zh": "用决策模型配合Bedrock AgentCore评估",
-   "brief": "AWS介绍如何通过代码评估器把Jev和Strands Decider两个决策模型接入Amazon Bedrock AgentCore Evaluations，并验证决策模式。",
-   "why": "",
-   "score": 3
-  },
-  {
-   "id": "https://huggingface.co/blog/Dharma-AI/dharma-field-extractor",
-   "source": "huggingface",
-   "sourceName": "Hugging Face",
-   "title": "Dharma Field Extractor: Any Document In, Structured Fields in JSON Out",
-   "link": "https://huggingface.co/blog/Dharma-AI/dharma-field-extractor",
-   "summary": "",
-   "ts": 1793814610,
-   "zh": "Dharma字段提取器：文档转结构化JSON",
-   "brief": "Hugging Face发布Dharma Field Extractor，可将任意文档输入并输出结构化JSON字段。",
-   "why": "文档自动结构化是中小企业AI落地的高频场景，可作案例讲解。",
-   "score": 6
-  },
-  {
-   "id": "https://aws.amazon.com/blogs/machine-learning/smart-approvals-in-amazon-quick-human-oversight-where-it-matters/",
-   "source": "aws-ml",
-   "sourceName": "AWS 机器学习",
-   "title": "Smart Approvals in Amazon Quick: Human oversight where it matters",
-   "link": "https://aws.amazon.com/blogs/machine-learning/smart-approvals-in-amazon-quick-human-oversight-where-it-matters/",
-   "summary": "Smart Approvals in Amazon Quick reviews eligible agent actions within your existing controls, reducing unnecessary approval prompts while keeping consequential decisions with a person. See how policy sets the boundary, how a classifier reviews actions, and how AWS CloudTrail and Amazon CloudWatch Logs support audit.",
-   "ts": 1793809983,
-   "zh": "Amazon Quick 推出智能审批功能",
-   "brief": "Amazon Quick 新增智能审批，在现有管控内审核代理操作，减少不必要的审批提示，重要决策仍由人把关。",
-   "why": "企业部署AI代理时，可兼顾效率与人工监督，降低审批负担。",
-   "score": 7
-  },
-  {
-   "id": "https://aws.amazon.com/blogs/machine-learning/four-layers-of-context-engineering-for-production-ai-agents-how-deep-insight-applies-them-in-working-code/",
-   "source": "aws-ml",
-   "sourceName": "AWS 机器学习",
-   "title": "Four layers of context engineering for production AI agents: How Deep Insight applies them in working code",
-   "link": "https://aws.amazon.com/blogs/machine-learning/four-layers-of-context-engineering-for-production-ai-agents-how-deep-insight-applies-them-in-working-code/",
-   "summary": "In production AI agents, context management is the real bottleneck. This post presents a four-layer context engineering framework (architecture, prompts, file-based tools, and verification agents), implemented in working code from Deep Insight, an open source multi-agent data analysis solution on the Strands Agents SDK and Amazon Bedrock AgentCore.",
-   "ts": 1793809840,
-   "zh": "生产级AI代理的四层上下文工程框架",
-   "brief": "AWS 博客介绍 Deep Insight 开源多代理数据分析方案中落地的四层上下文工程框架及代码实现。",
-   "why": "给企业技术团队提供AI代理落地的工程方法论参考。",
-   "score": 6
-  },
-  {
-   "id": "https://aws.amazon.com/blogs/machine-learning/how-indegene-is-modernizing-and-scaling-enterprise-data-quality-in-life-sciences/",
-   "source": "aws-ml",
-   "sourceName": "AWS 机器学习",
-   "title": "How Indegene is modernizing and scaling enterprise data quality in life sciences",
-   "link": "https://aws.amazon.com/blogs/machine-learning/how-indegene-is-modernizing-and-scaling-enterprise-data-quality-in-life-sciences/",
-   "summary": "This post explores how Indegene built a production-grade, LLM-powered Data Quality Agent in its NEXT Unified Data Platform on AWS. The agent generates context-aware data quality rules, validates them, and produces ready-to-run SQL and Python under human-in-the-loop governance, helping life sciences organizations scale enterprise data quality.",
-   "ts": 1793809557,
-   "zh": "Indegene 用LLM代理提升生命科学数据质量",
-   "brief": "Indegene 在AWS上构建LLM驱动的数据质量代理，自动生成并校验规则、产出SQL和Python，并有人工审核。",
-   "why": "展示企业级AI代理落地案例，可作行业参考。",
-   "score": 7
-  },
-  {
-   "id": "https://aws.amazon.com/blogs/machine-learning/how-u-mobile-built-agentic-telco-operations-with-amazon-bedrock-agentcore/",
-   "source": "aws-ml",
-   "sourceName": "AWS 机器学习",
-   "title": "How U Mobile built agentic telco operations with Amazon Bedrock AgentCore",
-   "link": "https://aws.amazon.com/blogs/machine-learning/how-u-mobile-built-agentic-telco-operations-with-amazon-bedrock-agentcore/",
-   "summary": "U Mobile, Malaysia's newest 5G network provider, built AiDaH, an agentic AI operations platform on Amazon Bedrock AgentCore that moves beyond AI assistance to autonomous action across telco operations. Nine months after production launch, AiDaH handles over 150 operational scenarios across six divisions, cutting trouble tickets by up to 84.5%.",
-   "ts": 1793809413,
-   "zh": "U Mobile 用 Bedrock AgentCore 构建代理式运营",
-   "brief": "马来西亚U Mobile基于Amazon Bedrock AgentCore打造AiDaH运营平台，上线九个月覆盖六大领域150多个运营场景。",
-   "why": "电信行业自主AI运营的量化落地案例，适合讲给老板听。",
-   "score": 8
   }
  ]
 }
