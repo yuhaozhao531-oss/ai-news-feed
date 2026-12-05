@@ -1,10 +1,10 @@
 {
- "updated": 1796423599,
+ "updated": 1796457451,
  "sources": {
   "openai": {
    "name": "OpenAI",
    "ok": true,
-   "count": 24,
+   "count": 25,
    "new": 1
   },
   "anthropic": {
@@ -35,7 +35,7 @@
    "name": "Hugging Face",
    "ok": true,
    "count": 17,
-   "new": 1
+   "new": 0
   },
   "nvidia": {
    "name": "NVIDIA",
@@ -46,8 +46,8 @@
   "aws-ml": {
    "name": "AWS 机器学习",
    "ok": true,
-   "count": 8,
-   "new": 1
+   "count": 4,
+   "new": 0
   },
   "qwen": {
    "name": "通义千问",
@@ -57,9 +57,8 @@
   },
   "arxiv": {
    "name": "arXiv cs.AI",
-   "ok": true,
-   "count": 8,
-   "new": 0
+   "ok": false,
+   "error": "403 Client Error: Forbidden for url: https://export.arxiv.org/rss/cs.AI"
   }
  },
  "items": [
@@ -218,6 +217,19 @@
    "brief": "Hugging Face发布Qwen 4，主打设备端运行的前沿智能能力。",
    "why": "端侧模型成熟意味着企业可在本地部署AI，降低数据外泄风险。",
    "score": 7
+  },
+  {
+   "id": "https://openai.com/business/customer-stories/sierra-internal-ai-codex",
+   "source": "openai",
+   "sourceName": "OpenAI",
+   "title": "Sierra completes 3 months of work in 2 days with Codex",
+   "link": "https://openai.com/business/customer-stories/sierra-internal-ai-codex",
+   "summary": "Sierra uses Codex to build and scale an internal AI platform that helps employees find answers, prepare for meetings, ship code, and more.",
+   "ts": 1796342400,
+   "zh": "Sierra用Codex两天完成三个月工作量",
+   "brief": "OpenAI发布案例：Sierra用Codex搭建并扩展内部AI平台，帮助员工查资料、准备会议、写代码等。",
+   "why": "展示AI编程工具在企业内部提效的真实案例，可作落地参考。",
+   "score": 8
   },
   {
    "id": "https://blogs.nvidia.com/blog/gtc-washington-dc-gilad-shainer/",
@@ -5678,162 +5690,6 @@
    "brief": "Merge 用 GPT-6 Astra、ChatGPT 和 Codex 审查产品代码、支持营销并筹备销售材料。",
    "why": "展示中小企业用 AI 覆盖研发与营销的实操样板。",
    "score": 8
-  },
-  {
-   "id": "https://arxiv.org/abs/2611.05390",
-   "source": "arxiv",
-   "sourceName": "arXiv cs.AI",
-   "title": "Who May Overrule the Agent? Evidence-Gated Authority in LLM Review Institutions",
-   "link": "https://arxiv.org/abs/2611.05390",
-   "summary": "arXiv:2611.05390v1 Announce Type: new Abstract: Multi-agent language-model systems often add a reviewer to improve an upstream agent's decision. Yet a reviewer can both repair errors and replace decisions that were already correct. We study this as a problem of institutional jurisdiction: conditional on the same proposal, task information, model, and review output, when is the reviewer authorized to make its recommendation binding? We compare broad override authority with an evidence gate that permits replacement only after the reviewer produces a mechanically valid record of a binding-constra",
-   "ts": 1793854800,
-   "zh": "谁能否决AI代理？LLM审查机制中的证据门控权限",
-   "brief": "arXiv论文研究多代理系统中审查者何时应否决上游代理决策的权限边界问题。",
-   "why": "",
-   "score": 2
-  },
-  {
-   "id": "https://arxiv.org/abs/2611.05391",
-   "source": "arxiv",
-   "sourceName": "arXiv cs.AI",
-   "title": "Agent Harness Awareness: Turning Verified Telemetry into Operational Control for Tool-Using Agents",
-   "link": "https://arxiv.org/abs/2611.05391",
-   "summary": "arXiv:2611.05391v1 Announce Type: new Abstract: Tool descriptions tell an agent what an action can do, but they do not necessarily reveal whether that action is healthy or suitable at the moment of use. Execution harnesses often possess this information through monitors, traces, and recent failures while the model choosing the next action does not. We call this gap operational blindness. We introduce Agent Harness Awareness, a trust-separated design in which the host supplies a small, fresh, verified state snapshot before a consequential action while retaining measurement, enforcement, evaluat",
-   "ts": 1793854800,
-   "zh": "代理工具感知：将验证遥测转为运营控制",
-   "brief": "arXiv论文提出利用监控与失败记录判断工具调用当下是否健康可用。",
-   "why": "",
-   "score": 2
-  },
-  {
-   "id": "https://arxiv.org/abs/2611.05392",
-   "source": "arxiv",
-   "sourceName": "arXiv cs.AI",
-   "title": "Uncertainty-Aware Resource Orchestration for Agentic AI Systems",
-   "link": "https://arxiv.org/abs/2611.05392",
-   "summary": "arXiv:2611.05392v1 Announce Type: new Abstract: Agentic artificial intelligence (AI) systems powered by large language models (LLMs) execute as autonomous multi-step pipelines that dynamically invoke tools, integrate observations into memory, and iterate until a task is resolved or a resource budget is exhausted. Unlike classical workflows with fixed graphs, the aggregate compute, bandwidth, and end-to-end latency demands of such pipelines are unknown at dispatch time: they emerge at runtime from intermediate observations and stochastic token sampling, yielding heavy-tailed, multi-modal random",
-   "ts": 1793854800,
-   "zh": "面向代理式AI系统的不确定性感知资源编排",
-   "brief": "arXiv论文研究多步代理流水线在资源预算下的动态调度方法。",
-   "why": "",
-   "score": 2
-  },
-  {
-   "id": "https://arxiv.org/abs/2611.05393",
-   "source": "arxiv",
-   "sourceName": "arXiv cs.AI",
-   "title": "Challenge-Aware Knowledge Recruitment with Meta-Agent Supervision for Medical Multi-Agent Reasoning",
-   "link": "https://arxiv.org/abs/2611.05393",
-   "summary": "arXiv:2611.05393v1 Announce Type: new Abstract: Large language models perform strongly on standard medical QA but degrade on harder reasoning tasks, where multi-agent debate often fails to beat strong single-model prompting. We argue that a key limitation is that existing systems select experts and retrieve knowledge from the question alone, rather than from gaps that emerge during reasoning. We propose challenge-aware adaptive recruitment: an external CHALLENGER inspects the evolving reasoning trace and identifies specific factual or expertise gaps. These signals trigger targeted knowledge re",
-   "ts": 1793854800,
-   "zh": "面向医疗多代理推理的挑战感知知识招募",
-   "brief": "arXiv论文用元代理监督改进医疗多代理推理中的专家选择与协作。",
-   "why": "",
-   "score": 1
-  },
-  {
-   "id": "https://arxiv.org/abs/2611.05450",
-   "source": "arxiv",
-   "sourceName": "arXiv cs.AI",
-   "title": "Towards Robust Long-Lived Agents: Benchmarking Experience Lifecycles in Evolving Environments",
-   "link": "https://arxiv.org/abs/2611.05450",
-   "summary": "arXiv:2611.05450v1 Announce Type: new Abstract: As agents become more capable, they are moving beyond one-off tasks toward sustained assistance across successive user goals. Such assistance requires agents to discover how unfamiliar environments work, reuse what they learn across tasks, and keep that experience current as environments evolve. Existing benchmarks increasingly study experience reuse and adaptation, but provide limited insight into which parts of accumulated experience agents revise, retain, or lose. To address this gap, we introduce ReScopeBench, a benchmark for the experience l",
-   "ts": 1793854800,
-   "zh": "长期存活代理的经验生命周期基准测试",
-   "brief": "arXiv论文构建基准评估代理在变化环境中学习并复用经验的能力。",
-   "why": "",
-   "score": 2
-  },
-  {
-   "id": "https://arxiv.org/abs/2611.05512",
-   "source": "arxiv",
-   "sourceName": "arXiv cs.AI",
-   "title": "SlackBench: Benchmarking Agents on Collaborative Projects Grounded in Real Code Repositories",
-   "link": "https://arxiv.org/abs/2611.05512",
-   "summary": "arXiv:2611.05512v1 Announce Type: new Abstract: AI Agents are becoming digital coworkers that can browse the web, write code, run experiments, and assist humans over extended horizons. Yet existing benchmarks fall short of real knowledge work: many rely on synthetic data or isolated tasks, missing the complex, multi-party dynamics of collaborative projects, where critical information is scattered across conversations, code, and evolving decisions. Even simple workplace questions may require locating relevant channels and direct messages, recovering context from long discussions, inspecting rep",
-   "ts": 1793854800,
-   "zh": "SlackBench：基于真实代码仓库的协作代理基准",
-   "brief": "arXiv发布基于真实代码仓库协作项目的代理评测基准SlackBench。",
-   "why": "",
-   "score": 3
-  },
-  {
-   "id": "https://arxiv.org/abs/2611.05524",
-   "source": "arxiv",
-   "sourceName": "arXiv cs.AI",
-   "title": "MA-SafeDiffuser: Safe Multi-Agent Planning with Diffusion Probabilistic Models",
-   "link": "https://arxiv.org/abs/2611.05524",
-   "summary": "arXiv:2611.05524v1 Announce Type: new Abstract: We propose MA-SafeDiffuser, a multi-agent extension of SafeDiffuser that equips diffusion-based trajectory planners with finite-time diffusion invariance guarantees for joint-agent safety specifications. Building on the single-agent construction that embeds control barrier function (CBF) constraints into reverse-diffusion updates, we: (i) formalize joint safe sets as intersections of per-agent and pairwise barrier sets; (ii) derive centralized and decentralized (communication-aware) constrained denoising procedures with provable invariance under ",
-   "ts": 1793854800,
-   "zh": "MA-SafeDiffuser：扩散模型安全多代理规划",
-   "brief": "arXiv论文为扩散轨迹规划器加入多代理联合安全性的有限时间保证。",
-   "why": "",
-   "score": 1
-  },
-  {
-   "id": "https://arxiv.org/abs/2611.05542",
-   "source": "arxiv",
-   "sourceName": "arXiv cs.AI",
-   "title": "Towards Efficient Whole Page Ranking with One-Pass Inference",
-   "link": "https://arxiv.org/abs/2611.05542",
-   "summary": "arXiv:2611.05542v1 Announce Type: new Abstract: Whole-page ranking jointly optimizes advertisements and organic content to balance business outcomes and user engagement under complex layout and business constraints. Existing non-autoregressive (NAR) approaches enable efficient page generation but typically score candidate items independently of previously selected items, limiting their ability to capture order-dependent interactions. Autoregressive (AR) methods address this limitation through sequential conditioning, but incur substantial inference overhead that challenges large-scale deployme",
-   "ts": 1793854800,
-   "zh": "单次推理的高效整页排序方法",
-   "brief": "arXiv论文提出用一次推理完成广告与自然内容联合整页排序的方法。",
-   "why": "",
-   "score": 1
-  },
-  {
-   "id": "https://openai.com/index/setting-new-standard-responsible-ai-infrastructure",
-   "source": "openai",
-   "sourceName": "OpenAI",
-   "title": "Setting a new standard for responsible AI infrastructure",
-   "link": "https://openai.com/index/setting-new-standard-responsible-ai-infrastructure",
-   "summary": "OpenAI introduces its National Community Compact and Compute Campus Policy Blueprint to protect local resources, create jobs, and guide responsible AI infrastructure development.",
-   "ts": 1793844000,
-   "zh": "OpenAI 发布负责任 AI 基础设施新标准",
-   "brief": "OpenAI 推出国家社区契约与算力园区政策蓝图，旨在保护本地资源、创造就业。",
-   "why": "AI 基建政策风向，涉及合规与地方关系，值得关注。",
-   "score": 6
-  },
-  {
-   "id": "https://openai.com/ads/customers/flipsnack",
-   "source": "openai",
-   "sourceName": "OpenAI",
-   "title": "Flipsnack grows product signups with conversion optimization",
-   "link": "https://openai.com/ads/customers/flipsnack",
-   "summary": "Flipsnack focused its ChatGPT Ads campaigns on getting people to try its product, growing registrations while lowering the cost per signup.",
-   "ts": 1793839515,
-   "zh": "Flipsnack用转化优化提升产品注册",
-   "brief": "OpenAI案例：Flipsnack用ChatGPT广告聚焦试用转化，注册增长且单注册成本下降。",
-   "why": "AI广告投放降本获客的案例，可讲给关注增长的老板。",
-   "score": 5
-  },
-  {
-   "id": "https://huggingface.co/blog/phonon-tts",
-   "source": "huggingface",
-   "sourceName": "Hugging Face",
-   "title": "A Closer Look at Phonon TTS. Launching High-Quality On-Device Speech That Tops the Benchmarks.",
-   "link": "https://huggingface.co/blog/phonon-tts",
-   "summary": "",
-   "ts": 1793836800,
-   "zh": "Phonon TTS：端侧高质量语音合成登顶榜单",
-   "brief": "Hugging Face 介绍 Phonon TTS，可在设备端运行并刷新语音合成基准测试成绩。",
-   "why": "端侧语音方案可降低企业客服/培训语音应用成本与隐私风险。",
-   "score": 6
-  },
-  {
-   "id": "https://openai.com/index/franklin-templeton",
-   "source": "openai",
-   "sourceName": "OpenAI",
-   "title": "Franklin Templeton uses OpenAI to support investment research",
-   "link": "https://openai.com/index/franklin-templeton",
-   "summary": "Starting with equity research, Franklin Templeton is developing AI workflows to help portfolio managers compare research views and examine investment risks.",
-   "ts": 1793836800,
-   "zh": "富兰克林邓普顿用OpenAI支持投资研究",
-   "brief": "OpenAI案例：该机构从股票研究入手，开发AI工作流辅助组合经理比较观点、评估风险。",
-   "why": "金融企业AI工作流落地样本，适合讲AI如何嵌入专业岗位。",
-   "score": 7
   }
  ]
 }
