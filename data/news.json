@@ -1,5 +1,5 @@
 {
- "updated": 1796515910,
+ "updated": 1796543024,
  "sources": {
   "openai": {
    "name": "OpenAI",
@@ -46,7 +46,7 @@
   "aws-ml": {
    "name": "AWS 机器学习",
    "ok": true,
-   "count": 4,
+   "count": 3,
    "new": 0
   },
   "qwen": {
@@ -57,9 +57,8 @@
   },
   "arxiv": {
    "name": "arXiv cs.AI",
-   "ok": true,
-   "count": 0,
-   "new": 0
+   "ok": false,
+   "error": "403 Client Error: Forbidden for url: https://export.arxiv.org/rss/cs.AI"
   }
  },
  "items": [
@@ -5392,110 +5391,6 @@
    "brief": "OpenAI宣布与Hacktron合作，用前沿AI发现自身系统漏洞、测试第三方服务连接并强化防御。",
    "why": "关系不大，可作AI安全话题素材。",
    "score": 3
-  },
-  {
-   "id": "https://arxiv.org/abs/2611.06962",
-   "source": "arxiv",
-   "sourceName": "arXiv cs.AI",
-   "title": "Formalizing inverse problems in the age of AI: possibilities, pitfalls, and an invitation",
-   "link": "https://arxiv.org/abs/2611.06962",
-   "summary": "arXiv:2611.06962v1 Announce Type: new Abstract: Proof assistants such as Lean check mathematical proofs down to the axioms, and AI agents have recently made writing such proofs cheap. We describe AutoIP, a Lean library in which classical linear regularization theory, together with the functional analysis it rests on, has been autoformalized by AI agents. A machine-checked proof certifies only the formal statement it proves, so the remaining human task is to confirm that each formal statement says what was intended. We organize the library around this task: a reviewer compares the formal statem",
-   "ts": 1793941200,
-   "zh": "AI时代反问题的形式化：可能、陷阱与邀请",
-   "brief": "arXiv发布论文，介绍Lean库AutoIP，将经典线性正则化理论形式化。",
-   "why": "",
-   "score": 2
-  },
-  {
-   "id": "https://arxiv.org/abs/2611.06989",
-   "source": "arxiv",
-   "sourceName": "arXiv cs.AI",
-   "title": "The Two-Ledger Model: Transaction-Grain Cost Accounting for Multi-Agent AI Systems Across Clouds, Models, and Systems of Record",
-   "link": "https://arxiv.org/abs/2611.06989",
-   "summary": "arXiv:2611.06989v1 Announce Type: new Abstract: Enterprises run business transactions through multi-agent AI systems spanning clouds, large language models (LLMs), orchestration harnesses, and systems of record. Finance receives AI cost only at settlement grain, aggregated by SKU and charge period. The business question (what did this order, claim, or case cost in AI?) cannot be answered from billing data, because providers never see enterprise transaction boundaries. The FinOps Open Cost and Usage Specification (FOCUS) gives billing data one schema across providers but remains settlement-grai",
-   "ts": 1793941200,
-   "zh": "双账本模型：多智能体AI系统的交易级成本核算",
-   "brief": "arXiv论文提出双账本模型，按交易粒度核算跨云、跨模型的多智能体AI成本。",
-   "why": "AI成本核算颗粒度问题，直接关系企业AI投入的财务可见性。",
-   "score": 7
-  },
-  {
-   "id": "https://arxiv.org/abs/2611.06995",
-   "source": "arxiv",
-   "sourceName": "arXiv cs.AI",
-   "title": "Autonomous AI Agents Systematically Diverge From Human Preferences in Proof Formalization",
-   "link": "https://arxiv.org/abs/2611.06995",
-   "summary": "arXiv:2611.06995v1 Announce Type: new Abstract: Artificial intelligence (AI) systems have ushered in a new age of proof abundance, but helping humans understand these proofs requires new attention to the differences in how AI agents and humans pursue a proof-making task. We present \"simulated collaboration\", a methodology that allows us to examine two key questions: (1) the relative attention AI agents pay to surface syntax or, conversely, deeper underlying semantics, and (2) how and where AI agent preferences for what to do next diverge from human preferences. On a set of nine major human col",
-   "ts": 1793941200,
-   "zh": "自主AI智能体在证明形式化中系统性偏离人类偏好",
-   "brief": "arXiv研究比较AI智能体与人类在证明构建任务中的行为差异。",
-   "why": "",
-   "score": 2
-  },
-  {
-   "id": "https://arxiv.org/abs/2611.06996",
-   "source": "arxiv",
-   "sourceName": "arXiv cs.AI",
-   "title": "Trust Responsive Runtime Authorization for Agentic AI with Empirical Characterization of Policy Behavior and Parameter Sensitivity",
-   "link": "https://arxiv.org/abs/2611.06996",
-   "summary": "arXiv:2611.06996v1 Announce Type: new Abstract: The policy that converts runtime estimates of an autonomous agent's condition into operational authority is rarely specified or measured. We empirically characterize the Trust Responsive Authorization Policy (TRAP), which maps an Authorization Readiness Score (ARS), a weighted combination of runtime trust, operational stability, and contextual risk, onto discrete authorization levels through an asymmetric rule: escalation requires consecutive observations above a band edge plus a margin, while a sharp drop in readiness restricts authority at once",
-   "ts": 1793941200,
-   "zh": "面向智能体AI的信任响应式运行时授权",
-   "brief": "arXiv论文实证刻画TRAP授权策略，将智能体运行时状态映射为操作权限。",
-   "why": "智能体权限管控机制，对企业AI治理与风控有参考价值。",
-   "score": 5
-  },
-  {
-   "id": "https://arxiv.org/abs/2611.07048",
-   "source": "arxiv",
-   "sourceName": "arXiv cs.AI",
-   "title": "Adapting the Process of Adaptation: Darwinian, Lamarckian, and Agent-Directed Evolution in AI",
-   "link": "https://arxiv.org/abs/2611.07048",
-   "summary": "arXiv:2611.07048v1 Announce Type: new Abstract: Evolution has shaped intelligence for billions of years. Artificial intelligence (AI) now raises a striking possibility: intelligence may begin to direct its own evolution. As AI agents become capable of modifying and evaluating their own behavior, how quickly could they improve, and how can that improvement remain safe? We develop a theoretical framework comparing Darwinian, Lamarckian, and agent-directed evolution following environmental change. Darwinian evolution relies on natural selection, Lamarckian evolution adds inherited learning, and a",
-   "ts": 1793941200,
-   "zh": "适应之适应：AI中的达尔文、拉马克与智能体导向演化",
-   "brief": "arXiv论文探讨AI智能体自我修改与评估行为带来的演化路径问题。",
-   "why": "",
-   "score": 2
-  },
-  {
-   "id": "https://arxiv.org/abs/2611.07051",
-   "source": "arxiv",
-   "sourceName": "arXiv cs.AI",
-   "title": "Closed-Loop Agent Evaluation: Layered Measurement and Self-Calibration",
-   "link": "https://arxiv.org/abs/2611.07051",
-   "summary": "arXiv:2611.07051v1 Announce Type: new Abstract: Once an agent is live, teams want to know whether it is doing its job, not just whether it throws errors. Yet most evaluation is one-off: a benchmark run, a look at traces, a single score. Its conclusions neither check themselves nor reach the agent. We propose closed-loop evaluation, an evaluation method for deployed agents. It models evaluation as performance estimation under biased raters and censored outcomes, and it requires every level's conclusion to trace back to atomic data and to be computed by versioned rules. The method covers four le",
-   "ts": 1793941200,
-   "zh": "闭环智能体评估：分层测量与自校准",
-   "brief": "arXiv论文提出智能体上线后的分层评估与自校准方法，替代一次性评测。",
-   "why": "解决企业AI上线后“是否真在干活”的持续评估难题。",
-   "score": 6
-  },
-  {
-   "id": "https://arxiv.org/abs/2611.07066",
-   "source": "arxiv",
-   "sourceName": "arXiv cs.AI",
-   "title": "Cooperative Multi-Agent Reinforcement Learning via Epigraph-Form Guided Exploration",
-   "link": "https://arxiv.org/abs/2611.07066",
-   "summary": "arXiv:2611.07066v1 Announce Type: new Abstract: Discovering cooperative behavior in multi-agent reinforcement learning (MARL) is challenging due to the combinatorial complexity of joint state-action spaces, which hinders the emergence of coordinated behaviors from trial-and-error alone. Intrinsic rewards are often used to aid discovery, but naively combining them with team objectives can distort the learning signal, compromising task performance. In this paper, we propose EFXPLORER, a constrained exploration framework that maximizes exploration objectives subject to a constraint that preserves",
-   "ts": 1793941200,
-   "zh": "基于上镜图引导探索的合作多智能体强化学习",
-   "brief": "arXiv论文用上镜图形式引导探索，提升多智能体强化学习的协作行为发现。",
-   "why": "",
-   "score": 1
-  },
-  {
-   "id": "https://arxiv.org/abs/2611.07073",
-   "source": "arxiv",
-   "sourceName": "arXiv cs.AI",
-   "title": "When Verification Is Not Agreement: Cross-Agent LLM-to-Dafny Formalization",
-   "link": "https://arxiv.org/abs/2611.07073",
-   "summary": "arXiv:2611.07073v1 Announce Type: new Abstract: A verified Dafny postcondition certifies that a formula holds, but it does not guarantee that the result was reached through genuine independent reasoning. We introduce a cross-agent formalization protocol where a Specifier model translates clinical trial criteria into a Dafny predicate, and an Implementer model writes an operational method checked against it. A same-model control establishes that even with no capability gap, independent re-extraction from identical text agrees only 59.3% of the time. Evaluating four model configurations on 96 cl",
-   "ts": 1793941200,
-   "zh": "验证不等于共识：跨智能体LLM到Dafny形式化",
-   "brief": "arXiv论文提出跨智能体形式化协议，用Specifier模型翻译临床文本并验证。",
-   "why": "",
-   "score": 2
   }
  ]
 }
