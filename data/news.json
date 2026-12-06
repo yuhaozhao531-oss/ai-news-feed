@@ -1,5 +1,5 @@
 {
- "updated": 1796543024,
+ "updated": 1796579833,
  "sources": {
   "openai": {
    "name": "OpenAI",
@@ -57,8 +57,9 @@
   },
   "arxiv": {
    "name": "arXiv cs.AI",
-   "ok": false,
-   "error": "403 Client Error: Forbidden for url: https://export.arxiv.org/rss/cs.AI"
+   "ok": true,
+   "count": 0,
+   "new": 0
   }
  },
  "items": [
@@ -5261,136 +5262,6 @@
    "brief": "AWS宣布SageMaker推理端点支持NVIDIA MIG，可将单GPU划分为硬件隔离分区，分别运行不同模型。",
    "why": "降低中小企业多模型部署的GPU成本，可作为降本案例讲。",
    "score": 6
-  },
-  {
-   "id": "https://aws.amazon.com/blogs/machine-learning/taxonomy-of-agentic-primitives-in-amazon-quick/",
-   "source": "aws-ml",
-   "sourceName": "AWS 机器学习",
-   "title": "Taxonomy of agentic primitives in Amazon Quick",
-   "link": "https://aws.amazon.com/blogs/machine-learning/taxonomy-of-agentic-primitives-in-amazon-quick/",
-   "summary": "As we built Amazon Quick, its agents grew from answering questions to taking actions, and the same primitives kept getting rebuilt under different names. This post shares the taxonomy we converged on — triggers, agents, capabilities, and learned context — found by decomposing agentic work into four plain questions: When, What, Who, and How.",
-   "ts": 1793986485,
-   "zh": "亚马逊Quick智能体原语分类体系",
-   "brief": "AWS分享构建Quick时归纳的智能体原语分类：触发器、智能体、能力与习得上下文四类。",
-   "why": "给企业设计AI工作流提供通用框架，适合做方法论内容。",
-   "score": 6
-  },
-  {
-   "id": "https://aws.amazon.com/blogs/machine-learning/serverless-mcp-server-for-ai-agent-data-lake-access-on-amazon-ecs-fargate/",
-   "source": "aws-ml",
-   "sourceName": "AWS 机器学习",
-   "title": "Serverless MCP server for AI agent data lake access on Amazon ECS Fargate",
-   "link": "https://aws.amazon.com/blogs/machine-learning/serverless-mcp-server-for-ai-agent-data-lake-access-on-amazon-ecs-fargate/",
-   "summary": "Learn how to build a serverless Model Context Protocol (MCP) server on Amazon ECS with AWS Fargate that gives AI agents secure, metadata-driven access to an enterprise data lake. Exposing a new dataset requires only a JSON file, with no per-dataset integration code.",
-   "ts": 1793985193,
-   "zh": "ECS Fargate上的无服务器MCP数据湖服务",
-   "brief": "AWS介绍在ECS Fargate上构建无服务器MCP服务器，让AI智能体安全访问企业数据湖，新增数据集只需JSON配置。",
-   "why": "企业接入自有数据的低成本方案，可讲落地路径。",
-   "score": 7
-  },
-  {
-   "id": "https://aws.amazon.com/blogs/machine-learning/govern-ai-agent-access-with-okta-cross-app-access-and-amazon-bedrock-agentcore-part-2/",
-   "source": "aws-ml",
-   "sourceName": "AWS 机器学习",
-   "title": "Govern AI agent access with Okta Cross App Access and Amazon Bedrock AgentCore – Part 2",
-   "link": "https://aws.amazon.com/blogs/machine-learning/govern-ai-agent-access-with-okta-cross-app-access-and-amazon-bedrock-agentcore-part-2/",
-   "summary": "In Part 1 you built one governed agent. Part 2 scales the pattern to an enterprise: Amazon Bedrock AgentCore Gateway becomes the single front door and redeems Okta's grant, Cedar policies bind each tool to the agent, a second agent runs on Amazon EKS, and AgentCore Observability traces every allow and deny beside Okta's log in Amazon CloudWatch.",
-   "ts": 1793984963,
-   "zh": "用Okta与AgentCore治理AI智能体访问（下）",
-   "brief": "第二部分将单智能体治理模式扩展到企业级：AgentCore Gateway统一入口、Cedar策略绑定工具、可观测性追踪。",
-   "why": "企业AI权限治理与合规参考，适合讲安全落地。",
-   "score": 7
-  },
-  {
-   "id": "https://aws.amazon.com/blogs/machine-learning/govern-ai-agent-access-with-okta-cross-app-access-and-amazon-bedrock-agentcore-part-1/",
-   "source": "aws-ml",
-   "sourceName": "AWS 机器学习",
-   "title": "Govern AI agent access with Okta Cross App Access and Amazon Bedrock AgentCore – Part 1",
-   "link": "https://aws.amazon.com/blogs/machine-learning/govern-ai-agent-access-with-okta-cross-app-access-and-amazon-bedrock-agentcore-part-1/",
-   "summary": "An AI agent that acts for a user raises an identity question that per-app OAuth and service accounts leave open: which agent may act for which user, and how you stop it. In this first post of two, you build a task agent on Amazon Bedrock AgentCore that governs access through Okta Cross App Access and AgentCore Identity, and enforces each user's authority.",
-   "ts": 1793984958,
-   "zh": "用Okta与AgentCore治理AI智能体访问（上）",
-   "brief": "第一篇介绍在Bedrock AgentCore上构建任务智能体，通过Okta跨应用访问控制智能体代用户操作的权限。",
-   "why": "回应老板关心的AI权限与账号安全，可做科普。",
-   "score": 6
-  },
-  {
-   "id": "https://aws.amazon.com/blogs/machine-learning/how-greenlight-financial-built-an-autonomous-soc-solution-on-amazon-bedrock-agentcore/",
-   "source": "aws-ml",
-   "sourceName": "AWS 机器学习",
-   "title": "How Greenlight Financial built an autonomous SOC solution on Amazon Bedrock AgentCore",
-   "link": "https://aws.amazon.com/blogs/machine-learning/how-greenlight-financial-built-an-autonomous-soc-solution-on-amazon-bedrock-agentcore/",
-   "summary": "Greenlight Financial resolves more than 90% of up to 4,000 monthly security and risk cases without human intervention using Luna, a tiered multi-agent system on Amazon Bedrock AgentCore. This post covers the architecture, episodic memory for continuous learning, and the expansion from SOC operations into financial risk triage.",
-   "ts": 1793984105,
-   "zh": "Greenlight用AgentCore构建自主安全运营",
-   "brief": "Greenlight Financial用基于AgentCore的分层多智能体系统Luna，每月自动处理最多4000起安全风险事件中的90%以上。",
-   "why": "高说服力企业自动化案例，适合讲AI替代重复岗位。",
-   "score": 9
-  },
-  {
-   "id": "https://aws.amazon.com/blogs/machine-learning/taxbit-assist-a-grounded-role-aware-ai-agent-on-amazon-bedrock-agentcore/",
-   "source": "aws-ml",
-   "sourceName": "AWS 机器学习",
-   "title": "Taxbit Assist: A grounded, role-aware AI agent on Amazon Bedrock AgentCore",
-   "link": "https://aws.amazon.com/blogs/machine-learning/taxbit-assist-a-grounded-role-aware-ai-agent-on-amazon-bedrock-agentcore/",
-   "summary": "Taxbit built Taxbit Assist, a cited, permission-aware AI assistant embedded in its enterprise dashboard, on Amazon Bedrock AgentCore. This post shows how they grounded answers in a curated knowledge base, enforced role-aware and region-compliant safety, and continuously measured answer quality on live production traffic.",
-   "ts": 1793983782,
-   "zh": "Taxbit基于AgentCore的角色感知AI助手",
-   "brief": "Taxbit在企业仪表盘中嵌入可引用来源、按权限与地区合规的AI助手，并持续在线评测回答质量。",
-   "why": "展示企业级AI助手的合规与质量管控做法。",
-   "score": 8
-  },
-  {
-   "id": "https://aws.amazon.com/blogs/machine-learning/extend-claude-code-to-remote-sessions-on-amazon-bedrock-agentcore-with-security-controls/",
-   "source": "aws-ml",
-   "sourceName": "AWS 机器学习",
-   "title": "Extend Claude Code to remote sessions on Amazon Bedrock AgentCore with security controls",
-   "link": "https://aws.amazon.com/blogs/machine-learning/extend-claude-code-to-remote-sessions-on-amazon-bedrock-agentcore-with-security-controls/",
-   "summary": "Run Claude Code as a remote agent on Amazon Bedrock AgentCore. Each coding task runs in its own isolated session in your AWS account, every model call goes through Amazon Bedrock, and the result comes back as a GitHub pull request you review and merge.",
-   "ts": 1793983558,
-   "zh": "Claude Code 可远程运行于 Amazon Bedrock",
-   "brief": "AWS 发布方案，将 Claude Code 作为远程代理运行在 Bedrock AgentCore，每个编码任务在独立隔离会话中执行，结果以 GitHub PR 返回。",
-   "why": "企业可借此在自有 AWS 账户内安全试用 AI 编码代理，关注权限与代码审查流程。",
-   "score": 7
-  },
-  {
-   "id": "https://blogs.nvidia.com/blog/telco-open-source-tools-research-6g-networks/",
-   "source": "nvidia",
-   "sourceName": "NVIDIA",
-   "title": "How NVIDIA Open Source Tools Are Helping Researchers Build Next-Generation 6G Networks",
-   "link": "https://blogs.nvidia.com/blog/telco-open-source-tools-research-6g-networks/",
-   "summary": "A year ago, NVIDIA open sourced its Aerial wireless software, joining Sionna and a broader suite of open source tools for accelerating next-generation 6G network development. Together, they give researchers a foundation for testing ideas, comparing results and building on each other’s work — connecting simulation and AI training with experiments on real over-the-air wireless […]",
-   "ts": 1793980835,
-   "zh": "NVIDIA 开源工具助力 6G 网络研究",
-   "brief": "NVIDIA 介绍其开源 Aerial 无线软件及 Sionna 等工具，为 6G 研究提供测试与对比基础。",
-   "why": "",
-   "score": 2
-  },
-  {
-   "id": "https://huggingface.co/blog/allenai/toyblocks",
-   "source": "huggingface",
-   "sourceName": "Hugging Face",
-   "title": "ToyBlocks: A controlled world for robot learning and evaluation",
-   "link": "https://huggingface.co/blog/allenai/toyblocks",
-   "summary": "",
-   "ts": 1793973648,
-   "zh": "ToyBlocks：机器人学习与评测的受控环境",
-   "brief": "Hugging Face 发布 ToyBlocks，一个用于机器人学习与评测的受控世界环境。",
-   "why": "",
-   "score": 2
-  },
-  {
-   "id": "https://openai.com/index/partnering-with-hacktron",
-   "source": "openai",
-   "sourceName": "OpenAI",
-   "title": "Partnering with Hacktron to find vulnerabilities in OpenAI’s systems",
-   "link": "https://openai.com/index/partnering-with-hacktron",
-   "summary": "OpenAI is partnering with Hacktron to find vulnerabilities, test connections with third-party services, and strengthen defenses with frontier AI.",
-   "ts": 1793952000,
-   "zh": "OpenAI与Hacktron合作排查系统漏洞",
-   "brief": "OpenAI宣布与Hacktron合作，用前沿AI发现自身系统漏洞、测试第三方服务连接并强化防御。",
-   "why": "关系不大，可作AI安全话题素材。",
-   "score": 3
   }
  ]
 }
