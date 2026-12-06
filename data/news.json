@@ -1,17 +1,17 @@
 {
- "updated": 1796493986,
+ "updated": 1796515910,
  "sources": {
   "openai": {
    "name": "OpenAI",
    "ok": true,
-   "count": 26,
-   "new": 1
+   "count": 25,
+   "new": 0
   },
   "anthropic": {
    "name": "Anthropic",
    "ok": true,
    "count": 2,
-   "new": 1
+   "new": 0
   },
   "anthropic-eng": {
    "name": "Anthropic 工程博客",
@@ -5496,110 +5496,6 @@
    "brief": "arXiv论文提出跨智能体形式化协议，用Specifier模型翻译临床文本并验证。",
    "why": "",
    "score": 2
-  },
-  {
-   "id": "https://huggingface.co/blog/open-asr-leaderboard-liva",
-   "source": "huggingface",
-   "sourceName": "Hugging Face",
-   "title": "Egyptian and Nigerian English join the Open ASR Leaderboard",
-   "link": "https://huggingface.co/blog/open-asr-leaderboard-liva",
-   "summary": "",
-   "ts": 1793923200,
-   "zh": "Open ASR 榜单新增埃及与尼日利亚英语",
-   "brief": "Hugging Face 的 Open ASR 语音识别排行榜新增埃及英语和尼日利亚英语两个语种。",
-   "why": "",
-   "score": 2
-  },
-  {
-   "id": "https://openai.com/index/measuring-how-ai-agents-handle-wet-lab-science",
-   "source": "openai",
-   "sourceName": "OpenAI",
-   "title": "Measuring how AI agents handle everyday wet-lab science",
-   "link": "https://openai.com/index/measuring-how-ai-agents-handle-wet-lab-science",
-   "summary": "OpenAI introduces BioBasicsBench, a 100-task benchmark measuring how well AI agents interpret raw experimental data and handle everyday wet-lab science.",
-   "ts": 1793923200,
-   "zh": "OpenAI发布湿实验室AI智能体基准",
-   "brief": "OpenAI推出BioBasicsBench，含100项任务，衡量AI智能体解读原始实验数据和处理日常湿实验室工作的能力。",
-   "why": "偏科研场景，对中小企业老板关联弱。",
-   "score": 2
-  },
-  {
-   "id": "https://www.anthropic.com/research/components-of-agent-memory",
-   "source": "anthropic-eng",
-   "sourceName": "Anthropic 工程博客",
-   "title": "The components of agent memory",
-   "link": "https://www.anthropic.com/research/components-of-agent-memory",
-   "summary": "For Claude to learn from experience, it has to decide what’s worth remembering before it knows what’s next. Here’s how “dreaming” helps it organize memory and correct mistakes.",
-   "ts": 1793923200,
-   "zh": "Anthropic解析智能体记忆的组成",
-   "brief": "Anthropic工程博客介绍Claude如何通过“做梦”机制整理记忆、纠正错误，从而从经验中学习。",
-   "why": "帮助理解AI智能体长期记忆能力边界。",
-   "score": 4
-  },
-  {
-   "id": "https://aws.amazon.com/blogs/machine-learning/getting-started-with-web-answer-on-amazon-bedrock-agentcore/",
-   "source": "aws-ml",
-   "sourceName": "AWS 机器学习",
-   "title": "Getting started with Web Answer on Amazon Bedrock AgentCore",
-   "link": "https://aws.amazon.com/blogs/machine-learning/getting-started-with-web-answer-on-amazon-bedrock-agentcore/",
-   "summary": "Web Answer on Amazon Bedrock AgentCore returns a synthesized, source-cited answer to a natural-language question in a single tool call, with no search, retrieve, synthesize, and citation pipeline to build. Learn how it works and how to add it to an AgentCore Gateway and call it from an agent.",
-   "ts": 1793912664,
-   "zh": "Amazon Bedrock AgentCore 推出 Web Answer 功能",
-   "brief": "Web Answer 在单次工具调用中返回带来源引用的合成答案，无需自建搜索、检索、合成与引用流程。",
-   "why": "企业做知识问答类 Agent 可省去自建检索管线，降低落地成本。",
-   "score": 7
-  },
-  {
-   "id": "https://blogs.nvidia.com/blog/vera-cpu-highest-throughput-fastest-agents/",
-   "source": "nvidia",
-   "sourceName": "NVIDIA",
-   "title": "Vera Delivers the Best of Both Worlds: Highest Throughput and Fastest Agents",
-   "link": "https://blogs.nvidia.com/blog/vera-cpu-highest-throughput-fastest-agents/",
-   "summary": "AI agents do more than generate answers. They search for information, query databases, write and test code and take action. Each of those steps relies on a CPU, with agents moving between GPU reasoning and CPU execution throughout a task. As businesses put more agents to work, AI factories need CPUs that can execute those […]",
-   "ts": 1793908841,
-   "zh": "NVIDIA 发布 Vera CPU，主打高吞吐与快速 Agent",
-   "brief": "NVIDIA 称 Agent 任务在 GPU 推理与 CPU 执行间切换，Vera 面向 AI 工厂的 CPU 需求。",
-   "why": "提示企业评估 Agent 部署时需关注 CPU 配套，而非只买 GPU。",
-   "score": 6
-  },
-  {
-   "id": "https://openai.com/index/cultfit-builds-with-codex",
-   "source": "openai",
-   "sourceName": "OpenAI",
-   "title": "Cult.fit builds operational muscle with Codex",
-   "link": "https://openai.com/index/cultfit-builds-with-codex",
-   "summary": "Cult.fit is using Codex to help teams across functions build tools, move faster, and change how work gets done.",
-   "ts": 1793908800,
-   "zh": "Cult.fit用Codex打造运营能力",
-   "brief": "OpenAI案例：Cult.fit用Codex帮助各部门构建工具、加快工作节奏。",
-   "why": "企业跨部门用AI编程工具提效的落地案例，可作培训素材。",
-   "score": 7
-  },
-  {
-   "id": "https://huggingface.co/blog/nvidia/cosmos-interactive-world-simulation",
-   "source": "huggingface",
-   "sourceName": "Hugging Face",
-   "title": "New NVIDIA Cosmos 3 Open Models for Interactive World Simulation",
-   "link": "https://huggingface.co/blog/nvidia/cosmos-interactive-world-simulation",
-   "summary": "",
-   "ts": 1793907316,
-   "zh": "NVIDIA 发布 Cosmos 3 交互式世界模拟开放模型",
-   "brief": "Hugging Face 上发布 NVIDIA Cosmos 3 系列开放模型，用于交互式世界模拟。",
-   "why": "",
-   "score": 3
-  },
-  {
-   "id": "https://aws.amazon.com/blogs/machine-learning/how-amazon-marketplace-evaluates-content-quality-with-amazon-sagemaker-ai/",
-   "source": "aws-ml",
-   "sourceName": "AWS 机器学习",
-   "title": "How Amazon Marketplace evaluates content quality with Amazon SageMaker AI",
-   "link": "https://aws.amazon.com/blogs/machine-learning/how-amazon-marketplace-evaluates-content-quality-with-amazon-sagemaker-ai/",
-   "summary": "Learn how Amazon Marketplace evaluates A+ Content quality at scale on Amazon SageMaker AI by rendering each product page as a single snapshot, scoring it with a vision-language model fused with OCR readability signals in a CatBoost classifier, and using SHAP to turn each decision into prioritized, actionable recommendations for selling partners.",
-   "ts": 1793902003,
-   "zh": "亚马逊用 SageMaker AI 评估商品页内容质量",
-   "brief": "Marketplace 将商品页渲染为快照，用视觉语言模型结合 OCR 信号与 CatBoost 打分，并用 SHAP 解释。",
-   "why": "可作为企业用 AI 做内容质检与自动化审核的落地参考案例。",
-   "score": 7
   }
  ]
 }
