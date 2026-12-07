@@ -1,5 +1,5 @@
 {
- "updated": 1796579833,
+ "updated": 1796602798,
  "sources": {
   "openai": {
    "name": "OpenAI",
@@ -34,7 +34,7 @@
   "huggingface": {
    "name": "Hugging Face",
    "ok": true,
-   "count": 17,
+   "count": 16,
    "new": 0
   },
   "nvidia": {
@@ -5249,19 +5249,6 @@
    "brief": "Anthropic发布面向高难度技术工作的Claude Fable 5.2与Mythos 5.2，称在编程、金融与科学领域创下新标杆。",
    "why": "新模型能力升级，影响企业AI工具选型与复杂任务自动化边界。",
    "score": 7
-  },
-  {
-   "id": "https://aws.amazon.com/blogs/machine-learning/sagemaker-inference-now-supports-multi-instance-gpu-to-maximize-gpu-utilization-for-model-endpoints/",
-   "source": "aws-ml",
-   "sourceName": "AWS 机器学习",
-   "title": "SageMaker Inference now supports Multi-Instance GPU to maximize GPU utilization for model endpoints",
-   "link": "https://aws.amazon.com/blogs/machine-learning/sagemaker-inference-now-supports-multi-instance-gpu-to-maximize-gpu-utilization-for-model-endpoints/",
-   "summary": "Amazon SageMaker Inference now supports GPU partitioning with NVIDIA Multi-Instance GPU (MIG), which divides one GPU into hardware-isolated partitions so you can run a different model in each or take a right-sized fraction of a newer accelerator. This post shows how two optional API fields place one model per partition, and what we measured against a whole older GPU.",
-   "ts": 1793988060,
-   "zh": "SageMaker推理支持多实例GPU分区",
-   "brief": "AWS宣布SageMaker推理端点支持NVIDIA MIG，可将单GPU划分为硬件隔离分区，分别运行不同模型。",
-   "why": "降低中小企业多模型部署的GPU成本，可作为降本案例讲。",
-   "score": 6
   }
  ]
 }
