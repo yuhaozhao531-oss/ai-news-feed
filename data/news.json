@@ -1,10 +1,10 @@
 {
- "updated": 1796602798,
+ "updated": 1796650900,
  "sources": {
   "openai": {
    "name": "OpenAI",
    "ok": true,
-   "count": 25,
+   "count": 23,
    "new": 0
   },
   "anthropic": {
@@ -58,11 +58,115 @@
   "arxiv": {
    "name": "arXiv cs.AI",
    "ok": true,
-   "count": 0,
-   "new": 0
+   "count": 8,
+   "new": 8
   }
  },
  "items": [
+  {
+   "id": "https://arxiv.org/abs/2612.06323",
+   "source": "arxiv",
+   "sourceName": "arXiv cs.AI",
+   "title": "Why Personalized LLM Agents Fail at Implicit Preference Updates",
+   "link": "https://arxiv.org/abs/2612.06323",
+   "summary": "arXiv:2612.06323v1 Announce Type: new Abstract: Alignment between a user and a personalized assistant is not a static achievement. Circumstances evolve, and users typically communicate these shifts through life events rather than explicit declarations. Whether a preference revision successfully registers with the assistant is therefore a property of the coupled interaction system rather than a capability of the model in isolation. We introduce a novel diagnostic framework that rigorously isolates implicit event-to-preference inference from standard memory retrieval. Evaluating nine models on 2",
+   "ts": 1796619600,
+   "zh": "个性化LLM智能体为何难以识别用户偏好变化",
+   "brief": "arXiv新论文研究个性化助手无法及时捕捉用户通过生活事件隐含表达的偏好变化。",
+   "why": "提醒企业：AI客服/助手需定期人工校准，别全托管。",
+   "score": 3
+  },
+  {
+   "id": "https://arxiv.org/abs/2612.06334",
+   "source": "arxiv",
+   "sourceName": "arXiv cs.AI",
+   "title": "SWO: Structured Workflow Optimization for Self-Improving AI Agents",
+   "link": "https://arxiv.org/abs/2612.06334",
+   "summary": "arXiv:2612.06334v1 Announce Type: new Abstract: Reliable deployment of AI agents still requires substantial human effort to inspect failures, identify root causes, modify the appropriate workflow component, and repeatedly re-evaluate the system. This challenge becomes more severe as agent workflows grow more complex and failures can arise from prompts, tools, routing logic, workflow structure, or code. We introduce Structured Workflow Optimization (SWO), an evaluation-driven framework for iterative agent self-improvement. SWO provides the meta-optimizer with three forms of structured context: ",
+   "ts": 1796619600,
+   "zh": "SWO：面向自改进AI智能体的结构化工作流优化",
+   "brief": "提出SWO方法，自动定位智能体失败根因并修改工作流组件，减少人工排查。",
+   "why": "智能体运维成本有望下降，可关注后续工程化落地。",
+   "score": 4
+  },
+  {
+   "id": "https://arxiv.org/abs/2612.06341",
+   "source": "arxiv",
+   "sourceName": "arXiv cs.AI",
+   "title": "OwnPI: Your Own Principal Investigator",
+   "link": "https://arxiv.org/abs/2612.06341",
+   "summary": "arXiv:2612.06341v1 Announce Type: new Abstract: AI research agents increasingly support tasks across the scientific process, yet coordinating these tasks into a sustained research workflow remains challenging. Here, we present a research agent, OwnPI, designed to achieve end-to-end research from an initial question through the preparation of a scientific manuscript and its accompanying materials. OwnPI currently focuses on neuroscience and closely related areas, and its architecture separates a general research core from domain-specific extensions. The core organizes work into stages, applies ",
+   "ts": 1796619600,
+   "zh": "OwnPI：可自主完成端到端科研流程的AI研究智能体",
+   "brief": "发布研究智能体OwnPI，尝试从选题到产出协调完整科研工作流。",
+   "why": "",
+   "score": 2
+  },
+  {
+   "id": "https://arxiv.org/abs/2612.06351",
+   "source": "arxiv",
+   "sourceName": "arXiv cs.AI",
+   "title": "TRACE: Benchmarking Agentic Causal Estimation from Text under Covariate and Posterior Shift",
+   "link": "https://arxiv.org/abs/2612.06351",
+   "summary": "arXiv:2612.06351v1 Announce Type: new Abstract: Average treatment effect (ATE) estimation is central to causal inference, but extending it to settings with open-ended text covariates is not straightforward. An estimator must connect information in individual narratives to a target-population effect, even when source and target populations differ in their covariates and causal mechanisms. Large language models (LLMs) can interpret text and perform mathematical reasoning, but those abilities alone do not ensure reliable effect estimates. To study this gap, we introduce TRACE-Bench, an end-to-end",
+   "ts": 1796619600,
+   "zh": "TRACE：文本协变量与后验漂移下的智能体因果估计基准",
+   "brief": "提出TRACE基准，评估从开放式文本中估计平均处理效应的智能体能力。",
+   "why": "",
+   "score": 1
+  },
+  {
+   "id": "https://arxiv.org/abs/2612.06375",
+   "source": "arxiv",
+   "sourceName": "arXiv cs.AI",
+   "title": "Nomi-Mem: Hippocampus-Neocortex-Inspired Sparse-Dense Memory Self-Organization for LLM Agents",
+   "link": "https://arxiv.org/abs/2612.06375",
+   "summary": "arXiv:2612.06375v1 Announce Type: new Abstract: Memory is essential for LLM agents to retain and reuse information, but reliable associative access remains challenging over extended interactions. Relevant evidence may span temporally distant interactions, yet existing methods often decouple associative memory organization from fine-grained evidence retrieval and therefore miss related information. Inspired by hippocampus-neocortex interactions in human memory, we propose Nomi-Mem, a sparse-dense memory self-organization framework for LLM agents. Within the resulting memory bank, Sparse Attract",
+   "ts": 1796619600,
+   "zh": "Nomi-Mem：类脑稀疏-稠密记忆自组织机制",
+   "brief": "借鉴海马体-新皮层结构，为LLM智能体设计长程交互中的联想记忆组织方法。",
+   "why": "",
+   "score": 2
+  },
+  {
+   "id": "https://arxiv.org/abs/2612.06379",
+   "source": "arxiv",
+   "sourceName": "arXiv cs.AI",
+   "title": "Interpretability Needs Four Levels: Recognition, Behavior, Decision, and Prediction",
+   "link": "https://arxiv.org/abs/2612.06379",
+   "summary": "arXiv:2612.06379v1 Announce Type: new Abstract: We propose four compositional levels of intelligence as a framework for interpreting machine learning models: Recognition, Behavior, Decision, and Prediction. Recognizing an object identifies what it is, and knowing its behavior specifies what it does and what an agent can do with it. A decision selects a path through those possibilities toward a goal. Next-token prediction and passive probabilistic extrapolation can operate at any level. Level 4 Prediction asks a different question: how would events unfold over time if the agent made a different",
+   "ts": 1796619600,
+   "zh": "可解释性需要四个层次：识别、行为、决策与预测",
+   "brief": "提出识别、行为、决策、预测四层组合框架，用于解释机器学习模型。",
+   "why": "",
+   "score": 2
+  },
+  {
+   "id": "https://arxiv.org/abs/2612.06384",
+   "source": "arxiv",
+   "sourceName": "arXiv cs.AI",
+   "title": "From Confidence to Reliability: Error-Controlled Online LLM Judging with Adaptive JEV Cascades",
+   "link": "https://arxiv.org/abs/2612.06384",
+   "summary": "arXiv:2612.06384v1 Announce Type: new Abstract: Large language models (LLMs) are widely used as judges, yet controlling their error rates in online settings remains challenging. Existing selective judging methods offer statistical error guarantees but typically require pre-deployment calibration data, which may be unavailable in online scenarios, whereas JEV-based cascading leverages informative native confidence scores to reduce reliance on such data but lacks explicit error control. To address this gap, we propose JASCO (Judging with Adaptive Selective Cascades Online), a closed-loop framewo",
+   "ts": 1796619600,
+   "zh": "从置信到可靠：自适应级联的在线LLM评判误差控制",
+   "brief": "提出自适应JEV级联方法，在无需预部署校准数据下控制LLM评判的在线错误率。",
+   "why": "若用于AI质检/审核，可降低误判风险，值得关注。",
+   "score": 4
+  },
+  {
+   "id": "https://arxiv.org/abs/2612.06385",
+   "source": "arxiv",
+   "sourceName": "arXiv cs.AI",
+   "title": "HARNESS-SHIFT: Evidence-Guided Self-Modification of Agent Harnesses Under Workflow Shift",
+   "link": "https://arxiv.org/abs/2612.06385",
+   "summary": "arXiv:2612.06385v1 Announce Type: new Abstract: In self-evolving agents, edits to the scaffolding around a large language model (LLM) can pass the same regression tests yet yield different decisions under distribution shift. We introduce HARNESS-SHIFT, a procedure for revising decision rules in LLM agents. It acquires outcomes where admissible edits disagree and saves their consensus with the original policy as a fallback. We characterize what diagnostic queries can identify and bound accuracy changes by the fraction of inputs on which an admissible edit can change a decision. Of 24 simulated ",
+   "ts": 1796619600,
+   "zh": "HARNESS-SHIFT：工作流漂移下智能体框架的自修改",
+   "brief": "提出在分布漂移下修订LLM智能体决策规则的方法，解决回归测试通过但决策变化问题。",
+   "why": "",
+   "score": 3
+  },
   {
    "id": "https://openai.com/index/joint-statement-recent-advances-cryptography",
    "source": "openai",
