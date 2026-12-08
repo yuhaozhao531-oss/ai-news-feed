@@ -1,10 +1,10 @@
 {
- "updated": 1796650900,
+ "updated": 1796704051,
  "sources": {
   "openai": {
    "name": "OpenAI",
    "ok": true,
-   "count": 23,
+   "count": 19,
    "new": 0
   },
   "anthropic": {
@@ -22,32 +22,32 @@
   "deepmind": {
    "name": "Google DeepMind",
    "ok": true,
-   "count": 4,
+   "count": 3,
    "new": 0
   },
   "google-ai": {
    "name": "Google AI",
    "ok": true,
    "count": 7,
-   "new": 0
+   "new": 1
   },
   "huggingface": {
    "name": "Hugging Face",
    "ok": true,
-   "count": 16,
-   "new": 0
+   "count": 17,
+   "new": 1
   },
   "nvidia": {
    "name": "NVIDIA",
    "ok": true,
    "count": 18,
-   "new": 0
+   "new": 2
   },
   "aws-ml": {
    "name": "AWS 机器学习",
    "ok": true,
-   "count": 3,
-   "new": 0
+   "count": 20,
+   "new": 20
   },
   "qwen": {
    "name": "通义千问",
@@ -59,10 +59,309 @@
    "name": "arXiv cs.AI",
    "ok": true,
    "count": 8,
-   "new": 8
+   "new": 0
   }
  },
  "items": [
+  {
+   "id": "https://blogs.nvidia.com/blog/reindustrializing-america-advanced-semiconductors-supply-chains/",
+   "source": "nvidia",
+   "sourceName": "NVIDIA",
+   "title": "American Manufacturing Needs You, NVIDIA’s Suppliers Say",
+   "link": "https://blogs.nvidia.com/blog/reindustrializing-america-advanced-semiconductors-supply-chains/",
+   "summary": "In many ways, the new industrial revolution underway can seem like something from a distant future. Detailed simulations show how to build and operate a factory before the first construction shovel hits the dirt. Robotics working alongside people on factory floors are making everything from cars to supercomputers as safely and efficiently as possible. But […]",
+   "ts": 1796684746,
+   "zh": "英伟达供应商谈美国制造业回归",
+   "brief": "英伟达发布文章，介绍其供应商在美国新建工厂、用仿真与机器人参与制造的情况。",
+   "why": "",
+   "score": 2
+  },
+  {
+   "id": "https://blogs.nvidia.com/blog/neurips-open-models-research/",
+   "source": "nvidia",
+   "sourceName": "NVIDIA",
+   "title": "NVIDIA Open Models Invite Researchers to Break Ground Across Fields",
+   "link": "https://blogs.nvidia.com/blog/neurips-open-models-research/",
+   "summary": "Researchers are best equipped to solve the problems that have long stumped their fields. At NeurIPS, one of the world’s top machine learning conferences, NVIDIA is equipping researchers with open models they can own and adapt to tackle those challenges. The conference takes place through Saturday, Dec. 12, in Sydney, with satellite events in Atlanta […]",
+   "ts": 1796681357,
+   "zh": "英伟达在NeurIPS开放模型供研究使用",
+   "brief": "英伟达在NeurIPS大会上向研究人员开放可自行拥有和调整的模型。",
+   "why": "",
+   "score": 3
+  },
+  {
+   "id": "https://aws.amazon.com/blogs/machine-learning/introducing-training-model-deployment-and-observability-capabilities-for-sagemaker-hyperpod-eks-in-sagemaker-studio/",
+   "source": "aws-ml",
+   "sourceName": "AWS 机器学习",
+   "title": "Introducing training, model deployment, and observability capabilities for SageMaker HyperPod EKS in SageMaker Studio",
+   "link": "https://aws.amazon.com/blogs/machine-learning/introducing-training-model-deployment-and-observability-capabilities-for-sagemaker-hyperpod-eks-in-sagemaker-studio/",
+   "summary": "Amazon SageMaker HyperPod now brings training job submission, model deployment, and observability into Amazon SageMaker Studio. Data scientists can submit PyTorch and Ray training jobs, deploy models, and diagnose workloads through single-page forms and embedded metrics and logs, without writing Kubernetes manifests or running kubectl commands.",
+   "ts": 1796678442,
+   "zh": "SageMaker HyperPod EKS新增训练部署与观测能力",
+   "brief": "SageMaker Studio中可直接提交PyTorch和Ray训练任务、部署模型并查看指标日志，无需写Kubernetes。",
+   "why": "",
+   "score": 3
+  },
+  {
+   "id": "https://blog.google/innovation-and-ai/technology/developers-tools/kaggle-ai-evaluation-intensive-course-january-2027/",
+   "source": "google-ai",
+   "sourceName": "Google AI",
+   "title": "Join Google and Kaggle’s new AI Evaluation Intensive",
+   "link": "https://blog.google/innovation-and-ai/technology/developers-tools/kaggle-ai-evaluation-intensive-course-january-2027/",
+   "summary": "Abstract intersecting boxes",
+   "ts": 1796666400,
+   "zh": "谷歌与Kaggle推出AI评估强化课程",
+   "brief": "谷歌与Kaggle联合推出AI评估主题的强化学习项目，现已开放报名。",
+   "why": "",
+   "score": 3
+  },
+  {
+   "id": "https://aws.amazon.com/blogs/machine-learning/high-performance-document-and-image-search-using-a-multi-tiered-cache-with-amazon-bedrock-agentcore-and-amazon-elasticache/",
+   "source": "aws-ml",
+   "sourceName": "AWS 机器学习",
+   "title": "High-performance document and image search using a multi-tiered cache with Amazon Bedrock AgentCore and Amazon ElastiCache",
+   "link": "https://aws.amazon.com/blogs/machine-learning/high-performance-document-and-image-search-using-a-multi-tiered-cache-with-amazon-bedrock-agentcore-and-amazon-elasticache/",
+   "summary": "Conversational document agents re-download, re-extract, and re-invoke vision models on every follow-up question, even when the document has not changed. This post builds a multi-tiered cache on Amazon Bedrock AgentCore and Amazon ElastiCache that processes each document once and serves every follow-up turn from cache at sub-millisecond latency.",
+   "ts": 1796663311,
+   "zh": "用多级缓存加速文档与图像检索",
+   "brief": "基于Bedrock AgentCore与ElastiCache构建多级缓存，文档只处理一次即可服务后续追问。",
+   "why": "",
+   "score": 4
+  },
+  {
+   "id": "https://aws.amazon.com/blogs/machine-learning/unify-multi-service-authentication-for-ai-agents-with-agentcore-gateway/",
+   "source": "aws-ml",
+   "sourceName": "AWS 机器学习",
+   "title": "Unify multi-service authentication for AI agents with AgentCore Gateway",
+   "link": "https://aws.amazon.com/blogs/machine-learning/unify-multi-service-authentication-for-ai-agents-with-agentcore-gateway/",
+   "summary": "If you build AI agents that reach multiple backend services, you juggle a different credential for each one. Amazon Bedrock AgentCore Gateway unifies them behind a single MCP endpoint using three outbound authentication strategies (3LO, 2LO, and IAM), so your agent code handles no credentials.",
+   "ts": 1796662458,
+   "zh": "AgentCore Gateway统一AI代理多服务认证",
+   "brief": "AgentCore Gateway用单一MCP端点整合3LO、2LO和IAM三种出站认证，代理代码无需管理凭证。",
+   "why": "",
+   "score": 4
+  },
+  {
+   "id": "https://aws.amazon.com/blogs/machine-learning/how-commonwealth-bank-of-australia-built-agentic-data-lineage/",
+   "source": "aws-ml",
+   "sourceName": "AWS 机器学习",
+   "title": "How Commonwealth Bank of Australia built agentic data lineage",
+   "link": "https://aws.amazon.com/blogs/machine-learning/how-commonwealth-bank-of-australia-built-agentic-data-lineage/",
+   "summary": "Commonwealth Bank of Australia and the AWS Generative AI Innovation Center built CommDataIQ, an agentic data lineage application on Amazon Bedrock AgentCore and Amazon Neptune Analytics. It answers natural-language questions about the bank's data estate and simulates downstream impact in seconds, cutting impact analysis time by more than 50%.",
+   "ts": 1796661913,
+   "zh": "澳洲联邦银行构建代理式数据血缘应用",
+   "brief": "澳联邦银行与AWS共建CommDataIQ，用自然语言查询数据资产并秒级模拟下游影响。",
+   "why": "银行级代理落地案例，可作企业AI项目参考。",
+   "score": 7
+  },
+  {
+   "id": "https://aws.amazon.com/blogs/machine-learning/phoenix-aws-quick-user-group-gets-hands-on-with-agentic-ai/",
+   "source": "aws-ml",
+   "sourceName": "AWS 机器学习",
+   "title": "Phoenix AWS Quick User Group gets hands-on with agentic AI",
+   "link": "https://aws.amazon.com/blogs/machine-learning/phoenix-aws-quick-user-group-gets-hands-on-with-agentic-ai/",
+   "summary": "The Phoenix Area AWS Quick User Group met at the Amazon PHX12 office in Tempe, Arizona for a live, hands-on workshop. Attendees built agents, schedules, and workflows in AWS Quick, worked through the latest releases, and shared their own use cases. This post recaps the day and shows how to find or start a user group in your city.",
+   "ts": 1796660710,
+   "zh": "凤凰城AWS用户组实操代理式AI",
+   "brief": "凤凰城AWS用户组举办线下实操工作坊，参与者用AWS Quick搭建代理、调度和工作流。",
+   "why": "",
+   "score": 2
+  },
+  {
+   "id": "https://aws.amazon.com/blogs/machine-learning/bring-dashboards-datasets-and-agents-into-one-aws-quick-conversation/",
+   "source": "aws-ml",
+   "sourceName": "AWS 机器学习",
+   "title": "Bring dashboards, datasets, and agents into one AWS Quick conversation",
+   "link": "https://aws.amazon.com/blogs/machine-learning/bring-dashboards-datasets-and-agents-into-one-aws-quick-conversation/",
+   "summary": "Most organizations keep their numbers in vetted dashboards and governed datasets, yet users still have to know which one holds the answer. This post shows an architecture that brings dashboards, datasets, and agents into one AWS Quick conversation, using MCP and Amazon Bedrock AgentCore so the right source answers each question without the user naming it.",
+   "ts": 1796660674,
+   "zh": "AWS Quick打通仪表盘数据集与代理对话",
+   "brief": "介绍用MCP和AgentCore把仪表盘、数据集与代理整合进同一对话的架构。",
+   "why": "",
+   "score": 4
+  },
+  {
+   "id": "https://aws.amazon.com/blogs/machine-learning/migrate-your-microsoft-copilot-agents-to-aws-quick/",
+   "source": "aws-ml",
+   "sourceName": "AWS 机器学习",
+   "title": "Migrate your Microsoft Copilot agents to AWS Quick",
+   "link": "https://aws.amazon.com/blogs/machine-learning/migrate-your-microsoft-copilot-agents-to-aws-quick/",
+   "summary": "If you have built agents in Microsoft Copilot, that investment doesn't have to be stranded when you move to AWS Quick. This post shows how to use the Agent To Quick Skill workflow to adapt a Copilot agent for AWS Quick: choosing a skill or an agent, capturing the source configuration, remapping knowledge and tools, and evaluating the result.",
+   "ts": 1796660667,
+   "zh": "将微软Copilot代理迁移至AWS Quick",
+   "brief": "介绍用Agent To Quick Skill工作流把Copilot代理适配迁移到AWS Quick的方法。",
+   "why": "",
+   "score": 3
+  },
+  {
+   "id": "https://aws.amazon.com/blogs/machine-learning/enforce-content-safety-with-guardrails-with-policy-in-amazon-bedrock-agentcore/",
+   "source": "aws-ml",
+   "sourceName": "AWS 机器学习",
+   "title": "Enforce content safety with guardrails with Policy in Amazon Bedrock AgentCore",
+   "link": "https://aws.amazon.com/blogs/machine-learning/enforce-content-safety-with-guardrails-with-policy-in-amazon-bedrock-agentcore/",
+   "summary": "Learn how to enforce content safety on an agent and a tool behind an Amazon Bedrock AgentCore Gateway. With Policy in AgentCore and native Amazon Bedrock Guardrails, you evaluate requests and tool outputs at the gateway boundary and block harmful content before it reaches your agent, without adding agent code.",
+   "ts": 1796660530,
+   "zh": "AgentCore用Policy强制内容安全护栏",
+   "brief": "在网关边界用Policy与Bedrock Guardrails评估请求和工具输出，拦截有害内容。",
+   "why": "合规护栏是企业上代理的必备环节。",
+   "score": 6
+  },
+  {
+   "id": "https://aws.amazon.com/blogs/machine-learning/best-practices-for-reducing-image-summarization-costs-with-prompt-engineering-strategies/",
+   "source": "aws-ml",
+   "sourceName": "AWS 机器学习",
+   "title": "Best practices for reducing image summarization costs with prompt engineering strategies",
+   "link": "https://aws.amazon.com/blogs/machine-learning/best-practices-for-reducing-image-summarization-costs-with-prompt-engineering-strategies/",
+   "summary": "These prompt engineering strategies reduced image summarization inference costs while improving quality: task decomposition, anti-fabrication guardrails, and tier-specific prompt tuning. The post also shares a multi-judge evaluation framework for validating quality improvements in vision-language pipelines.",
+   "ts": 1796660450,
+   "zh": "提示工程降低图像摘要成本的最佳实践",
+   "brief": "通过任务分解、防编造护栏和分层提示调优降低图像摘要推理成本并提升质量。",
+   "why": "",
+   "score": 4
+  },
+  {
+   "id": "https://aws.amazon.com/blogs/machine-learning/governed-ai-at-scale-how-cnx-built-dwight-on-amazon-bedrock/",
+   "source": "aws-ml",
+   "sourceName": "AWS 机器学习",
+   "title": "Governed AI at scale: How CNX built Dwight on Amazon Bedrock",
+   "link": "https://aws.amazon.com/blogs/machine-learning/governed-ai-at-scale-how-cnx-built-dwight-on-amazon-bedrock/",
+   "summary": "CNX Resources built governed enterprise AI on Amazon Bedrock with AWS Partner Pariveda. Its first workload, an assistant called Dwight, answers plain-language questions across 76 TB of documents and a Snowflake data lake with citations, while content stays inside CNX's own environment. See the three decisions that let a second workload reuse the foundation.",
+   "ts": 1796660415,
+   "zh": "CNX用Bedrock构建受治理企业AI助手",
+   "brief": "CNX Resources基于Amazon Bedrock搭建企业AI助手Dwight，可检索76TB文档与Snowflake数据湖并给出引用。",
+   "why": "示范受治理企业AI落地路径，可讲给老板听的数据安全与引用可信案例。",
+   "score": 8
+  },
+  {
+   "id": "https://aws.amazon.com/blogs/machine-learning/how-to-use-prompt-caching-for-llms-on-amazon-sagemaker-ai/",
+   "source": "aws-ml",
+   "sourceName": "AWS 机器学习",
+   "title": "How to use prompt caching for LLMs on Amazon SageMaker AI",
+   "link": "https://aws.amazon.com/blogs/machine-learning/how-to-use-prompt-caching-for-llms-on-amazon-sagemaker-ai/",
+   "summary": "Prompt caching is a property of the inference engine, not only a managed-API feature. This post shows how to turn on SGLang prefix caching for open-weight LLMs on Amazon SageMaker AI, and measures the time-to-first-token, throughput, and cost savings on real-time endpoints.",
+   "ts": 1796660343,
+   "zh": "SageMaker AI上大模型提示缓存实践",
+   "brief": "介绍在SageMaker AI上为开源权重模型开启SGLang前缀缓存，并实测首字延迟、吞吐与成本节省。",
+   "why": "",
+   "score": 3
+  },
+  {
+   "id": "https://aws.amazon.com/blogs/machine-learning/governed-ai-access-to-file-data-with-nasuni-and-amazon-bedrock-agentcore/",
+   "source": "aws-ml",
+   "sourceName": "AWS 机器学习",
+   "title": "Governed AI access to file data with Nasuni and Amazon Bedrock AgentCore",
+   "link": "https://aws.amazon.com/blogs/machine-learning/governed-ai-access-to-file-data-with-nasuni-and-amazon-bedrock-agentcore/",
+   "summary": "Nasuni built AI Activate to give AI agents governed, permission-aware access to petabytes of enterprise file data. It uses Amazon Bedrock AgentCore to host Model Context Protocol (MCP) servers that enforce each file's existing permissions before results are returned, with no data duplication and no new governance model.",
+   "ts": 1796660199,
+   "zh": "Nasuni与Bedrock AgentCore实现文件数据受控访问",
+   "brief": "Nasuni用Bedrock AgentCore托管MCP服务器，让AI代理按文件原有权限访问PB级企业文件数据。",
+   "why": "解决企业最担心的数据权限问题，可作为落地咨询的架构参考。",
+   "score": 7
+  },
+  {
+   "id": "https://aws.amazon.com/blogs/machine-learning/optimize-biomedical-database-agents-on-agentcore-with-reinforcement-learning/",
+   "source": "aws-ml",
+   "sourceName": "AWS 机器学习",
+   "title": "Optimize biomedical database agents on AgentCore with reinforcement learning",
+   "link": "https://aws.amazon.com/blogs/machine-learning/optimize-biomedical-database-agents-on-agentcore-with-reinforcement-learning/",
+   "summary": "AWS and Phylo used Amazon Bedrock AgentCore and the AgentCore RL Toolkit to train two biomedical database agents with reinforcement learning, then exposed them as MCP tools for frontier agents. Reinforcement learning raised accuracy from 47.8% to 73.2%, and delegating database tasks cut frontier-model token usage by 75%.",
+   "ts": 1796660132,
+   "zh": "用强化学习优化生物医学数据库代理",
+   "brief": "AWS与Phylo用AgentCore强化学习工具训练两个生物医学数据库代理，准确率从47.8%提升至73.2%。",
+   "why": "",
+   "score": 4
+  },
+  {
+   "id": "https://aws.amazon.com/blogs/machine-learning/agentic-os-how-aws-quick-runs-and-coordinates-agents/",
+   "source": "aws-ml",
+   "sourceName": "AWS 机器学习",
+   "title": "Agentic OS: How AWS Quick runs and coordinates agents",
+   "link": "https://aws.amazon.com/blogs/machine-learning/agentic-os-how-aws-quick-runs-and-coordinates-agents/",
+   "summary": "AWS Quick runs its agents on an agentic OS: a deterministic coordinator over isolated workers and durable, append-only event-log sessions that keep long-running agents alive, crash-tolerant, and coordinated. This post walks through how it works, from the coordinator to deep research, and how we open-sourced it in Strands Agents and AI Functions.",
+   "ts": 1796660009,
+   "zh": "AWS Quick的Agentic OS代理调度架构",
+   "brief": "AWS Quick介绍其代理操作系统：确定性协调器加隔离工作节点与持久事件日志，支撑长时任务。",
+   "why": "",
+   "score": 4
+  },
+  {
+   "id": "https://aws.amazon.com/blogs/machine-learning/foundation-first-an-agentic-approach-to-foundation-model-development/",
+   "source": "aws-ml",
+   "sourceName": "AWS 机器学习",
+   "title": "Foundation first: an agentic approach to foundation model development",
+   "link": "https://aws.amazon.com/blogs/machine-learning/foundation-first-an-agentic-approach-to-foundation-model-development/",
+   "summary": "Learn an agentic approach to foundation model development that begins with the system around the model instead of the model itself. Combine an existing model with your data, tools, and guardrails, prove business value quickly, and train a custom model only when your evaluations show the system can't close the gap.",
+   "ts": 1796659936,
+   "zh": "以系统为先的基座模型开发方法",
+   "brief": "提出先围绕模型构建数据、工具与护栏系统验证业务价值，评估不足时再训练定制模型。",
+   "why": "给老板的务实建议：先做系统集成再谈自研模型。",
+   "score": 7
+  },
+  {
+   "id": "https://aws.amazon.com/blogs/machine-learning/build-a-governed-generative-ai-inference-solution-on-amazon-bedrock/",
+   "source": "aws-ml",
+   "sourceName": "AWS 机器学习",
+   "title": "Build a governed generative AI inference solution on Amazon Bedrock",
+   "link": "https://aws.amazon.com/blogs/machine-learning/build-a-governed-generative-ai-inference-solution-on-amazon-bedrock/",
+   "summary": "Platform and IT teams rolling out Claude, OpenAI, and open-weight models on Amazon Bedrock rebuild sign-in, model and Region policy, and usage tracking for every client. This post deploys a governed inference sample so supported clients share one sign-in, one IAM policy, and optional per-user quotas, enforced in IAM and AWS STS.",
+   "ts": 1796659822,
+   "zh": "Bedrock受治理生成式AI推理方案",
+   "brief": "发布受治理推理示例，让Claude、OpenAI与开源模型客户端共用登录、IAM策略与按用户配额。",
+   "why": "多模型统一管控与配额，适合讲企业AI治理与成本控制。",
+   "score": 7
+  },
+  {
+   "id": "https://aws.amazon.com/blogs/machine-learning/scale-your-existing-agent-cli-with-aws-batch-and-amazon-bedrock/",
+   "source": "aws-ml",
+   "sourceName": "AWS 机器学习",
+   "title": "Scale your existing agent CLI with AWS Batch and Amazon Bedrock",
+   "link": "https://aws.amazon.com/blogs/machine-learning/scale-your-existing-agent-cli-with-aws-batch-and-amazon-bedrock/",
+   "summary": "You built an agent CLI that works on a single item. This post shows how to run it unchanged across thousands of items by wrapping it in a container and running one container per work item on AWS Batch with AWS Fargate, using Amazon Bedrock for model access, with fault isolation, per-item cost accounting, and no API keys or internet egress.",
+   "ts": 1796659676,
+   "zh": "用AWS Batch扩展代理CLI批量处理",
+   "brief": "将单条处理的代理CLI容器化，用AWS Batch与Fargate逐条运行，实现故障隔离与按项成本核算。",
+   "why": "",
+   "score": 3
+  },
+  {
+   "id": "https://aws.amazon.com/blogs/machine-learning/how-telia-scales-team-owned-ai-agents-on-amazon-bedrock-agentcore/",
+   "source": "aws-ml",
+   "sourceName": "AWS 机器学习",
+   "title": "How Telia scales team-owned AI agents on Amazon Bedrock AgentCore",
+   "link": "https://aws.amazon.com/blogs/machine-learning/how-telia-scales-team-owned-ai-agents-on-amazon-bedrock-agentcore/",
+   "summary": "Fewer than half of enterprise AI pilots reach production. Telia Play took the opposite route: each team builds and owns the agent for its domain, behind a shared orchestration layer, with identity verified at every hop and a human on every write. The first agent cut support effort by close to 90%. See how Telia built it on Amazon Bedrock AgentCore.",
+   "ts": 1796659489,
+   "zh": "Telia让各团队自建自管AI代理",
+   "brief": "Telia Play由各团队自建自管领域代理，共享编排层、逐跳身份验证，首个代理减少近90%支持工作量。",
+   "why": "团队自建代理的组织模式与降本数据，适合管理层案例。",
+   "score": 8
+  },
+  {
+   "id": "https://aws.amazon.com/blogs/machine-learning/how-carbon-arc-builds-data-pipelines-in-hours-with-amazon-bedrock-agentcore/",
+   "source": "aws-ml",
+   "sourceName": "AWS 机器学习",
+   "title": "How Carbon Arc builds data pipelines in hours with Amazon Bedrock AgentCore",
+   "link": "https://aws.amazon.com/blogs/machine-learning/how-carbon-arc-builds-data-pipelines-in-hours-with-amazon-bedrock-agentcore/",
+   "summary": "Carbon Arc, a data-infrastructure startup, used Amazon Bedrock AgentCore to turn pipeline onboarding from a median of 59 days of hand-written code into a single automated run of about two and a half hours. Engineers now review and approve the results instead of building every pipeline by hand.",
+   "ts": 1796659412,
+   "zh": "Carbon Arc用AgentCore数小时建数据管道",
+   "brief": "Carbon Arc用Bedrock AgentCore把数据管道接入从59天手写代码缩短到约2.5小时自动运行。",
+   "why": "效率提升量化明显，可讲AI对交付流程的改造。",
+   "score": 7
+  },
+  {
+   "id": "https://aws.amazon.com/blogs/machine-learning/cross-agent-semantic-memory-with-amazon-bedrock-agentcore/",
+   "source": "aws-ml",
+   "sourceName": "AWS 机器学习",
+   "title": "Cross-agent semantic memory with Amazon Bedrock AgentCore",
+   "link": "https://aws.amazon.com/blogs/machine-learning/cross-agent-semantic-memory-with-amazon-bedrock-agentcore/",
+   "summary": "Learn how to architect cross-agent semantic memory with Amazon Bedrock AgentCore so your Sales, Support, and Recommendations agents share one continuously learning memory store without custom sync code. This post covers creating shared memory, ingesting events, retrieving cross-agent context, namespace design patterns, and security.",
+   "ts": 1796659313,
+   "zh": "AgentCore跨代理语义记忆架构",
+   "brief": "介绍用Bedrock AgentCore构建跨代理共享语义记忆，销售、支持与推荐代理共用持续学习的记忆库。",
+   "why": "",
+   "score": 5
+  },
   {
    "id": "https://arxiv.org/abs/2612.06323",
    "source": "arxiv",
@@ -166,6 +465,19 @@
    "brief": "提出在分布漂移下修订LLM智能体决策规则的方法，解决回归测试通过但决策变化问题。",
    "why": "",
    "score": 3
+  },
+  {
+   "id": "https://huggingface.co/blog/harness-adapters-for-all",
+   "source": "huggingface",
+   "sourceName": "Hugging Face",
+   "title": "Harness Adapters for All, Now!",
+   "link": "https://huggingface.co/blog/harness-adapters-for-all",
+   "summary": "",
+   "ts": 1796601600,
+   "zh": "Hugging Face推出通用Harness适配器",
+   "brief": "Hugging Face发布面向所有用户的Harness适配器。",
+   "why": "",
+   "score": 2
   },
   {
    "id": "https://openai.com/index/joint-statement-recent-advances-cryptography",
