@@ -1,11 +1,11 @@
 {
- "updated": 1796704051,
+ "updated": 1796755229,
  "sources": {
   "openai": {
    "name": "OpenAI",
    "ok": true,
    "count": 19,
-   "new": 0
+   "new": 2
   },
   "anthropic": {
    "name": "Anthropic",
@@ -23,31 +23,31 @@
    "name": "Google DeepMind",
    "ok": true,
    "count": 3,
-   "new": 0
+   "new": 1
   },
   "google-ai": {
    "name": "Google AI",
    "ok": true,
-   "count": 7,
-   "new": 1
+   "count": 8,
+   "new": 2
   },
   "huggingface": {
    "name": "Hugging Face",
    "ok": true,
-   "count": 17,
+   "count": 18,
    "new": 1
   },
   "nvidia": {
    "name": "NVIDIA",
    "ok": true,
    "count": 18,
-   "new": 2
+   "new": 1
   },
   "aws-ml": {
    "name": "AWS 机器学习",
    "ok": true,
    "count": 20,
-   "new": 20
+   "new": 0
   },
   "qwen": {
    "name": "通义千问",
@@ -58,11 +58,102 @@
   "arxiv": {
    "name": "arXiv cs.AI",
    "ok": true,
-   "count": 8,
+   "count": 0,
    "new": 0
   }
  },
  "items": [
+  {
+   "id": "https://blog.google/products-and-platforms/products/search/nano-banana-3-search/",
+   "source": "google-ai",
+   "sourceName": "Google AI",
+   "title": "Create and edit images in Search with Nano Banana 3, our best image model yet.",
+   "link": "https://blog.google/products-and-platforms/products/search/nano-banana-3-search/",
+   "summary": "Create and edit images in Google Search with Nano Banana 3. Enjoy precise step-by-step editing and transparent backgrounds. See what's new.",
+   "ts": 1796749200,
+   "zh": "谷歌搜索上线Nano Banana 3图像生成编辑",
+   "brief": "谷歌在搜索中推出Nano Banana 3图像模型，支持分步编辑与透明背景。",
+   "why": "搜索入口直接生成营销图，降低中小企业内容制作门槛。",
+   "score": 6
+  },
+  {
+   "id": "https://blog.google/products/marketingplatform/analytics/end-of-year-analytics/",
+   "source": "google-ai",
+   "sourceName": "Google AI",
+   "title": "See what worked in 2026 before you plan 2027, with Ask Advisor in Google Analytics.",
+   "link": "https://blog.google/products/marketingplatform/analytics/end-of-year-analytics/",
+   "summary": "Review your 2026 results with Ask Advisor in Google Analytics. Use conversational Gemini insights to diagnose performance. Get the details.",
+   "ts": 1796749200,
+   "zh": "谷歌分析推出Ask Advisor回顾年度数据",
+   "brief": "Google Analytics上线Ask Advisor，用Gemini对话式洞察诊断2026年表现。",
+   "why": "老板可用对话查经营数据，降低数据分析门槛。",
+   "score": 6
+  },
+  {
+   "id": "https://blogs.nvidia.com/blog/perplexity-computer-accelerated-computing-productivity/",
+   "source": "nvidia",
+   "sourceName": "NVIDIA",
+   "title": "Perplexity Computer Runs on NVIDIA Accelerated Computing, Speeding Productivity at NVIDIA",
+   "link": "https://blogs.nvidia.com/blog/perplexity-computer-accelerated-computing-productivity/",
+   "summary": "Perplexity is extending agents from the cloud to users’ local machines with Perplexity Computer, running NVIDIA accelerated computing and NVIDIA Nemotron open models. Inside NVIDIA, Perplexity’s agent platform helps teams work faster and more accurately by connecting internal knowledge with outside research, from field operations and executive strategy to cookie compliance and operations automation. Following […]",
+   "ts": 1796746323,
+   "zh": "Perplexity Computer基于英伟达算力落地",
+   "brief": "Perplexity将智能体从云端扩展到本地机器，运行英伟达加速计算与Nemotron开源模型。",
+   "why": "本地化智能体方案，为数据敏感企业提供落地参考。",
+   "score": 7
+  },
+  {
+   "id": "https://deepmind.google/blog/nano-banana-3-brings-precise-creative-control-to-your-images/",
+   "source": "deepmind",
+   "sourceName": "Google DeepMind",
+   "title": "Nano Banana 3 brings precise creative control to your images",
+   "link": "https://deepmind.google/blog/nano-banana-3-brings-precise-creative-control-to-your-images/",
+   "summary": "",
+   "ts": 1796739638,
+   "zh": "DeepMind：Nano Banana 3带来精准创作控制",
+   "brief": "DeepMind介绍Nano Banana 3图像模型，强调精准的创意控制能力。",
+   "why": "",
+   "score": 4
+  },
+  {
+   "id": "https://openai.com/business/customer-stories/perplexity-builds-and-secures-codex",
+   "source": "openai",
+   "sourceName": "OpenAI",
+   "title": "Perplexity builds and secures AI search with Codex and Daybreak",
+   "link": "https://openai.com/business/customer-stories/perplexity-builds-and-secures-codex",
+   "summary": "See how Perplexity users complete complex tasks with GPT-6 Astra and GPT-6 Sol, while its engineers build software with Codex and Daybreak.",
+   "ts": 1796716800,
+   "zh": "Perplexity用Codex与Daybreak构建AI搜索",
+   "brief": "Perplexity用户通过GPT-6 Astra与Sol完成复杂任务，工程师用Codex和Daybreak开发软件。",
+   "why": "展示AI搜索+编程工具的企业级组合用法。",
+   "score": 6
+  },
+  {
+   "id": "https://openai.com/index/millennium-expands-openai-access",
+   "source": "openai",
+   "sourceName": "OpenAI",
+   "title": "Millennium expands access to OpenAI models and expertise",
+   "link": "https://openai.com/index/millennium-expands-openai-access",
+   "summary": "Millennium is expanding access to ChatGPT and Codex under a multiyear agreement. OpenAI engineers will continue working with the investment firm’s teams.",
+   "ts": 1796706000,
+   "zh": "Millennium扩大使用OpenAI模型与专家支持",
+   "brief": "Millennium与OpenAI签多年协议扩大ChatGPT和Codex使用，OpenAI工程师持续协作其团队。",
+   "why": "金融机构深度合作案例，可讲AI落地的组织配套。",
+   "score": 7
+  },
+  {
+   "id": "https://huggingface.co/blog/ssh-post-quantum",
+   "source": "huggingface",
+   "sourceName": "Hugging Face",
+   "title": "Post-quantum SSH on the Hub",
+   "link": "https://huggingface.co/blog/ssh-post-quantum",
+   "summary": "",
+   "ts": 1796688000,
+   "zh": "Hugging Face Hub启用抗量子SSH",
+   "brief": "Hugging Face Hub上线后量子SSH，提升平台访问安全性。",
+   "why": "",
+   "score": 2
+  },
   {
    "id": "https://blogs.nvidia.com/blog/reindustrializing-america-advanced-semiconductors-supply-chains/",
    "source": "nvidia",
