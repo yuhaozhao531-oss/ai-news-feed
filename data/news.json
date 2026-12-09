@@ -1,11 +1,11 @@
 {
- "updated": 1796795554,
+ "updated": 1796850847,
  "sources": {
   "openai": {
    "name": "OpenAI",
    "ok": true,
-   "count": 20,
-   "new": 1
+   "count": 22,
+   "new": 2
   },
   "anthropic": {
    "name": "Anthropic",
@@ -28,14 +28,14 @@
   "google-ai": {
    "name": "Google AI",
    "ok": true,
-   "count": 8,
-   "new": 0
+   "count": 9,
+   "new": 1
   },
   "huggingface": {
    "name": "Hugging Face",
    "ok": true,
-   "count": 17,
-   "new": 1
+   "count": 19,
+   "new": 3
   },
   "nvidia": {
    "name": "NVIDIA",
@@ -47,7 +47,7 @@
    "name": "AWS 机器学习",
    "ok": true,
    "count": 20,
-   "new": 4
+   "new": 2
   },
   "qwen": {
    "name": "通义千问",
@@ -59,10 +59,101 @@
    "name": "arXiv cs.AI",
    "ok": true,
    "count": 8,
-   "new": 8
+   "new": 0
   }
  },
  "items": [
+  {
+   "id": "https://huggingface.co/blog/Dharma-AI/lenovo-nvidia-hackathon-thinkstation-pgx",
+   "source": "huggingface",
+   "sourceName": "Hugging Face",
+   "title": "What You Can Build in 24 Hours with Small Language Models on a Lenovo ThinkStation PGX (NVIDIA GB10)",
+   "link": "https://huggingface.co/blog/Dharma-AI/lenovo-nvidia-hackathon-thinkstation-pgx",
+   "summary": "",
+   "ts": 1796843693,
+   "zh": "联想ThinkStation上24小时构建小模型应用",
+   "brief": "Hugging Face发布在联想ThinkStation PGX（NVIDIA GB10）上用小型语言模型24小时可构建的应用案例。",
+   "why": "展示本地小模型低成本落地路径，可作中小企业私有化部署参考。",
+   "score": 6
+  },
+  {
+   "id": "https://openai.com/index/violence-interventions-in-chatgpt",
+   "source": "openai",
+   "sourceName": "OpenAI",
+   "title": "OpenAI and Moonshot partner to introduce earlier interventions to help prevent violence-related harm",
+   "link": "https://openai.com/index/violence-interventions-in-chatgpt",
+   "summary": "Learn how OpenAI and Moonshot are strengthening ChatGPT safeguards with in-chat warnings and temporary account pauses to help prevent violence-related harm.",
+   "ts": 1796839200,
+   "zh": "OpenAI与Moonshot合作加强防暴力干预",
+   "brief": "OpenAI与Moonshot合作，通过聊天内警告和临时暂停账户来加强ChatGPT安全防护，预防暴力相关伤害。",
+   "why": "AI安全合规趋势，提示企业使用AI时的内容风控要求。",
+   "score": 5
+  },
+  {
+   "id": "https://aws.amazon.com/blogs/machine-learning/enable-safe-agentic-payments-through-your-agent-with-agentcore-payments/",
+   "source": "aws-ml",
+   "sourceName": "AWS 机器学习",
+   "title": "Enable safe agentic payments through your agent with AgentCore payments",
+   "link": "https://aws.amazon.com/blogs/machine-learning/enable-safe-agentic-payments-through-your-agent-with-agentcore-payments/",
+   "summary": "Amazon Bedrock AgentCore payments brings agentic checkout to your shopping agent. Add payments across Stripe, PayPal, and Amazon Pay through one API, with hosted buyer approval, signed mandates, and built-in observability, so your agent can complete a purchase in the same conversation.",
+   "ts": 1796839182,
+   "zh": "AgentCore payments支持智能体支付",
+   "brief": "Amazon Bedrock AgentCore payments让购物智能体接入Stripe、PayPal和Amazon Pay，通过单一API完成支付，含买家审批与可观测性。",
+   "why": "智能体可自动完成交易，电商与客服场景有新落地机会。",
+   "score": 7
+  },
+  {
+   "id": "https://aws.amazon.com/blogs/machine-learning/agentcore-payments-now-supports-agentic-commerce-with-stripe-paypal-and-amazon-pay/",
+   "source": "aws-ml",
+   "sourceName": "AWS 机器学习",
+   "title": "AgentCore payments now supports agentic commerce, with Stripe, PayPal and Amazon Pay",
+   "link": "https://aws.amazon.com/blogs/machine-learning/agentcore-payments-now-supports-agentic-commerce-with-stripe-paypal-and-amazon-pay/",
+   "summary": "AgentCore payments, a capability of Amazon Bedrock AgentCore, now supports agentic commerce. Merchants can build shopping agents that complete a sale inside a chat window, with Stripe, PayPal, and Amazon Pay at launch, while the buyer approves every charge.",
+   "ts": 1796839176,
+   "zh": "AgentCore payments新增智能体商务支持",
+   "brief": "AgentCore payments现支持智能体商务，商家可构建在聊天窗口内完成销售的购物智能体，首发接入Stripe、PayPal和Amazon Pay，每笔扣款需买家批准。",
+   "why": "聊天内成交成为可能，零售企业需评估渠道与支付改造。",
+   "score": 7
+  },
+  {
+   "id": "https://huggingface.co/blog/ibm-research/cuga-agents-that-wake-up",
+   "source": "huggingface",
+   "sourceName": "Hugging Face",
+   "title": "Agents That Wake Up: How CUGA Listens, Acts and Reports Back",
+   "link": "https://huggingface.co/blog/ibm-research/cuga-agents-that-wake-up",
+   "summary": "",
+   "ts": 1796835889,
+   "zh": "CUGA：能主动感知行动的智能体",
+   "brief": "Hugging Face介绍CUGA智能体如何监听、行动并回报结果。",
+   "why": "",
+   "score": 4
+  },
+  {
+   "id": "https://blog.google/innovation-and-ai/models-and-research/google-research/policy-compass-south-africa-ai-research/",
+   "source": "google-ai",
+   "sourceName": "Google AI",
+   "title": "We’re co-designing an AI research assistant for policymakers.",
+   "link": "https://blog.google/innovation-and-ai/models-and-research/google-research/policy-compass-south-africa-ai-research/",
+   "summary": "Google is co-designing Policy Compass, an AI assistant to help policymakers test draft policies in South Africa. Get the details.",
+   "ts": 1796835600,
+   "zh": "谷歌为政策制定者共建AI研究助手",
+   "brief": "谷歌与南非合作设计Policy Compass，帮助政策制定者测试政策草案。",
+   "why": "政府侧AI应用案例，可类比企业内部决策辅助场景。",
+   "score": 5
+  },
+  {
+   "id": "https://openai.com/index/mazda-openai-automotive-design-astra",
+   "source": "openai",
+   "sourceName": "OpenAI",
+   "title": "How Mazda and OpenAI are rethinking automotive design with Astra",
+   "link": "https://openai.com/index/mazda-openai-automotive-design-astra",
+   "summary": "Mazda and OpenAI explore AI agents for automotive design, using simulations to test crash components, improve aerodynamics, and inform future research.",
+   "ts": 1796832000,
+   "zh": "马自达与OpenAI用Astra重塑汽车设计",
+   "brief": "马自达与OpenAI探索用AI智能体做汽车设计，通过模拟测试碰撞部件、改善空气动力学。",
+   "why": "制造业AI落地案例，可讲给制造类老板听。",
+   "score": 7
+  },
   {
    "id": "https://arxiv.org/abs/2612.11765",
    "source": "arxiv",
@@ -166,6 +257,19 @@
    "brief": "arXiv交叉论文借成人失语症研究探讨智能体的自然语言接口不等于其内部计算以语言为媒介。",
    "why": "",
    "score": 1
+  },
+  {
+   "id": "https://huggingface.co/blog/recall-eval",
+   "source": "huggingface",
+   "sourceName": "Hugging Face",
+   "title": "Can Your Agent's Memory Find the Answer? Introducing recall-eval",
+   "link": "https://huggingface.co/blog/recall-eval",
+   "summary": "",
+   "ts": 1796774400,
+   "zh": "智能体记忆评测工具recall-eval发布",
+   "brief": "Hugging Face推出recall-eval，用于评估智能体记忆能否找到答案。",
+   "why": "",
+   "score": 3
   },
   {
    "id": "https://aws.amazon.com/blogs/machine-learning/odysseys-path-to-real-time-world-model-inference-on-amazon-ec2-p6-b200/",
@@ -5678,201 +5782,6 @@
    "brief": "Cogent 结合 OpenAI 模型与企业上下文，用智能体自动修复安全漏洞。",
    "why": "安全运维是 AI 落地高频场景，可作行业案例讲给老板。",
    "score": 7
-  },
-  {
-   "id": "https://aws.amazon.com/blogs/machine-learning/single-shot-and-agentic-retrieval-with-amazon-bedrock-managed-knowledge-base/",
-   "source": "aws-ml",
-   "sourceName": "AWS 机器学习",
-   "title": "Single-shot and agentic retrieval with Amazon Bedrock Managed Knowledge Base",
-   "link": "https://aws.amazon.com/blogs/machine-learning/single-shot-and-agentic-retrieval-with-amazon-bedrock-managed-knowledge-base/",
-   "summary": "Amazon Bedrock Managed Knowledge Base now supports single-shot RAG and retrieval-only requests through AgenticRetrieveStream, alongside agentic retrieval. This post explains how the maxAgentIteration parameter matches retrieval effort to each request, using an illustrative internal banking policy assistant.",
-   "ts": 1794255198,
-   "zh": "Bedrock 托管知识库支持单次与智能体检索",
-   "brief": "Amazon Bedrock 托管知识库新增单次 RAG 与仅检索请求，通过 AgenticRetrieveStream 和 maxAgentIteration 调节检索强度。",
-   "why": "企业知识库问答可按问题复杂度控制成本与效果，利于方案选型。",
-   "score": 6
-  },
-  {
-   "id": "https://aws.amazon.com/blogs/machine-learning/introducing-claude-fable-5-2-on-aws/",
-   "source": "aws-ml",
-   "sourceName": "AWS 机器学习",
-   "title": "Introducing Claude Fable 5.2 on AWS",
-   "link": "https://aws.amazon.com/blogs/machine-learning/introducing-claude-fable-5-2-on-aws/",
-   "summary": "Claude Fable 5.2 and Claude Mythos 5.2 are now available on Amazon Bedrock and Claude Platform on AWS. Learn what's new in both models, why Fable 5.2 matters for your technical workloads, and how to get started building with it on Amazon Bedrock.",
-   "ts": 1794254677,
-   "zh": "AWS 上线 Claude Fable 5.2 模型",
-   "brief": "Claude Fable 5.2 与 Claude Mythos 5.2 现已在 Amazon Bedrock 和 AWS 上的 Claude Platform 提供。",
-   "why": "新模型上架影响企业模型选型与既有应用升级节奏。",
-   "score": 7
-  },
-  {
-   "id": "https://aws.amazon.com/blogs/machine-learning/nvidia-nemotron-3-5-super-vl-is-now-available-in-amazon-sagemaker-jumpstart/",
-   "source": "aws-ml",
-   "sourceName": "AWS 机器学习",
-   "title": "NVIDIA Nemotron 3.5 Super VL is now available in Amazon SageMaker JumpStart",
-   "link": "https://aws.amazon.com/blogs/machine-learning/nvidia-nemotron-3-5-super-vl-is-now-available-in-amazon-sagemaker-jumpstart/",
-   "summary": "NVIDIA Nemotron 3.5 Super VL, a 120B-parameter multimodal vision-language model, is now available in Amazon SageMaker JumpStart. Deploy the NVFP4 or BF16 variant in a few steps, then run text, image, and video inference for document intelligence, computer-use agents, and multimodal agentic workloads.",
-   "ts": 1794254480,
-   "zh": "英伟达 Nemotron 3.5 Super VL 登陆 SageMaker",
-   "brief": "120B 参数多模态视觉语言模型 Nemotron 3.5 Super VL 在 SageMaker JumpStart 上线，支持文本、图像、视频推理。",
-   "why": "文档智能与多模态智能体有了新部署选项，可评估场景。",
-   "score": 5
-  },
-  {
-   "id": "https://deepmind.google/blog/gemini-robotics-2-5-accelerates-real-world-physical-intelligence/",
-   "source": "deepmind",
-   "sourceName": "Google DeepMind",
-   "title": "Gemini Robotics 2.5 accelerates real-world general dexterity",
-   "link": "https://deepmind.google/blog/gemini-robotics-2-5-accelerates-real-world-physical-intelligence/",
-   "summary": "Our most capable vision-language-action model enhances robot dexterity, reliability, and safety",
-   "ts": 1794253907,
-   "zh": "Gemini Robotics 2.5 提升真实世界灵巧性",
-   "brief": "谷歌 DeepMind 发布视觉-语言-动作模型 Gemini Robotics 2.5，提升机器人灵巧度与安全性。",
-   "why": "机器人方向前沿，多数中小企业短期难落地。",
-   "score": 4
-  },
-  {
-   "id": "https://aws.amazon.com/blogs/machine-learning/pluggable-agentic-ai-framework-a-seven-layer-composable-enterprise-agentic-ai-reference-architecture-on-amazon-bedrock-agentcore/",
-   "source": "aws-ml",
-   "sourceName": "AWS 机器学习",
-   "title": "Pluggable Agentic AI Framework: A seven-layer composable enterprise agentic AI reference architecture on Amazon Bedrock AgentCore",
-   "link": "https://aws.amazon.com/blogs/machine-learning/pluggable-agentic-ai-framework-a-seven-layer-composable-enterprise-agentic-ai-reference-architecture-on-amazon-bedrock-agentcore/",
-   "summary": "A seven-layer composable reference architecture for taking enterprise agentic AI from prototype to production on Amazon Bedrock AgentCore. Each layer has a stable contract, so you can swap technologies at any layer without redesigning the rest of the stack.",
-   "ts": 1794251154,
-   "zh": "AWS发布七层企业智能体参考架构",
-   "brief": "AWS在Bedrock AgentCore上发布七层可组合的企业智能体AI参考架构，各层接口稳定可替换。",
-   "why": "给企业一个可落地的智能体架构蓝图，便于评估技术选型与避免重复建设。",
-   "score": 8
-  },
-  {
-   "id": "https://openai.com/index/chatgpt-enterprise-aws-marketplace",
-   "source": "openai",
-   "sourceName": "OpenAI",
-   "title": "ChatGPT Enterprise now available in AWS Marketplace",
-   "link": "https://openai.com/index/chatgpt-enterprise-aws-marketplace",
-   "summary": "ChatGPT Enterprise is now available through AWS Marketplace, helping organizations simplify procurement through existing AWS purchasing and billing relationships.",
-   "ts": 1794250800,
-   "zh": "ChatGPT企业版上线AWS Marketplace",
-   "brief": "ChatGPT企业版现可通过AWS Marketplace采购，复用企业已有的AWS采购与账单流程。",
-   "why": "采购流程简化，降低企业引入AI工具的合规与财务门槛。",
-   "score": 8
-  },
-  {
-   "id": "https://aws.amazon.com/blogs/machine-learning/how-crossnokaye-grounds-physical-ai-with-amazon-bedrock-agentcore/",
-   "source": "aws-ml",
-   "sourceName": "AWS 机器学习",
-   "title": "How CrossnoKaye grounds physical AI with Amazon Bedrock AgentCore",
-   "link": "https://aws.amazon.com/blogs/machine-learning/how-crossnokaye-grounds-physical-ai-with-amazon-bedrock-agentcore/",
-   "summary": "CrossnoKaye brought physical AI to heavy industry with Amazon Bedrock AgentCore. Its ATLAS platform and AURA agentic system ground AI reasoning in live plant data and run verifiable Python in isolated AgentCore sandboxes, giving plant engineers checkable, math-backed answers instead of model guesses.",
-   "ts": 1794250543,
-   "zh": "CrossnoKaye用AgentCore落地工业物理AI",
-   "brief": "CrossnoKaye基于Bedrock AgentCore构建ATLAS平台与AURA智能体系统，用实时工厂数据支撑可验证的推理。",
-   "why": "重工业AI落地案例，说明AI可给出可核查的工程答案而非猜测。",
-   "score": 8
-  },
-  {
-   "id": "https://aws.amazon.com/blogs/machine-learning/professional-work-deserves-professional-tools-meet-aws-quick/",
-   "source": "aws-ml",
-   "sourceName": "AWS 机器学习",
-   "title": "Professional work deserves professional tools. Meet AWS Quick.",
-   "link": "https://aws.amazon.com/blogs/machine-learning/professional-work-deserves-professional-tools-meet-aws-quick/",
-   "summary": "Introducing AWS Quick, formerly Amazon Quick, and the debut of our first brand campaign celebrating teams who keep business moving. AWS Quick is the AI workspace built only for work, where teams use AI agents to research, analyze, and act across the data and applications they already rely on.",
-   "ts": 1794249810,
-   "zh": "AWS推出AI工作空间AWS Quick",
-   "brief": "AWS将Amazon Quick更名为AWS Quick，定位为专为工作打造的AI工作空间，团队可用智能体研究分析并行动。",
-   "why": "大厂加码企业AI办公入口，老板需关注与现有办公工具的整合。",
-   "score": 6
-  },
-  {
-   "id": "https://huggingface.co/blog/nvidia/nemotron-personas-finance-japan",
-   "source": "huggingface",
-   "sourceName": "Hugging Face",
-   "title": "Nemotron-Personas-Finance-Japan: A Synthetic Dataset Capturing Japan's Demographics and Financial Context",
-   "link": "https://huggingface.co/blog/nvidia/nemotron-personas-finance-japan",
-   "summary": "",
-   "ts": 1794236757,
-   "zh": "英伟达发布日本金融合成人物数据集",
-   "brief": "Hugging Face发布Nemotron-Personas-Finance-Japan合成数据集，覆盖日本人口统计与金融场景。",
-   "why": "",
-   "score": 3
-  },
-  {
-   "id": "https://blogs.nvidia.com/blog/robotics-simulation-advancements-corl/",
-   "source": "nvidia",
-   "sourceName": "NVIDIA",
-   "title": "Practice Makes Precise: At CoRL, NVIDIA and Partners Reveal How Robots Rehearse Delicate Work in Simulation",
-   "link": "https://blogs.nvidia.com/blog/robotics-simulation-advancements-corl/",
-   "summary": "Simulation, which has long been the proving ground for robots learning to walk, roll and hop, is now helping researchers teach robots tasks that require a finer touch: aligning gears, connecting cables and assembling small components. The shift from locomotion to manipulation is taking center stage at this week’s Conference on Robot Learning (CoRL) in […]",
-   "ts": 1794232801,
-   "zh": "英伟达展示机器人仿真精细操作训练",
-   "brief": "在CoRL上，英伟达及伙伴展示用仿真训练机器人完成齿轮对齐、接线等精细操作任务。",
-   "why": "",
-   "score": 3
-  },
-  {
-   "id": "https://openai.com/index/control-room",
-   "source": "openai",
-   "sourceName": "OpenAI",
-   "title": "Control Room: A central system to track and stop model workloads across our research infrastructure",
-   "link": "https://openai.com/index/control-room",
-   "summary": "Learn how OpenAI’s Control Room tracks model workloads across our research infrastructure and can rapidly stop them when safety or security concerns arise.",
-   "ts": 1794229200,
-   "zh": "OpenAI 控制室：追踪并叫停模型工作负载",
-   "brief": "OpenAI 介绍其研究基础设施中的 Control Room 系统，可追踪模型工作负载并在安全风险出现时快速停止。",
-   "why": "展示 AI 治理与风险管控机制，可作为企业合规话题素材。",
-   "score": 5
-  },
-  {
-   "id": "https://huggingface.co/blog/amazon/higher-order-pruning-experts",
-   "source": "huggingface",
-   "sourceName": "Hugging Face",
-   "title": "Your Experts Have Partners. There's HOPE for Keeping Them Together",
-   "link": "https://huggingface.co/blog/amazon/higher-order-pruning-experts",
-   "summary": "",
-   "ts": 1794227669,
-   "zh": "Hugging Face谈如何留住专家人才",
-   "brief": "Hugging Face发文探讨企业与专家合作伙伴关系及留住人才的方法。",
-   "why": "",
-   "score": 2
-  },
-  {
-   "id": "https://blogs.nvidia.com/blog/korean-startup-investments-msit/",
-   "source": "nvidia",
-   "sourceName": "NVIDIA",
-   "title": "NVIDIA Announces New Planned Investments in Korean Startups at the MSIT-NVIDIA AI Startup Partnership Forum",
-   "link": "https://blogs.nvidia.com/blog/korean-startup-investments-msit/",
-   "summary": "Korea’s Ministry of Science and ICT and NVIDIA hosted the MSIT-NVIDIA AI Startup Partnership Forum at COEX. Ryu Je-myung, vice minister of science and ICT, joined NVIDIA leaders to meet with over 20 Korean startups across foundation models, physical AI, AI infrastructure and AI semiconductors. NVIDIA also announced an investment in Korean startup Point2, with […]",
-   "ts": 1794211253,
-   "zh": "英伟达宣布投资韩国AI初创企业",
-   "brief": "韩国科技部与英伟达举办AI初创合作论坛，英伟达宣布对韩国初创企业的新投资计划。",
-   "why": "",
-   "score": 3
-  },
-  {
-   "id": "https://openai.com/index/kuken",
-   "source": "openai",
-   "sourceName": "OpenAI",
-   "title": "Kuken Industries searches 70 years of drawings in minutes",
-   "link": "https://openai.com/index/kuken",
-   "summary": "Kuken Industries uses the OpenAI API to search 70 years of cooling tower drawings. Engineers can find the drawing for a repair in 4.5 minutes, down from nearly an hour.",
-   "ts": 1794211200,
-   "zh": "Kuken用OpenAI几分钟检索70年图纸",
-   "brief": "Kuken Industries用OpenAI API检索70年冷却塔图纸，维修找图从近1小时降至4.5分钟。",
-   "why": "典型降本增效案例，可直接用于向老板讲AI投资回报。",
-   "score": 9
-  },
-  {
-   "id": "https://openai.com/index/coderabbit-codex-daybreak",
-   "source": "openai",
-   "sourceName": "OpenAI",
-   "title": "CodeRabbit scales agentic software development and ships 20x more",
-   "link": "https://openai.com/index/coderabbit-codex-daybreak",
-   "summary": "CodeRabbit uses OpenAI models to govern and trust AI-generated code and Codex to ship 20 times more software with the same engineering team.",
-   "ts": 1794211200,
-   "zh": "CodeRabbit 用 OpenAI 模型实现 20 倍交付",
-   "brief": "CodeRabbit 借助 OpenAI 模型治理 AI 生成代码，并用 Codex 在同等工程团队下实现 20 倍软件交付。",
-   "why": "典型 AI 提效案例，可用于向老板讲清研发场景 ROI。",
-   "score": 8
   }
  ]
 }
