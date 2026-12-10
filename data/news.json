@@ -1,11 +1,11 @@
 {
- "updated": 1796850847,
+ "updated": 1796896001,
  "sources": {
   "openai": {
    "name": "OpenAI",
    "ok": true,
-   "count": 22,
-   "new": 2
+   "count": 23,
+   "new": 1
   },
   "anthropic": {
    "name": "Anthropic",
@@ -28,14 +28,14 @@
   "google-ai": {
    "name": "Google AI",
    "ok": true,
-   "count": 9,
+   "count": 10,
    "new": 1
   },
   "huggingface": {
    "name": "Hugging Face",
    "ok": true,
-   "count": 19,
-   "new": 3
+   "count": 18,
+   "new": 1
   },
   "nvidia": {
    "name": "NVIDIA",
@@ -47,7 +47,7 @@
    "name": "AWS 机器学习",
    "ok": true,
    "count": 20,
-   "new": 2
+   "new": 0
   },
   "qwen": {
    "name": "通义千问",
@@ -57,12 +57,37 @@
   },
   "arxiv": {
    "name": "arXiv cs.AI",
-   "ok": true,
-   "count": 8,
-   "new": 0
+   "ok": false,
+   "error": "403 Client Error: Forbidden for url: https://export.arxiv.org/rss/cs.AI"
   }
  },
  "items": [
+  {
+   "id": "https://huggingface.co/blog/qvac/transcribepsy2",
+   "source": "huggingface",
+   "sourceName": "Hugging Face",
+   "title": "QVAC TranscribePsy2: More Accurate Multilingual Speech Recognition, from Phone to GPU",
+   "link": "https://huggingface.co/blog/qvac/transcribepsy2",
+   "summary": "",
+   "ts": 1796894288,
+   "zh": "QVAC发布TranscribePsy2多语种语音识别",
+   "brief": "Hugging Face发布TranscribePsy2，称从手机到GPU均可运行，多语种识别更准确。",
+   "why": "",
+   "score": 3
+  },
+  {
+   "id": "https://blog.google/innovation-and-ai/technology/developers-tools/google-ai-ultra-eligible-coding-agents/",
+   "source": "google-ai",
+   "sourceName": "Google AI",
+   "title": "Try your Google AI Ultra plan in eligible coding agents",
+   "link": "https://blog.google/innovation-and-ai/technology/developers-tools/google-ai-ultra-eligible-coding-agents/",
+   "summary": "Minimal editorial banner showing the Gemini spark alongside Google AI Ultra, the line Use Gemini 4 directly in participating coding agents, and chips for Amp Code, fx from Vercel, Hermes Agent, omp, OpenClaw, OpenCode, and Pi.",
+   "ts": 1796855400,
+   "zh": "Google AI Ultra可在编程代理中使用",
+   "brief": "谷歌称符合条件的编程代理可直接使用Gemini，并列出Amp Code、OpenCode等参与工具。",
+   "why": "",
+   "score": 4
+  },
   {
    "id": "https://huggingface.co/blog/Dharma-AI/lenovo-nvidia-hackathon-thinkstation-pgx",
    "source": "huggingface",
@@ -153,6 +178,19 @@
    "brief": "马自达与OpenAI探索用AI智能体做汽车设计，通过模拟测试碰撞部件、改善空气动力学。",
    "why": "制造业AI落地案例，可讲给制造类老板听。",
    "score": 7
+  },
+  {
+   "id": "https://openai.com/index/how-much-water-and-electricity-does-ai-use",
+   "source": "openai",
+   "sourceName": "OpenAI",
+   "title": "How much water and electricity does AI use?",
+   "link": "https://openai.com/index/how-much-water-and-electricity-does-ai-use",
+   "summary": "New research estimates the energy, water and emissions used to answer ChatGPT and Codex queries. Explore the findings, methodology and limits.",
+   "ts": 1796806800,
+   "zh": "OpenAI研究：AI耗水耗电多少",
+   "brief": "OpenAI发布研究，估算回答ChatGPT和Codex查询所耗能源、水与排放，并说明方法与局限。",
+   "why": "可用于回应老板对AI能耗与成本的疑问",
+   "score": 6
   },
   {
    "id": "https://arxiv.org/abs/2612.11765",
@@ -5677,110 +5715,6 @@
    "zh": "ChatGPT 推出企业商家功能",
    "brief": "OpenAI 上线 Businesses in ChatGPT，可管理企业信息并获取洞察。",
    "why": "企业可在ChatGPT内被客户发现，影响获客与品牌曝光。",
-   "score": 7
-  },
-  {
-   "id": "https://openai.com/index/closing-ai-guidance-gap-education",
-   "source": "openai",
-   "sourceName": "OpenAI",
-   "title": "Closing the AI guidance gap in education",
-   "link": "https://openai.com/index/closing-ai-guidance-gap-education",
-   "summary": "New ThinkYoung research and lessons from OpenAI’s EMEA education partnerships on supporting teachers, AI literacy, and independent learning.",
-   "ts": 1794301200,
-   "zh": "OpenAI发布教育AI应用指引研究",
-   "brief": "OpenAI联合ThinkYoung发布研究，分享欧洲教育合作中教师AI素养经验。",
-   "why": "企业内训可参考其AI素养与自主学习框架。",
-   "score": 5
-  },
-  {
-   "id": "https://openai.com/index/singapore-airlines-travel-work",
-   "source": "openai",
-   "sourceName": "OpenAI",
-   "title": "Singapore Airlines elevates travel & work with OpenAI technology",
-   "link": "https://openai.com/index/singapore-airlines-travel-work",
-   "summary": "Discover how Singapore Airlines uses OpenAI models and API to enhance customer support, travel discovery, and employee productivity, doubling CSAT for its Kris chatbot.",
-   "ts": 1794297600,
-   "zh": "新加坡航空用OpenAI提升服务与效率",
-   "brief": "新加坡航空用OpenAI模型和API优化客服、行程发现与员工效率，Kris聊天机器人CSAT翻倍。",
-   "why": "可作企业AI落地见效的标杆案例，适合老板分享。",
-   "score": 8
-  },
-  {
-   "id": "https://openai.com/index/ai-effect-on-freelance-work",
-   "source": "openai",
-   "sourceName": "OpenAI",
-   "title": "Work at the Frontier: AI’s effect on freelance work",
-   "link": "https://openai.com/index/ai-effect-on-freelance-work",
-   "summary": "New research from OpenAI and Upwork finds shifting demand for freelance work, new skill combinations, and larger budgets and more hours for AI-related projects.",
-   "ts": 1794294000,
-   "zh": "OpenAI 研究：AI 对自由职业的影响",
-   "brief": "OpenAI 与 Upwork 研究显示AI相关项目预算与工时增加、技能需求变化。",
-   "why": "用工与人才结构变化的一手数据，适合HR与老板参考。",
-   "score": 8
-  },
-  {
-   "id": "https://aws.amazon.com/blogs/machine-learning/how-skills-and-agents-work-in-aws-quick/",
-   "source": "aws-ml",
-   "sourceName": "AWS 机器学习",
-   "title": "How skills and agents work in AWS Quick",
-   "link": "https://aws.amazon.com/blogs/machine-learning/how-skills-and-agents-work-in-aws-quick/",
-   "summary": "Repeatable tasks like status updates, release notes, and ticket creation can be encoded in AWS Quick through agents and skills. This post covers how agents, skills, and your data fit together in AWS Quick, how to build and share skills for your team, and how the official catalog and custom agents help you use them.",
-   "ts": 1794270094,
-   "zh": "AWS Quick 中技能与智能体的协作机制",
-   "brief": "AWS 介绍 Quick 中智能体与技能如何配合，把状态更新、发布说明、建单等重复任务编码化，并支持团队共享技能。",
-   "why": "提示企业可把重复性流程固化为可复用的 AI 技能，降低落地门槛。",
-   "score": 6
-  },
-  {
-   "id": "https://www.anthropic.com/news/roadshow-launch",
-   "source": "anthropic",
-   "sourceName": "Anthropic",
-   "title": "Anthropic launches roadshow for proposed initial public offering",
-   "link": "https://www.anthropic.com/news/roadshow-launch",
-   "summary": "Today Anthropic, PBC launched the roadshow for its proposed initial public offering of its Class A common stock.",
-   "ts": 1794268800,
-   "zh": "Anthropic启动IPO路演",
-   "brief": "Anthropic PBC启动A类普通股拟首次公开募股的路演。",
-   "why": "头部AI公司资本化，预示企业AI供应商格局与投入将持续扩大。",
-   "score": 7
-  },
-  {
-   "id": "https://huggingface.co/blog/hub-gcp-marketplace",
-   "source": "huggingface",
-   "sourceName": "Hugging Face",
-   "title": "Pay for Hugging Face Hub with your Google Cloud Account",
-   "link": "https://huggingface.co/blog/hub-gcp-marketplace",
-   "summary": "",
-   "ts": 1794268800,
-   "zh": "Hugging Face 支持谷歌云账户付费",
-   "brief": "Hugging Face Hub 现可用 Google Cloud 账户支付。",
-   "why": "",
-   "score": 2
-  },
-  {
-   "id": "https://huggingface.co/blog/decision",
-   "source": "huggingface",
-   "sourceName": "Hugging Face",
-   "title": "Decision Models in Hugging Face",
-   "link": "https://huggingface.co/blog/decision",
-   "summary": "",
-   "ts": 1794268800,
-   "zh": "Hugging Face 上线决策模型",
-   "brief": "Hugging Face 推出 Decision Models 相关功能。",
-   "why": "",
-   "score": 2
-  },
-  {
-   "id": "https://openai.com/index/cogent-security",
-   "source": "openai",
-   "sourceName": "OpenAI",
-   "title": "Cogent and OpenAI build cyber defense factories for enterprises",
-   "link": "https://openai.com/index/cogent-security",
-   "summary": "Cogent combines OpenAI models with enterprise context to help automatically remediate vulnerabilities with agents.",
-   "ts": 1794268800,
-   "zh": "Cogent 与 OpenAI 共建企业网络防御",
-   "brief": "Cogent 结合 OpenAI 模型与企业上下文，用智能体自动修复安全漏洞。",
-   "why": "安全运维是 AI 落地高频场景，可作行业案例讲给老板。",
    "score": 7
   }
  ]
