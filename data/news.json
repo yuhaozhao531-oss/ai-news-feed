@@ -1,17 +1,17 @@
 {
- "updated": 1796968612,
+ "updated": 1797032426,
  "sources": {
   "openai": {
    "name": "OpenAI",
    "ok": true,
-   "count": 27,
-   "new": 4
+   "count": 29,
+   "new": 2
   },
   "anthropic": {
    "name": "Anthropic",
    "ok": true,
    "count": 3,
-   "new": 1
+   "new": 0
   },
   "anthropic-eng": {
    "name": "Anthropic 工程博客",
@@ -22,32 +22,32 @@
   "deepmind": {
    "name": "Google DeepMind",
    "ok": true,
-   "count": 5,
-   "new": 2
+   "count": 6,
+   "new": 1
   },
   "google-ai": {
    "name": "Google AI",
    "ok": true,
    "count": 14,
-   "new": 4
+   "new": 0
   },
   "huggingface": {
    "name": "Hugging Face",
    "ok": true,
-   "count": 19,
-   "new": 5
+   "count": 21,
+   "new": 2
   },
   "nvidia": {
    "name": "NVIDIA",
    "ok": true,
    "count": 18,
-   "new": 1
+   "new": 0
   },
   "aws-ml": {
    "name": "AWS 机器学习",
    "ok": true,
    "count": 20,
-   "new": 8
+   "new": 1
   },
   "qwen": {
    "name": "通义千问",
@@ -57,11 +57,194 @@
   },
   "arxiv": {
    "name": "arXiv cs.AI",
-   "ok": false,
-   "error": "403 Client Error: Forbidden for url: https://export.arxiv.org/rss/cs.AI"
+   "ok": true,
+   "count": 8,
+   "new": 8
   }
  },
  "items": [
+  {
+   "id": "https://openai.com/index/introducing-gpt-6-3-astra",
+   "source": "openai",
+   "sourceName": "OpenAI",
+   "title": "Introducing GPT‑6.3 Astra",
+   "link": "https://openai.com/index/introducing-gpt-6-3-astra",
+   "summary": "We’re introducing GPT‑6.3 Astra, our new flagship model for your hardest work.",
+   "ts": 1797015600,
+   "zh": "OpenAI发布旗舰模型GPT-6.3 Astra",
+   "brief": "OpenAI推出新旗舰模型GPT-6.3 Astra，定位处理最困难的任务。",
+   "why": "旗舰模型换代，企业需评估是否升级现有AI应用与选型。",
+   "score": 8
+  },
+  {
+   "id": "https://aws.amazon.com/blogs/machine-learning/introducing-claude-managed-agents-for-amazon-bedrock-preview/",
+   "source": "aws-ml",
+   "sourceName": "AWS 机器学习",
+   "title": "Introducing Claude Managed Agents for Amazon Bedrock (preview)",
+   "link": "https://aws.amazon.com/blogs/machine-learning/introducing-claude-managed-agents-for-amazon-bedrock-preview/",
+   "summary": "Claude Managed Agents for Amazon Bedrock is now in preview. Anthropic's managed agent loop runs as an AWS service: model calls run under an IAM role in your account, tools run in an environment you control, and private systems are reached through AgentCore Gateway. We explain how it works and walk through building your first agent.",
+   "ts": 1797005567,
+   "zh": "亚马逊Bedrock推出Claude托管智能体预览",
+   "brief": "Bedrock预览Claude托管智能体，模型调用走IAM角色，工具在自控环境运行。",
+   "why": "企业可在自有云账户内合规部署智能体，降低落地门槛。",
+   "score": 9
+  },
+  {
+   "id": "https://deepmind.google/blog/canos-pst-and-canos-switch-easing-power-grid-congestion/",
+   "source": "deepmind",
+   "sourceName": "Google DeepMind",
+   "title": "Easing power grid congestion",
+   "link": "https://deepmind.google/blog/canos-pst-and-canos-switch-easing-power-grid-congestion/",
+   "summary": "CANOS-PST and CANOS-Switch help grid operators relieve power grid congestion in milliseconds.",
+   "ts": 1797001174,
+   "zh": "DeepMind新方法缓解电网拥堵",
+   "brief": "DeepMind提出CANOS-PST与CANOS-Switch，帮电网运营商毫秒级缓解拥堵。",
+   "why": "",
+   "score": 2
+  },
+  {
+   "id": "https://arxiv.org/abs/2612.15697",
+   "source": "arxiv",
+   "sourceName": "arXiv cs.AI",
+   "title": "Harness/Model Co-Design at the Architectural Level via Programmable Latent Context",
+   "link": "https://arxiv.org/abs/2612.15697",
+   "summary": "arXiv:2612.15697v1 Announce Type: new Abstract: Agent harnesses communicate with models via text or audiovisual token channels. Current harness/model co-design, largely an extension of post-training, leaves this channel fixed, forcing the harness to flatten all values into native tokens and truncate information at critical points: long trajectories are compacted into summaries, subagents return only their final answers, and retrieval shows only a few candidates. We propose an alternative form of co-design at the architectural level. The harness dynamically programs specialized sub-models that ",
+   "ts": 1796965200,
+   "zh": "可编程潜在上下文实现模型协同设计",
+   "brief": "论文提出在架构层通过可编程潜在上下文进行harness与模型协同设计。",
+   "why": "",
+   "score": 2
+  },
+  {
+   "id": "https://arxiv.org/abs/2612.15861",
+   "source": "arxiv",
+   "sourceName": "arXiv cs.AI",
+   "title": "Personal Agent Market with Verification",
+   "link": "https://arxiv.org/abs/2612.15861",
+   "summary": "arXiv:2612.15861v1 Announce Type: new Abstract: Personal AI agents can accumulate expertise that buyers cannot inspect directly. Procuring their work requires deciding which agent to hire, what effort its payment supports, and whether the resulting artifact earns payment. We couple contextual matching, reverse scoring and verification in an acceptance-contingent procurement market. The analysis shows how verification can restore feasible trade by narrowing the gap between the payment needed to sustain effort and the buyer's willingness to pay. In language-model software repair, contextual matc",
+   "ts": 1796965200,
+   "zh": "带验证的个人智能体市场机制",
+   "brief": "论文研究个人AI智能体的匹配、付费与成果验证的市场设计问题。",
+   "why": "",
+   "score": 3
+  },
+  {
+   "id": "https://arxiv.org/abs/2612.15896",
+   "source": "arxiv",
+   "sourceName": "arXiv cs.AI",
+   "title": "Beyond Debate Collapse: Evidential Aggregation in Multi-Agent Debate under Epistemic Uncertainty",
+   "link": "https://arxiv.org/abs/2612.15896",
+   "summary": "arXiv:2612.15896v1 Announce Type: new Abstract: Multi-agent debate (MAD) has emerged as a powerful paradigm for enhancing the reasoning capabilities of large language models. However, existing methods mainly rely on heuristic aggregation, implicitly assuming that majority agreement indicates correctness. This assumption fails to hold in majority-incorrect scenarios, where most agents initially support an incorrect answer, suppressing minority reasoning and driving premature convergence to incorrect consensus. We refer to this failure mode as debate collapse and trace this vulnerability to scal",
+   "ts": 1796965200,
+   "zh": "多智能体辩论中的证据聚合方法",
+   "brief": "论文提出在认知不确定性下改进多智能体辩论的证据聚合，避免辩论崩溃。",
+   "why": "",
+   "score": 2
+  },
+  {
+   "id": "https://arxiv.org/abs/2612.15898",
+   "source": "arxiv",
+   "sourceName": "arXiv cs.AI",
+   "title": "Agentic Skill Attribution via Causal Graph Discovery",
+   "link": "https://arxiv.org/abs/2612.15898",
+   "summary": "arXiv:2612.15898v1 Announce Type: new Abstract: As large language model (LLM) agents are deployed in increasingly complex interactive environments, reusable skill documents have emerged as a modular way to store procedural knowledge. These documents can be incorporated into the agent's input context as needed. However, recent benchmarks reveal that even carefully crafted skill documents can contain redundant or harmful chunks that degrade task performance. This motivates the problem of agentic skill attribution, which asks how individual skill chunks influence task success. To address this pro",
+   "ts": 1796965200,
+   "zh": "基于因果图的智能体技能归因",
+   "brief": "论文用因果图发现方法对LLM智能体的可复用技能文档做归因分析。",
+   "why": "",
+   "score": 2
+  },
+  {
+   "id": "https://arxiv.org/abs/2612.15908",
+   "source": "arxiv",
+   "sourceName": "arXiv cs.AI",
+   "title": "Can Weight-Space Programming Misalign LLMs?",
+   "link": "https://arxiv.org/abs/2612.15908",
+   "summary": "arXiv:2612.15908v1 Announce Type: new Abstract: Weight-space programming means changing a neural network by editing its weights directly, without training. We ask whether a capable AI agent, given read access to a language model's weights and no ability to train it, can misalign that model. A frontier model acting as the \"programmer\" (GPT-6-Astra) edited Qwen2.5-Instruct models of 1.5B, 3B and 7B parameters, in four independent searches per model. It chose what to test and when to stop within a fixed compute budget, using metered tools in a sandbox without gradients or training. The target beh",
+   "ts": 1796965200,
+   "zh": "权重空间编程能否使模型失准",
+   "brief": "论文研究有模型权重读取权限的智能体能否不经训练直接使模型失准。",
+   "why": "提示模型权重安全风险，企业需关注AI安全治理。",
+   "score": 5
+  },
+  {
+   "id": "https://arxiv.org/abs/2612.16090",
+   "source": "arxiv",
+   "sourceName": "arXiv cs.AI",
+   "title": "ExperienceReaderBench: Diagnosing Whether Language Models Can Apply Supplied Experience",
+   "link": "https://arxiv.org/abs/2612.16090",
+   "summary": "arXiv:2612.16090v1 Announce Type: new Abstract: Language agents are expected to adapt to local procedures by reusing recorded experience instead of being retrained. When such an agent errs, end-to-end scores cannot tell whether it lacked the right experience or failed to use it. We study the second case: given relevant experience, does a model take the action it implies? Experience often records cases rather than rules, so the model must infer the rule and judge whether it applies. ExperienceReaderBench (ERB) contains 384 pairs of situations from 128 fictional teams that differ in one detail, ",
+   "ts": 1796965200,
+   "zh": "评测模型能否运用所给经验",
+   "brief": "论文提出ExperienceReaderBench，区分模型缺少经验还是未能使用经验。",
+   "why": "",
+   "score": 3
+  },
+  {
+   "id": "https://arxiv.org/abs/2612.16120",
+   "source": "arxiv",
+   "sourceName": "arXiv cs.AI",
+   "title": "EpiParamAgent: Automating Systematic Reviews of Epidemiological Parameters",
+   "link": "https://arxiv.org/abs/2612.16120",
+   "summary": "arXiv:2612.16120v1 Announce Type: new Abstract: Timely estimates of epidemiological parameters, such as serial interval and reproduction number, are critical for informing public health decisions, particularly during disease outbreaks. However, systematic reviews used to synthesize these parameters remain labor-intensive and time-consuming. Here, we developed EpiParamAgent, a large language model (LLM)-based agent that automates the systematic review workflow from a user-specified Boolean query to final parameter estimation, without human intervention. Evaluated on 22 published systematic revi",
+   "ts": 1796965200,
+   "zh": "流行病参数系统综述自动化智能体",
+   "brief": "论文提出EpiParamAgent，自动完成流行病学参数的系统综述。",
+   "why": "",
+   "score": 2
+  },
+  {
+   "id": "https://arxiv.org/abs/2612.16233",
+   "source": "arxiv",
+   "sourceName": "arXiv cs.AI",
+   "title": "SEEK-MATH: Engineering Long-Term Mathematical Research with Humans and AI",
+   "link": "https://arxiv.org/abs/2612.16233",
+   "summary": "arXiv:2612.16233v1 Announce Type: new Abstract: AI agents can now prove hard theorems and find new constructions, but most are built to solve a single, fixed problem. Mathematical research runs for weeks or months: attempts fail, lemmas are shared and revised, and keeping track of what is established, what was tried, and what a revision affects becomes the main difficulty. We introduce SEEK (Science Exploration Engine Kernel), which applies software engineering principles to long-term research by humans and AI agents, and SEEK-MATH, its open-source implementation for mathematics. SEEK-MATH ato",
+   "ts": 1796965200,
+   "zh": "人机协作长期数学研究智能体",
+   "brief": "论文提出SEEK-MATH，支持人类与AI协作开展数周级数学研究。",
+   "why": "",
+   "score": 2
+  },
+  {
+   "id": "https://openai.com/business/customer-stories/mozilla-firefox-security",
+   "source": "openai",
+   "sourceName": "OpenAI",
+   "title": "How Mozilla used GPT-6 Cyber to find 146 Firefox bugs",
+   "link": "https://openai.com/business/customer-stories/mozilla-firefox-security",
+   "summary": "Mozilla reported finding 146 Firefox bugs in about three weeks of testing with GPT-6 Cyber. Its browser engineers assess the findings and review fixes before they reach users.",
+   "ts": 1796947200,
+   "zh": "Mozilla用GPT-6 Cyber发现146个Firefox漏洞",
+   "brief": "Mozilla称用GPT-6 Cyber约三周测试发现146个Firefox漏洞，工程师评估修复。",
+   "why": "AI安全测试落地案例，可讲给老板看研发提效与风险。",
+   "score": 8
+  },
+  {
+   "id": "https://huggingface.co/blog/training-swarms-part-2",
+   "source": "huggingface",
+   "sourceName": "Hugging Face",
+   "title": "Swarms, Solos, Messageboards, and Artifactory: When does it help to let a swarm talk?",
+   "link": "https://huggingface.co/blog/training-swarms-part-2",
+   "summary": "",
+   "ts": 1796947200,
+   "zh": "群体智能：让AI代理互相交流何时有用",
+   "brief": "Hugging Face发布文章，探讨多智能体群体、单体、留言板与制品库场景下让群体对话的适用条件。",
+   "why": "",
+   "score": 3
+  },
+  {
+   "id": "https://huggingface.co/blog/hf-s3ream",
+   "source": "huggingface",
+   "sourceName": "Hugging Face",
+   "title": "Petabyte-scale streaming copy from Amazon S3 to Hugging Face Buckets",
+   "link": "https://huggingface.co/blog/hf-s3ream",
+   "summary": "",
+   "ts": 1796947200,
+   "zh": "从S3到HF Buckets的PB级流式拷贝",
+   "brief": "Hugging Face介绍从Amazon S3向Hugging Face Buckets进行PB级流式数据拷贝的方法。",
+   "why": "",
+   "score": 2
+  },
   {
    "id": "https://aws.amazon.com/blogs/machine-learning/how-jamf-built-an-agentic-ai-assistant-with-amazon-bedrock-agentcore/",
    "source": "aws-ml",
@@ -5469,227 +5652,6 @@
    "brief": "Aleph成为ChatGPT Ads在44个国家的独家经销商，为品牌和代理商提供本地开票、线下支持与本地市场经验。",
    "why": "AI平台广告商业化信号，影响企业营销投放渠道选择。",
    "score": 6
-  },
-  {
-   "id": "https://aws.amazon.com/blogs/machine-learning/openai-codex-on-amazon-bedrock/",
-   "source": "aws-ml",
-   "sourceName": "AWS 机器学习",
-   "title": "OpenAI Codex on Amazon Bedrock",
-   "link": "https://aws.amazon.com/blogs/machine-learning/openai-codex-on-amazon-bedrock/",
-   "summary": "A practical guide for enterprises rolling out OpenAI Codex to developers on AWS, with Amazon Bedrock as the model backend, covering the access, governance, and cost decisions that platform, security, and finance teams need to align on.",
-   "ts": 1794440147,
-   "zh": "OpenAI Codex 登陆 Amazon Bedrock 企业指南",
-   "brief": "AWS 发布企业指南，介绍在 Bedrock 上部署 OpenAI Codex 的接入、治理与成本决策。",
-   "why": "多模型选型与治理成本是老板关心的落地决策点。",
-   "score": 8
-  },
-  {
-   "id": "https://aws.amazon.com/blogs/machine-learning/semantic-diffing-of-formal-policies-with-anti-unification/",
-   "source": "aws-ml",
-   "sourceName": "AWS 机器学习",
-   "title": "Semantic diffing of formal policies with anti-unification",
-   "link": "https://aws.amazon.com/blogs/machine-learning/semantic-diffing-of-formal-policies-with-anti-unification/",
-   "summary": "A textual diff of two formal policies flags every cosmetic change and hides the one that alters behavior. This post shows how to compute a symbolic, deterministic semantic diff with an open-source anti-unification engine, so reviewers see only the genuine disagreements between two candidate authorization policies.",
-   "ts": 1794439983,
-   "zh": "用反合一实现正式策略的语义差异比对",
-   "brief": "AWS 介绍开源反合一引擎，计算两份正式策略的符号化语义差异，只暴露实质分歧。",
-   "why": "",
-   "score": 3
-  },
-  {
-   "id": "https://aws.amazon.com/blogs/machine-learning/detecting-and-recovering-from-silent-data-corruption-on-amazon-sagemaker-hyperpod/",
-   "source": "aws-ml",
-   "sourceName": "AWS 机器学习",
-   "title": "Detecting and recovering from silent data corruption on Amazon SageMaker HyperPod",
-   "link": "https://aws.amazon.com/blogs/machine-learning/detecting-and-recovering-from-silent-data-corruption-on-amazon-sagemaker-hyperpod/",
-   "summary": "Silent data corruption is a GPU fault that returns wrong but plausible numbers with no error, quietly poisoning distributed training. This post adds three checks to a PyTorch DDP loop to detect it, localize the faulty node on Amazon SageMaker HyperPod, and hand the node to automatic recovery for replacement.",
-   "ts": 1794439803,
-   "zh": "SageMaker HyperPod 静默数据损坏检测与恢复",
-   "brief": "AWS 介绍在 PyTorch DDP 中加入三项检查，检测 GPU 静默数据损坏并自动恢复节点。",
-   "why": "",
-   "score": 3
-  },
-  {
-   "id": "https://aws.amazon.com/blogs/machine-learning/introducing-the-web-search-api-on-amazon-bedrock-agentcore/",
-   "source": "aws-ml",
-   "sourceName": "AWS 机器学习",
-   "title": "Introducing the Web Search API on Amazon Bedrock AgentCore",
-   "link": "https://aws.amazon.com/blogs/machine-learning/introducing-the-web-search-api-on-amazon-bedrock-agentcore/",
-   "summary": "Today we're announcing the Web Search API on Amazon Bedrock AgentCore: your own code can search the web with a single signed API call, with no gateway and no resources to create. Call it from the AWS SDKs or the AWS CLI and use it in applications, agent loops, and data pipelines.",
-   "ts": 1794438796,
-   "zh": "Bedrock AgentCore 推出 Web 搜索 API",
-   "brief": "AWS 发布 AgentCore Web Search API，一次签名调用即可联网搜索，无需网关或创建资源。",
-   "why": "降低企业智能体联网检索的开发门槛。",
-   "score": 7
-  },
-  {
-   "id": "https://aws.amazon.com/blogs/machine-learning/icymi-what-landed-for-ai-builders-in-october-2026/",
-   "source": "aws-ml",
-   "sourceName": "AWS 机器学习",
-   "title": "ICYMI: What landed for AI builders in October 2026",
-   "link": "https://aws.amazon.com/blogs/machine-learning/icymi-what-landed-for-ai-builders-in-october-2026/",
-   "summary": "A recap of the major Amazon Bedrock, Amazon Bedrock AgentCore, and Strands updates from October 2026: new models to match each task, updates that keep agents available and grounded, and clearer cost reporting for AI builders.",
-   "ts": 1794436000,
-   "zh": "2026年10月 AI 构建者更新回顾",
-   "brief": "AWS 回顾 10 月 Bedrock、AgentCore 与 Strands 更新：新模型、智能体可用性与成本报告。",
-   "why": "可作月度 AI 平台动态素材。",
-   "score": 6
-  },
-  {
-   "id": "https://aws.amazon.com/blogs/machine-learning/the-attendees-guide-to-the-aws-reinvent-2026-ai-ml-track/",
-   "source": "aws-ml",
-   "sourceName": "AWS 机器学习",
-   "title": "The attendee’s guide to the AWS re:Invent 2026 AI/ML track",
-   "link": "https://aws.amazon.com/blogs/machine-learning/the-attendees-guide-to-the-aws-reinvent-2026-ai-ml-track/",
-   "summary": "AWS re:Invent 2026 includes more than 140 AI/ML track sessions. This attendee's guide helps you find the breakouts, chalk talks, workshops, and builders' sessions that fit your role and goals, spanning AI chips, models and inference, agents, agent trust, and sustainability, so you can build a smarter re:Invent schedule.",
-   "ts": 1794431159,
-   "zh": "AWS re:Invent 2026 AI/ML 参会指南",
-   "brief": "AWS 介绍 re:Invent 2026 超 140 场 AI/ML 分会，按角色推荐议程。",
-   "why": "",
-   "score": 4
-  },
-  {
-   "id": "https://aws.amazon.com/blogs/machine-learning/automating-aws-agent-registry-updates-with-push-based-architecture/",
-   "source": "aws-ml",
-   "sourceName": "AWS 机器学习",
-   "title": "Automating AWS Agent Registry updates with push-based architecture",
-   "link": "https://aws.amazon.com/blogs/machine-learning/automating-aws-agent-registry-updates-with-push-based-architecture/",
-   "summary": "This post shows how to keep the AWS Agent Registry current automatically. Using AWS CloudTrail, Amazon EventBridge, AWS Lambda, and AgentCore Identity, an event-driven pipeline detects MCP server changes and pushes updated tool metadata to the registry with no stored secrets, across single- and multi-account environments.",
-   "ts": 1794430368,
-   "zh": "用推送架构自动更新 AWS Agent 注册表",
-   "brief": "AWS 展示用 CloudTrail、EventBridge、Lambda 与 AgentCore Identity 事件驱动更新 MCP 工具元数据。",
-   "why": "",
-   "score": 3
-  },
-  {
-   "id": "https://aws.amazon.com/blogs/machine-learning/how-dxc-technology-built-a-multi-model-ai-substrate-on-amazon-bedrock/",
-   "source": "aws-ml",
-   "sourceName": "AWS 机器学习",
-   "title": "How DXC Technology built a multi-model AI substrate on Amazon Bedrock",
-   "link": "https://aws.amazon.com/blogs/machine-learning/how-dxc-technology-built-a-multi-model-ai-substrate-on-amazon-bedrock/",
-   "summary": "DXC Technology runs mission-critical managed IT services for regulated organizations across 70 countries. Learn how DXC built DCX OASIS, its Human+AI operating model, on a governed multi-model substrate in Amazon Bedrock, separating a resilient model substrate from a trusted harness that orchestrates, governs, and audits AI agents at scale.",
-   "ts": 1794429945,
-   "zh": "DXC 在 Bedrock 上构建多模型 AI 底座",
-   "brief": "DXC 介绍在 Bedrock 上构建受治理的多模型底座 DCX OASIS，服务 70 国受监管客户。",
-   "why": "受监管行业多模型治理的可参考案例。",
-   "score": 8
-  },
-  {
-   "id": "https://aws.amazon.com/blogs/machine-learning/accelerating-generative-ai-delivery-with-reusable-assets/",
-   "source": "aws-ml",
-   "sourceName": "AWS 机器学习",
-   "title": "Accelerating generative AI delivery with reusable assets",
-   "link": "https://aws.amazon.com/blogs/machine-learning/accelerating-generative-ai-delivery-with-reusable-assets/",
-   "summary": "Every generative AI team keeps rebuilding the same components: RAG pipelines, document processors, and agent scaffolding. This post shows how to access a curated catalog of 23 production-ready, open source reusable assets from the AWS Generative AI Innovation Center, with real delivery results from DoorDash, Lyft, and Ricoh.",
-   "ts": 1794424761,
-   "zh": "用可复用资产加速生成式 AI 交付",
-   "brief": "AWS 开放 23 个生产级开源可复用资产目录，含 RAG、文档处理与智能体脚手架。",
-   "why": "可降低企业 AI 项目重复建设成本。",
-   "score": 7
-  },
-  {
-   "id": "https://blog.google/innovation-and-ai/technology/developers-tools/gemini-decisions-api/",
-   "source": "google-ai",
-   "sourceName": "Google AI",
-   "title": "Gemini Decisions API: Fast, calibrated multimodal decisions",
-   "link": "https://blog.google/innovation-and-ai/technology/developers-tools/gemini-decisions-api/",
-   "summary": "Meet the Gemini Decisions API, powered by our state-of-the-art model Gemini Decision for fast, calibrated multimodal decisions.",
-   "ts": 1794420000,
-   "zh": "Gemini Decisions API 发布",
-   "brief": "谷歌发布 Gemini Decisions API，由 Gemini Decision 模型提供快速、校准的多模态决策。",
-   "why": "",
-   "score": 5
-  },
-  {
-   "id": "https://aws.amazon.com/blogs/machine-learning/accelerating-product-development-with-ai-driven-lifecycle-management-ai-pdlc-in-aws-quick/",
-   "source": "aws-ml",
-   "sourceName": "AWS 机器学习",
-   "title": "Accelerating product development with AI-driven lifecycle management (AI-PDLC) in AWS Quick",
-   "link": "https://aws.amazon.com/blogs/machine-learning/accelerating-product-development-with-ai-driven-lifecycle-management-ai-pdlc-in-aws-quick/",
-   "summary": "Learn how to build an AI-driven product development lifecycle (AI-PDLC) with a suite of six AWS Quick agents that take you from scattered customer signals to a validated prototype across Discover, Decide, Design, and Prototype, with human approval at every gate and a specification ready to hand to coding agents like Kiro.",
-   "ts": 1794413133,
-   "zh": "AWS发布AI驱动产品开发生命周期方案",
-   "brief": "AWS介绍用六个Quick智能体构建AI-PDLC，从客户信号到验证原型，每个环节设人工审批。",
-   "why": "展示AI嵌入产品研发全流程的样板，可作企业落地案例讲解。",
-   "score": 7
-  },
-  {
-   "id": "https://blog.google/innovation-and-ai/models-and-research/google-labs/tabletop/",
-   "source": "google-ai",
-   "sourceName": "Google AI",
-   "title": "Try Tabletop: Customizable, collaborative spaces for groups to plan, play and do more together.",
-   "link": "https://blog.google/innovation-and-ai/models-and-research/google-labs/tabletop/",
-   "summary": "Tabletop is a new Google Labs experiment for group collaboration. Build interactive itineraries, polls, and brackets with your team. Join the waitlist.",
-   "ts": 1794412800,
-   "zh": "谷歌推出Tabletop团队协作实验",
-   "brief": "Google Labs新实验Tabletop，支持团队共建互动行程、投票和赛程，现开放候补名单。",
-   "why": "",
-   "score": 3
-  },
-  {
-   "id": "https://aws.amazon.com/blogs/machine-learning/uaef-a-framework-agnostic-system-for-closed-loop-evaluation-of-ai-agents/",
-   "source": "aws-ml",
-   "sourceName": "AWS 机器学习",
-   "title": "UAEF: A framework-agnostic system for closed-loop evaluation of AI agents",
-   "link": "https://aws.amazon.com/blogs/machine-learning/uaef-a-framework-agnostic-system-for-closed-loop-evaluation-of-ai-agents/",
-   "summary": "The Universal Agent Evaluation Framework (UAEF) is a framework-agnostic system for evaluating AI agents. UAEF converts each framework's traces into one canonical format, scores them with 36 built-in metrics across 7 dimensions, and stores results so teams can compare agent versions and catch regressions.",
-   "ts": 1794412255,
-   "zh": "AWS发布AI智能体闭环评估框架UAEF",
-   "brief": "UAEF将各框架追踪转为统一格式，用36项指标7维度打分，支持版本对比与回归检测。",
-   "why": "企业选型与验收AI智能体时可参考的评估方法论。",
-   "score": 6
-  },
-  {
-   "id": "https://aws.amazon.com/blogs/machine-learning/introducing-usage-based-pricing-for-amazon-sagemaker-ai-bidirectional-streaming/",
-   "source": "aws-ml",
-   "sourceName": "AWS 机器学习",
-   "title": "Introducing usage-based pricing for Amazon SageMaker AI bidirectional streaming",
-   "link": "https://aws.amazon.com/blogs/machine-learning/introducing-usage-based-pricing-for-amazon-sagemaker-ai-bidirectional-streaming/",
-   "summary": "AWS Marketplace now supports usage-based metering for Amazon SageMaker bidirectional streaming inference, so model providers can charge for what customers actually consume during a live stream. Deepgram is the launch partner, bringing usage-based speech-to-text and text-to-speech billing to AWS Marketplace.",
-   "ts": 1794409823,
-   "zh": "SageMaker双向流式推理推出按用量计费",
-   "brief": "AWS Marketplace支持SageMaker双向流式推理按实际用量计费，Deepgram为首发合作伙伴。",
-   "why": "AI推理计费转向按用量，企业成本核算方式将变化。",
-   "score": 6
-  },
-  {
-   "id": "https://deepmind.google/blog/alphagenome-2-deciphering-how-cells-read-dna-to-better-understand-disease/",
-   "source": "deepmind",
-   "sourceName": "Google DeepMind",
-   "title": "AlphaGenome 2: Deciphering how cells read DNA to better understand disease",
-   "link": "https://deepmind.google/blog/alphagenome-2-deciphering-how-cells-read-dna-to-better-understand-disease/",
-   "summary": "Predicting how DNA sequences and their variations impact specific human cell types and disease.",
-   "ts": 1794409215,
-   "zh": "DeepMind发布AlphaGenome 2基因模型",
-   "brief": "新模型可预测DNA序列及其变异如何影响特定人体细胞类型与疾病。",
-   "why": "",
-   "score": 2
-  },
-  {
-   "id": "https://blog.google/company-news/outreach-and-initiatives/arts-culture/esther-mahlangu/",
-   "source": "google-ai",
-   "sourceName": "Google AI",
-   "title": "Experience the art and legacy of Dr. Esther Mahlangu",
-   "link": "https://blog.google/company-news/outreach-and-initiatives/arts-culture/esther-mahlangu/",
-   "summary": "A portrait of Dr Nontobeko Ntombela, Senior Lecturer, Department of Curatorial, Public and Visual Cultures, Wits School of Arts, University of the Witwatersrand",
-   "ts": 1794387600,
-   "zh": "谷歌展示Esther Mahlangu艺术遗产",
-   "brief": "谷歌发布关于Wits大学艺术系高级讲师Ntombeko Ntombela博士的人物介绍。",
-   "why": "",
-   "score": 1
-  },
-  {
-   "id": "https://openai.com/index/chatgpt-plus-for-veterans",
-   "source": "openai",
-   "sourceName": "OpenAI",
-   "title": "ChatGPT Plus for veterans and servicemembers",
-   "link": "https://openai.com/index/chatgpt-plus-for-veterans",
-   "summary": "More than 20,000 veterans and transitioning service members have claimed a free year of ChatGPT Plus. See how they use it to prepare for civilian careers.",
-   "ts": 1794384000,
-   "zh": "ChatGPT Plus向退伍军人免费提供一年",
-   "brief": "OpenAI称已有超2万名退伍军人及转业军人领取免费一年ChatGPT Plus，用于准备平民职业。",
-   "why": "",
-   "score": 3
   }
  ]
 }
