@@ -1,11 +1,11 @@
 {
- "updated": 1797032426,
+ "updated": 1797087207,
  "sources": {
   "openai": {
    "name": "OpenAI",
    "ok": true,
    "count": 29,
-   "new": 2
+   "new": 0
   },
   "anthropic": {
    "name": "Anthropic",
@@ -23,7 +23,7 @@
    "name": "Google DeepMind",
    "ok": true,
    "count": 6,
-   "new": 1
+   "new": 0
   },
   "google-ai": {
    "name": "Google AI",
@@ -34,8 +34,8 @@
   "huggingface": {
    "name": "Hugging Face",
    "ok": true,
-   "count": 21,
-   "new": 2
+   "count": 20,
+   "new": 0
   },
   "nvidia": {
    "name": "NVIDIA",
@@ -47,7 +47,7 @@
    "name": "AWS 机器学习",
    "ok": true,
    "count": 20,
-   "new": 1
+   "new": 0
   },
   "qwen": {
    "name": "通义千问",
@@ -58,8 +58,8 @@
   "arxiv": {
    "name": "arXiv cs.AI",
    "ok": true,
-   "count": 8,
-   "new": 8
+   "count": 0,
+   "new": 0
   }
  },
  "items": [
@@ -5548,110 +5548,6 @@
    "brief": "AWS介绍Agent从演示到上线的生命周期方法，含三个破坏传统CI/CD的属性和度量案例。",
    "why": "给企业一套Agent质量评估与上线流程参考。",
    "score": 7
-  },
-  {
-   "id": "https://blogs.nvidia.com/blog/geforce-now-thursday-warhammer-dawn-of-war-iv-coming/",
-   "source": "nvidia",
-   "sourceName": "NVIDIA",
-   "title": "A New Dawn in the Cloud: ‘Warhammer 40,000: Dawn of War IV’ Is Coming to GeForce NOW",
-   "link": "https://blogs.nvidia.com/blog/geforce-now-thursday-warhammer-dawn-of-war-iv-coming/",
-   "summary": "Rally the ranks this GFN Thursday. Warhammer 40,000: Dawn of War IV is coming to GeForce NOW, allowing players to experience the battle for Kronus through cloud gaming. There’s more on the horizon, with NVIDIA DLSS 5 technology coming to War Thunder and Where Winds Meet. Meanwhile, Dragon’s Dogma 2: Dark Arisen brings new tales […]",
-   "ts": 1794492059,
-   "zh": "战锤40K：战争黎明IV登陆GeForce NOW",
-   "brief": "NVIDIA宣布《战锤40K：战争黎明IV》将登陆GeForce NOW云游戏，DLSS 5将支持多款游戏。",
-   "why": "",
-   "score": 1
-  },
-  {
-   "id": "https://openai.com/business/customer-stories/gondola",
-   "source": "openai",
-   "sourceName": "OpenAI",
-   "title": "Gondola doubles revenue as its team builds more with Codex",
-   "link": "https://openai.com/business/customer-stories/gondola",
-   "summary": "Gondola helps creatives get credit and get hired, with Codex raising its lead engineer’s output by 50% and ChatGPT simplifying daily work.",
-   "ts": 1794484800,
-   "zh": "Gondola 借助 Codex 实现营收翻倍",
-   "brief": "Gondola 用 Codex 将首席工程师产出提升 50%，并用 ChatGPT 简化日常工作，团队产出增加带动营收翻倍。",
-   "why": "可作为中小企业用 AI 工具提升人效、拉动增长的案例。",
-   "score": 7
-  },
-  {
-   "id": "https://openai.com/business/customer-stories/holidays-extras-codex",
-   "source": "openai",
-   "sourceName": "OpenAI",
-   "title": "Holiday Extras is rethinking what it can build with Codex",
-   "link": "https://openai.com/business/customer-stories/holidays-extras-codex",
-   "summary": "With Codex, Holiday Extras is turning customer expertise into better apps, higher booking conversion and new possibilities for growth.",
-   "ts": 1794475800,
-   "zh": "Holiday Extras 用 Codex 重构应用开发",
-   "brief": "OpenAI 发文介绍 Holiday Extras 使用 Codex 将客户专业知识转化为应用，提升预订转化率。",
-   "why": "案例说明AI编程工具可直接拉动业务转化，可作老板落地参考。",
-   "score": 7
-  },
-  {
-   "id": "https://aws.amazon.com/blogs/machine-learning/build-autonomous-ai-agents-with-amazon-bedrock-and-spring-ai/",
-   "source": "aws-ml",
-   "sourceName": "AWS 机器学习",
-   "title": "Build autonomous AI agents with Amazon Bedrock and Spring AI",
-   "link": "https://aws.amazon.com/blogs/machine-learning/build-autonomous-ai-agents-with-amazon-bedrock-and-spring-ai/",
-   "summary": "Learn how Java developers can build production-ready autonomous AI agents using Amazon Bedrock and Spring AI. This post walks through tool calling, conversation memory, resilience patterns, and multi-agent orchestration, then deploys the agent to AWS with Amazon Bedrock AgentCore.",
-   "ts": 1794446303,
-   "zh": "用 Amazon Bedrock 与 Spring AI 构建自主智能体",
-   "brief": "AWS 博客讲解 Java 开发者如何用 Bedrock 和 Spring AI 构建生产级自主 AI 智能体并部署。",
-   "why": "偏开发者技术细节，对老板决策价值有限。",
-   "score": 3
-  },
-  {
-   "id": "https://openai.com/index/gilbert-tobin-sam-nickless",
-   "source": "openai",
-   "sourceName": "OpenAI",
-   "title": "Gilbert + Tobin rethinks the business of law with AI",
-   "link": "https://openai.com/index/gilbert-tobin-sam-nickless",
-   "summary": "A conversation with Sam Nickless, Partner and Chief Executive Officer at Gilbert + Tobin.",
-   "ts": 1794441600,
-   "zh": "OpenAI对话律所CEO谈AI重塑法律业务",
-   "brief": "OpenAI发布与Gilbert+Tobin律所合伙人兼CEO Sam Nickless的对话，谈AI如何改变法律业务。",
-   "why": "律所是知识密集型行业样板，可类比讲专业服务机构如何用AI重构业务。",
-   "score": 7
-  },
-  {
-   "id": "https://openai.com/index/children-first-declaration",
-   "source": "openai",
-   "sourceName": "OpenAI",
-   "title": "Supporting research on AI and children’s safety",
-   "link": "https://openai.com/index/children-first-declaration",
-   "summary": "OpenAI commits $2 million to research on AI and children’s safety. The work supports shared tools to measure risks and opportunities for young people.",
-   "ts": 1794441600,
-   "zh": "OpenAI 投入200万美元研究AI与儿童安全",
-   "brief": "OpenAI 承诺投入200万美元支持AI与儿童安全研究，开发衡量风险与机会的共享工具。",
-   "why": "AI合规与安全议题升温，提示企业关注未成年人相关风险。",
-   "score": 6
-  },
-  {
-   "id": "https://huggingface.co/blog/3d-lora-finetuning",
-   "source": "huggingface",
-   "sourceName": "Hugging Face",
-   "title": "The Definitive Fine-Tuning Guide for 3D Generation Models",
-   "link": "https://huggingface.co/blog/3d-lora-finetuning",
-   "summary": "",
-   "ts": 1794441600,
-   "zh": "3D生成模型微调权威指南",
-   "brief": "Hugging Face发布3D生成模型微调的完整指南，介绍训练方法与流程。",
-   "why": "",
-   "score": 3
-  },
-  {
-   "id": "https://openai.com/ads/blog/chatgpt-ads-increases-its-market-presence",
-   "source": "openai",
-   "sourceName": "OpenAI",
-   "title": "ChatGPT Ads increases its market presence in 44 countries",
-   "link": "https://openai.com/ads/blog/chatgpt-ads-increases-its-market-presence",
-   "summary": "Aleph selected as ChatGPT Ads’ exclusive reseller in 44 countries to offer local invoicing, in-person support and local market expertise to brands and agencies",
-   "ts": 1794441600,
-   "zh": "ChatGPT广告业务扩展至44国",
-   "brief": "Aleph成为ChatGPT Ads在44个国家的独家经销商，为品牌和代理商提供本地开票、线下支持与本地市场经验。",
-   "why": "AI平台广告商业化信号，影响企业营销投放渠道选择。",
-   "score": 6
   }
  ]
 }
