@@ -1,10 +1,10 @@
 {
- "updated": 1797198599,
+ "updated": 1797258120,
  "sources": {
   "openai": {
    "name": "OpenAI",
    "ok": true,
-   "count": 29,
+   "count": 26,
    "new": 0
   },
   "anthropic": {
@@ -34,7 +34,7 @@
   "huggingface": {
    "name": "Hugging Face",
    "ok": true,
-   "count": 20,
+   "count": 19,
    "new": 0
   },
   "nvidia": {
@@ -57,11 +57,116 @@
   },
   "arxiv": {
    "name": "arXiv cs.AI",
-   "ok": false,
-   "error": "403 Client Error: Forbidden for url: https://export.arxiv.org/rss/cs.AI"
+   "ok": true,
+   "count": 8,
+   "new": 8
   }
  },
  "items": [
+  {
+   "id": "https://arxiv.org/abs/2612.17405",
+   "source": "arxiv",
+   "sourceName": "arXiv cs.AI",
+   "title": "LLMs as Automated Trading Strategy Generators",
+   "link": "https://arxiv.org/abs/2612.17405",
+   "summary": "arXiv:2612.17405v1 Announce Type: new Abstract: Many domains require transforming large datasets into solutions that are both executable and explainable, despite large design spaces and limited model context. Pure LLM prompting is often brittle, opaque and non-deterministic. We propose an agentic framework for synthesizing inspectable executable artifacts. The framework grounds reasoning using external context and summary statistics extracted from historical data by LLM-generated code, delegates numerical computation to code-execution tools, produces paired solution representations, a human-re",
+   "ts": 1797224400,
+   "zh": "LLM作为自动化交易策略生成器",
+   "brief": "论文提出智能体框架，将大数据集转化为可执行且可解释的交易策略。",
+   "why": "",
+   "score": 2
+  },
+  {
+   "id": "https://arxiv.org/abs/2612.17451",
+   "source": "arxiv",
+   "sourceName": "arXiv cs.AI",
+   "title": "Learning Reusable Partial-Order Skills from Agent Traces",
+   "link": "https://arxiv.org/abs/2612.17451",
+   "summary": "arXiv:2612.17451v1 Announce Type: new Abstract: Agent traces are sequential, but the procedures they record may allow alternative action orders, repetition, and repair. We introduce Reusable Partial-Order Skills (RPOS), a probabilistic model that jointly infers skill boundaries, assignments, and shared precedence constraints from action-labelled traces. The action dictionary, number of skills, are specified in advance; skill decompositions and partial orders are inferred. Each skill instance tracks the validity of action outputs, modelling repetition and repair without adding cycles to its sha",
+   "ts": 1797224400,
+   "zh": "从智能体轨迹学习可复用偏序技能",
+   "brief": "提出RPOS概率模型，联合推断技能边界、分配与共享结构。",
+   "why": "",
+   "score": 2
+  },
+  {
+   "id": "https://arxiv.org/abs/2612.17463",
+   "source": "arxiv",
+   "sourceName": "arXiv cs.AI",
+   "title": "When Should Agents Build Reusable Tools?",
+   "link": "https://arxiv.org/abs/2612.17463",
+   "summary": "arXiv:2612.17463v1 Announce Type: new Abstract: Modern agents can improve over time by turning solved tasks into persistent reusable tools, but building such capabilities requires an upfront investment that may not pay off. We study when an online agent should build a new tool rather than patch the current task or reuse an existing one, under uncertain task recurrence and stochastic tool quality. We formulate this as cost-sensitive capability acquisition and develop Demand-Sensitive Acquisition (DSA), a controller that combines recurrence estimates with uncertainty in current success, durable ",
+   "ts": 1797224400,
+   "zh": "智能体何时应构建可复用工具",
+   "brief": "研究在线智能体何时应新建工具而非修补现有方案。",
+   "why": "",
+   "score": 2
+  },
+  {
+   "id": "https://arxiv.org/abs/2612.17495",
+   "source": "arxiv",
+   "sourceName": "arXiv cs.AI",
+   "title": "MetaEnv: Scaling World Complexity in Tool Environment Synthesis",
+   "link": "https://arxiv.org/abs/2612.17495",
+   "summary": "arXiv:2612.17495v1 Announce Type: new Abstract: Training tool-use agents built on large language models (LLMs) requires executable environments. Recent work scales the number of synthesized environments and tools but overlooks world complexity, the amount of state and rules in each environment. As a result, these environments are far simpler than the real services they imitate. To close this gap, we propose scaling world complexity, which raises two challenges. First, source documentation such as API references describes a service's interface rather than its world. Second, complex worlds call ",
+   "ts": 1797224400,
+   "zh": "MetaEnv：扩展工具环境合成的世界复杂度",
+   "brief": "提出MetaEnv，提升合成工具环境中状态与规则的复杂度。",
+   "why": "",
+   "score": 2
+  },
+  {
+   "id": "https://arxiv.org/abs/2612.17637",
+   "source": "arxiv",
+   "sourceName": "arXiv cs.AI",
+   "title": "ToolVisor: Interface Virtualization for Speculative Tool Execution by AI Agents",
+   "link": "https://arxiv.org/abs/2612.17637",
+   "summary": "arXiv:2612.17637v1 Announce Type: new Abstract: AI agents increasingly call tools that modify external services. Training, evaluation, and planning often need to execute such calls speculatively: observing their consequences without exposing their side effects. Because live writes can be irreversible, current practice replaces real tools with mocks, which lack live state and drift from real service behavior. We present ToolVisor, which makes live write tools safe for speculative execution by virtualizing tool interfaces rather than the underlying services. Without releasing writes or replicati",
+   "ts": 1797224400,
+   "zh": "ToolVisor：智能体推测性工具执行的接口虚拟化",
+   "brief": "提出接口虚拟化方法，让智能体可推测执行工具调用而不暴露副作用。",
+   "why": "",
+   "score": 2
+  },
+  {
+   "id": "https://arxiv.org/abs/2612.17741",
+   "source": "arxiv",
+   "sourceName": "arXiv cs.AI",
+   "title": "SwingState: Benchmarking How AI Forecasters Search, Revise and Commit to Decisions",
+   "link": "https://arxiv.org/abs/2612.17741",
+   "summary": "arXiv:2612.17741v1 Announce Type: new Abstract: We introduce SwingState, a capability and safety benchmark for AI forecasting agents. First, it evaluates forecast accuracy against the collective judgment reflected in prediction market prices. Second, it enables human oversight and control by tracing and intervening in agents' forecasting decisions. Seven language models predict 506 races' outcomes in the 2026 U.S. midterm elections over the course of five weeks up to Election Day. SwingState archives each agent's objective, search query, prediction market quotes, and subsequent forecasts. We t",
+   "ts": 1797224400,
+   "zh": "SwingState：评测AI预测智能体的搜索与决策",
+   "brief": "推出预测智能体能力与安全基准，对照预测市场价格评估准确度。",
+   "why": "",
+   "score": 2
+  },
+  {
+   "id": "https://arxiv.org/abs/2612.17799",
+   "source": "arxiv",
+   "sourceName": "arXiv cs.AI",
+   "title": "PMI-OE: Propagating Decision Uncertainty to Final Outcomes in Multi-Step LLM Systems",
+   "link": "https://arxiv.org/abs/2612.17799",
+   "summary": "arXiv:2612.17799v1 Announce Type: new Abstract: LLM agents solve complex tasks through multi-step decision processes, including intermediate reasoning and interactions with tools or environments, before producing a final answer or terminal state. Existing uncertainty quantification methods primarily measure uncertainty at the token, action, or trajectory level. Such uncertainty need not reflect uncertainty in the final outcome: behaviorally different trajectories may be outcome-equivalent, while locally confident decisions may lead to systematic failure. We introduce PMI-Outcome-Entropy (PMI-O",
+   "ts": 1797224400,
+   "zh": "PMI-OE：多步LLM系统的决策不确定性传播",
+   "brief": "提出方法将中间决策不确定性传播至多步LLM系统的最终结果。",
+   "why": "",
+   "score": 2
+  },
+  {
+   "id": "https://arxiv.org/abs/2612.17804",
+   "source": "arxiv",
+   "sourceName": "arXiv cs.AI",
+   "title": "From Chatbot to Agent Fleet: A Deployment Pattern Taxonomy for Enterprise LLM Systems",
+   "link": "https://arxiv.org/abs/2612.17804",
+   "summary": "arXiv:2612.17804v1 Announce Type: new Abstract: Enterprise LLM deployment is evolving from single-model chatbots to multi-component agent fleets, but the literature that could guide this transition is split into two camps that rarely talk to each other. Architecture papers propose idealized target-state blueprints; industry surveys report aggregate adoption percentages. Neither connects a specific architectural pattern to the organizational conditions required to operate it safely in production. We synthesize evidence from recent empirical studies of production agent systems and industry resea",
+   "ts": 1797224400,
+   "zh": "从聊天机器人到智能体集群：企业LLM部署模式分类",
+   "brief": "论文提出企业LLM系统从单模型聊天机器人向多组件智能体集群演进的部署模式分类。",
+   "why": "企业AI落地路径参考，可讲清从单点工具到智能体集群的演进。",
+   "score": 8
+  },
   {
    "id": "https://openai.com/index/introducing-gpt-6-3-astra",
    "source": "openai",
@@ -5066,162 +5171,6 @@
    "brief": "OpenAI上线科学博客，分享AI推动科学发现的新成果、实用方法和研究者亲述。",
    "why": "",
    "score": 3
-  },
-  {
-   "id": "https://arxiv.org/abs/2611.14654",
-   "source": "arxiv",
-   "sourceName": "arXiv cs.AI",
-   "title": "Cleaning an Agent's History Hurts When the World Still Holds the Error",
-   "link": "https://arxiv.org/abs/2611.14654",
-   "summary": "arXiv:2611.14654v1 Announce Type: new Abstract: Tool-using language-model agents accumulate histories of their own mistakes, and a system that compacts, repairs or hands off such a history decides what it says about those mistakes while their effects stay in the world. Prior work cleans the history at a fixed world, where showing a corrected step and saying it is done move together. We ask whether the same correct content helps or hurts depending on how the history states it and what the world holds. We freeze an agent mid-task with its exact world state, edit the history or the world, and let",
-   "ts": 1794632400,
-   "zh": "清理智能体历史记录在世界仍存错误时有害",
-   "brief": "arXiv新论文指出，工具型语言模型智能体会累积自身错误历史，压缩或修复历史时需考虑错误在现实中的残留影响。",
-   "why": "",
-   "score": 2
-  },
-  {
-   "id": "https://arxiv.org/abs/2611.14681",
-   "source": "arxiv",
-   "sourceName": "arXiv cs.AI",
-   "title": "Together Compiler: Continual Compilation for AI Inference",
-   "link": "https://arxiv.org/abs/2611.14681",
-   "summary": "arXiv:2611.14681v1 Announce Type: new Abstract: Today's AI workloads are rapidly changing: new models are released more often, model architectures are increasingly diverse, and traffic distributions change frequently. The challenge we face at Together AI is continual optimization for these changing workloads. Compiling a deployment into an optimized forward pass is a challenge that is well-suited for agent hill-climbing. Existing systems struggle with continual compilation due to a tradeoff between measurement throughput and fidelity. Many systems use agents to optimize individual kernels from",
-   "ts": 1794632400,
-   "zh": "Together编译器：面向AI推理的持续编译",
-   "brief": "Together AI发布持续编译方案，应对模型频繁更新、架构多样和流量分布变化带来的推理优化挑战。",
-   "why": "模型迭代加快，推理成本优化成为企业选型AI服务商的隐性成本项。",
-   "score": 5
-  },
-  {
-   "id": "https://arxiv.org/abs/2611.14765",
-   "source": "arxiv",
-   "sourceName": "arXiv cs.AI",
-   "title": "SynthCorp: A Platform for Creating Benchmarks for Data Agents",
-   "link": "https://arxiv.org/abs/2611.14765",
-   "summary": "arXiv:2611.14765v1 Announce Type: new Abstract: Current benchmarks for LLM-driven data agents saturate quickly and cannot target specific capabilities. We present SynthCorp, a platform that creates customizable data estates and benchmarks by simulating how business events produce and modify corporate data over time. Each data estate combines relational databases, a document store, and a data catalog, paired with evaluation tasks and executable gold programs. First, given a scenario and target complexity dimensions, SynthCorp synthesizes reusable event types and compiles each into a program ove",
-   "ts": 1794632400,
-   "zh": "SynthCorp：数据智能体基准生成平台",
-   "brief": "提出SynthCorp平台，通过模拟业务事件生成可定制的企业数据环境和数据智能体评测基准。",
-   "why": "",
-   "score": 3
-  },
-  {
-   "id": "https://arxiv.org/abs/2611.14781",
-   "source": "arxiv",
-   "sourceName": "arXiv cs.AI",
-   "title": "Robust Task-Aware State Estimation from Pre-trained Perception",
-   "link": "https://arxiv.org/abs/2611.14781",
-   "summary": "arXiv:2611.14781v1 Announce Type: new Abstract: Agents that perform state estimation using pretrained perception models, e.g., Vision-Language Models (VLMs), face the fundamental challenge that predictions are uncertain. Still, most approaches determinize these predictions into a single best-guess state and make decisions as if it were ground truth. This is brittle because when the guess is wrong, the agent's decisions may be unsafe or infeasible. At the other extreme, maintaining a full probability distribution over symbolic states is often intractable. We propose a middle path, drawing on th",
-   "ts": 1794632400,
-   "zh": "基于预训练感知的鲁棒任务状态估计",
-   "brief": "研究利用VLM等预训练感知模型做状态估计时，如何应对预测不确定性而非简单取单一最优猜测。",
-   "why": "",
-   "score": 1
-  },
-  {
-   "id": "https://arxiv.org/abs/2611.14846",
-   "source": "arxiv",
-   "sourceName": "arXiv cs.AI",
-   "title": "Open Challenges and Opportunities in Human-Agent Systems",
-   "link": "https://arxiv.org/abs/2611.14846",
-   "summary": "arXiv:2611.14846v1 Announce Type: new Abstract: Agentic AI systems increasingly undertake extended tasks and act on people's behalf, making human-agent interaction central to their effectiveness. Successful interaction requires understanding human perspectives, coordinating complementary capabilities, and maintaining productive relationships within socio-technical environments. This paper examines how foundations developed by the Autonomous Agents and Multi-Agent Systems (AAMAS) community inform these demands. We consider interactions ranging from individual human-agent partnerships to teams a",
-   "ts": 1794632400,
-   "zh": "人机智能体系统的开放挑战与机遇",
-   "brief": "综述智能体AI承担长任务并代人行事后，人机交互在理解人类视角与能力协同上的开放问题。",
-   "why": "",
-   "score": 3
-  },
-  {
-   "id": "https://arxiv.org/abs/2611.14889",
-   "source": "arxiv",
-   "sourceName": "arXiv cs.AI",
-   "title": "Can an AI Agent Be Epistemically Akratic? Higher-Order Evidence & the Limits of Self-Correction",
-   "link": "https://arxiv.org/abs/2611.14889",
-   "summary": "arXiv:2611.14889v1 Announce Type: new Abstract: When we judge that our reasoning was defective, it seems plausible that we should abandon the conclusion it produced. This thought has special force for AI agents built to assess and correct their own work. Yet obeying such judgments can make an agent worse at distinguishing sound reasoning from defective reasoning. An AI agent may rely on information about its reasoning when deciding which conclusions to keep, while the part that judges whether those conclusions are justified cannot use that information. The agent can then exercise an epistemic ",
-   "ts": 1794632400,
-   "zh": "AI智能体能否在认知上意志薄弱？",
-   "brief": "论文探讨AI智能体依据高阶证据自我纠错时的哲学与工程边界，指出盲从自我判断可能适得其反。",
-   "why": "",
-   "score": 1
-  },
-  {
-   "id": "https://arxiv.org/abs/2611.14924",
-   "source": "arxiv",
-   "sourceName": "arXiv cs.AI",
-   "title": "Edge-Native Multimodal RAG: Hardware-Aware Quantization and Architectural Optimization for Consumer GPUs",
-   "link": "https://arxiv.org/abs/2611.14924",
-   "summary": "arXiv:2611.14924v1 Announce Type: new Abstract: Deployment of retrieval-augmented generation (RAG) for Edge-AI is constrained by memory and bandwidth limitations. A standard 7B parameter model consumes 14 GB Video Random Access Memory (VRAM) in half-precision (FP16), precluding co-location of vector indices and Key-Value (KV) caches. This paper presents an engineering integration and empirical evaluation of a multimodal RAG framework optimized for consumer-grade Turing hardware (e.g., NVIDIA Tesla T4). Our system-level analysis identifies a critical trade-off: while generative pre-trained tran",
-   "ts": 1794632400,
-   "zh": "边缘原生多模态RAG：面向消费级GPU的优化",
-   "brief": "研究在消费级GPU上部署多模态RAG的硬件感知量化与架构优化，缓解显存与带宽限制。",
-   "why": "",
-   "score": 2
-  },
-  {
-   "id": "https://arxiv.org/abs/2611.14949",
-   "source": "arxiv",
-   "sourceName": "arXiv cs.AI",
-   "title": "RSI-PDEbench: A Benchmark for Self-Improving Agents in PDE Solving",
-   "link": "https://arxiv.org/abs/2611.14949",
-   "summary": "arXiv:2611.14949v1 Announce Type: new Abstract: Identifying and solving partial differential equations (PDEs) from sampled solution data often requires substantial expert effort in equation discovery, coefficient estimation, and numerical solver configuration, especially under noise and distribution shifts. Can large language model (LLM) agents automate this workflow accurately and efficiently? To investigate this question, we introduce \\bench{}, a benchmark of 1,001 cases spanning 42 equation templates, including both classical and fractional PDEs. It provides three evaluation settings: Full ",
-   "ts": 1794632400,
-   "zh": "RSI-PDEbench：自改进智能体求解PDE基准",
-   "brief": "发布用于评估自改进智能体在偏微分方程识别与求解能力的基准，覆盖噪声与分布偏移场景。",
-   "why": "",
-   "score": 1
-  },
-  {
-   "id": "https://aws.amazon.com/blogs/machine-learning/production-mlops-at-gs-caltex-with-amazon-sagemaker-canvas-part-1/",
-   "source": "aws-ml",
-   "sourceName": "AWS 机器学习",
-   "title": "Production MLOps at GS Caltex with Amazon SageMaker Canvas, part 1",
-   "link": "https://aws.amazon.com/blogs/machine-learning/production-mlops-at-gs-caltex-with-amazon-sagemaker-canvas-part-1/",
-   "summary": "GS Caltex connects Amazon SageMaker Canvas to Amazon SageMaker Pipelines so process engineers' no-code models run in production. This post shows how ML engineers reuse validated preprocessing flows and models, cutting deployment from about a week to a few hours and running batch inference every 30 minutes.",
-   "ts": 1794612129,
-   "zh": "GS Caltex用SageMaker Canvas落地生产MLOps",
-   "brief": "GS Caltex将SageMaker Canvas接入SageMaker Pipelines，让工艺工程师的无代码模型进入生产，部署时间从约一周缩短到几小时。",
-   "why": "示范无代码AI如何让业务人员自建模型并快速上线，适合讲AI落地路径。",
-   "score": 8
-  },
-  {
-   "id": "https://aws.amazon.com/blogs/machine-learning/route-coding-agent-requests-to-the-right-model-on-amazon-bedrock-with-nvidia-nemo-switchyard/",
-   "source": "aws-ml",
-   "sourceName": "AWS 机器学习",
-   "title": "Route coding agent requests to the right model on Amazon Bedrock with NVIDIA NeMo Switchyard",
-   "link": "https://aws.amazon.com/blogs/machine-learning/route-coding-agent-requests-to-the-right-model-on-amazon-bedrock-with-nvidia-nemo-switchyard/",
-   "summary": "Coding agents work in tasks, and the number that matters is cost per solved task, not price per token. In this post, you use the AWS CDK to deploy LiteLLM with the NVIDIA NeMo Switchyard routing plugin on Amazon Bedrock, then measure cost per solved task for a routed model group against single-model baselines.",
-   "ts": 1794609012,
-   "zh": "Bedrock上用NeMo Switchyard路由编码代理请求",
-   "brief": "介绍用AWS CDK在Amazon Bedrock部署LiteLLM与NVIDIA NeMo Switchyard路由插件，按每个已解决任务成本评估模型路由。",
-   "why": "提示企业AI成本应按任务结果而非token计价，影响AI预算评估思路。",
-   "score": 6
-  },
-  {
-   "id": "https://aws.amazon.com/blogs/machine-learning/architecture-patterns-for-fast-session-startup-on-amazon-bedrock-agentcore-runtime/",
-   "source": "aws-ml",
-   "sourceName": "AWS 机器学习",
-   "title": "Architecture patterns for fast session startup on Amazon Bedrock AgentCore runtime",
-   "link": "https://aws.amazon.com/blogs/machine-learning/architecture-patterns-for-fast-session-startup-on-amazon-bedrock-agentcore-runtime/",
-   "summary": "Amazon Bedrock AgentCore runtime V2 snapshots your initialized environment and restores it for each new session, so session start no longer grows with image size. This post explains how V2 starts a session, how to measure session start time, and four patterns to keep work off the first request.",
-   "ts": 1794607359,
-   "zh": "AgentCore运行时快速会话启动架构模式",
-   "brief": "介绍Bedrock AgentCore运行时V2通过快照恢复初始化环境，使会话启动时间不再随镜像大小增长，并给出四种架构模式。",
-   "why": "",
-   "score": 4
-  },
-  {
-   "id": "https://aws.amazon.com/blogs/machine-learning/openfold3-on-amazon-sagemaker-jumpstart-predict-biomolecular-structures/",
-   "source": "aws-ml",
-   "sourceName": "AWS 机器学习",
-   "title": "OpenFold3 on Amazon SageMaker JumpStart: Predict biomolecular structures",
-   "link": "https://aws.amazon.com/blogs/machine-learning/openfold3-on-amazon-sagemaker-jumpstart-predict-biomolecular-structures/",
-   "summary": "Deploy OpenFold3-preview from Amazon SageMaker JumpStart to predict 3D structures of proteins, DNA, RNA, and ligand complexes in your own AWS account. The post covers asynchronous inference, multi-GPU parallelism, bringing your own MSAs for accuracy and privacy, and scaling to zero to reduce cost.",
-   "ts": 1794606820,
-   "zh": "SageMaker JumpStart上线OpenFold3预览版",
-   "brief": "可在自有AWS账户从SageMaker JumpStart部署OpenFold3-preview，预测蛋白质、DNA、RNA及配体复合物的三维结构。",
-   "why": "",
-   "score": 2
   }
  ]
 }
