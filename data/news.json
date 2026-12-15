@@ -1,11 +1,11 @@
 {
- "updated": 1797258120,
+ "updated": 1797336261,
  "sources": {
   "openai": {
    "name": "OpenAI",
    "ok": true,
-   "count": 26,
-   "new": 0
+   "count": 30,
+   "new": 7
   },
   "anthropic": {
    "name": "Anthropic",
@@ -28,26 +28,26 @@
   "google-ai": {
    "name": "Google AI",
    "ok": true,
-   "count": 14,
+   "count": 12,
    "new": 0
   },
   "huggingface": {
    "name": "Hugging Face",
    "ok": true,
-   "count": 19,
-   "new": 0
+   "count": 17,
+   "new": 1
   },
   "nvidia": {
    "name": "NVIDIA",
    "ok": true,
-   "count": 18,
-   "new": 0
+   "count": 15,
+   "new": 1
   },
   "aws-ml": {
    "name": "AWS 机器学习",
    "ok": true,
    "count": 20,
-   "new": 0
+   "new": 2
   },
   "qwen": {
    "name": "通义千问",
@@ -57,12 +57,115 @@
   },
   "arxiv": {
    "name": "arXiv cs.AI",
-   "ok": true,
-   "count": 8,
-   "new": 8
+   "ok": false,
+   "error": "HTTPSConnectionPool(host='export.arxiv.org', port=443): Read timed out. (read timeout=40)"
   }
  },
  "items": [
+  {
+   "id": "https://huggingface.co/blog/ibm-research/programmatic-inference",
+   "source": "huggingface",
+   "sourceName": "Hugging Face",
+   "title": "Programmatic Inference: Compiling Requests into Self-Verifying Programs",
+   "link": "https://huggingface.co/blog/ibm-research/programmatic-inference",
+   "summary": "",
+   "ts": 1797284984,
+   "zh": "编程式推理：将请求编译为自验证程序",
+   "brief": "Hugging Face 发布技术文章，介绍把推理请求编译成可自我验证的程序的方法。",
+   "why": "",
+   "score": 2
+  },
+  {
+   "id": "https://aws.amazon.com/blogs/machine-learning/from-pilot-to-production-what-it-takes-to-deploy-aws-quick-at-enterprise-scale/",
+   "source": "aws-ml",
+   "sourceName": "AWS 机器学习",
+   "title": "From pilot to production: What it takes to deploy AWS Quick at enterprise scale",
+   "link": "https://aws.amazon.com/blogs/machine-learning/from-pilot-to-production-what-it-takes-to-deploy-aws-quick-at-enterprise-scale/",
+   "summary": "After a successful AWS Quick pilot, taking it to production is a different challenge: more people, more data, and higher expectations for security and real results. This post organizes the lessons into four dimensions you revisit for every new team or use case: Govern, Integrate, Enable, and Measure.",
+   "ts": 1797278531,
+   "zh": "从试点到生产：AWS Quick 企业级部署经验",
+   "brief": "AWS 总结 Quick 试点转生产的经验，围绕治理、集成、赋能、度量四个维度展开。",
+   "why": "AI 试点转生产的四维框架，可直接用于给老板讲落地路径。",
+   "score": 8
+  },
+  {
+   "id": "https://openai.com/index/norad-tracks-santa-2026",
+   "source": "openai",
+   "sourceName": "OpenAI",
+   "title": "OpenAI and NORAD bring more holiday magic to “NORAD Tracks Santa”",
+   "link": "https://openai.com/index/norad-tracks-santa-2026",
+   "summary": "Explore three holiday activities from OpenAI and NORAD in the Holiday Workshop. Dress up an elf, design your own toy, or put your own spin on a classic holiday story.",
+   "ts": 1797278400,
+   "zh": "OpenAI 与 NORAD 推出圣诞追踪活动",
+   "brief": "OpenAI 与 NORAD 合作推出节日工作坊，含装扮精灵、设计玩具等三项活动。",
+   "why": "",
+   "score": 1
+  },
+  {
+   "id": "https://aws.amazon.com/blogs/machine-learning/reinvent-2026-recap-control-ai-costs-and-govern-agent-fleets-with-amazon-bedrock-agentcore-and-strands/",
+   "source": "aws-ml",
+   "sourceName": "AWS 机器学习",
+   "title": "re:Invent 2026 recap: control AI costs and govern agent fleets with Amazon Bedrock, AgentCore and Strands",
+   "link": "https://aws.amazon.com/blogs/machine-learning/reinvent-2026-recap-control-ai-costs-and-govern-agent-fleets-with-amazon-bedrock-agentcore-and-strands/",
+   "summary": "At re:Invent 2026, agents were at the center of the conversation. Learn how new launches across Amazon Bedrock, Amazon Bedrock AgentCore and Strands Agents help you control AI costs, govern agent fleets, let agents act in your business systems, and choose where to build and run agents.",
+   "ts": 1797273847,
+   "zh": "re:Invent 2026 回顾：控制 AI 成本与治理智能体",
+   "brief": "AWS 介绍 Bedrock、AgentCore 与 Strands 新功能，用于控制成本、治理智能体集群。",
+   "why": "智能体成本控制与治理是企业规模化用 AI 的关键议题。",
+   "score": 8
+  },
+  {
+   "id": "https://openai.com/index/meet-skydive",
+   "source": "openai",
+   "sourceName": "OpenAI",
+   "title": "Meet Skydive",
+   "link": "https://openai.com/index/meet-skydive",
+   "summary": "Skydive lets ChatGPT see and operate your Mac in real time. Give it typed or voice instructions and guide it while it works.",
+   "ts": 1797271200,
+   "zh": "OpenAI 发布 Skydive：ChatGPT 可操作 Mac",
+   "brief": "Skydive 让 ChatGPT 实时查看并操作 Mac，支持文字或语音指令并可在执行中引导。",
+   "why": "AI 直接操作电脑，预示办公自动化与岗位流程重构。",
+   "score": 7
+  },
+  {
+   "id": "https://openai.com/index/is-insurance-the-answer",
+   "source": "openai",
+   "sourceName": "OpenAI",
+   "title": "Is insurance the answer?",
+   "link": "https://openai.com/index/is-insurance-the-answer",
+   "summary": "Dean Ball explores how insurers could use independent assessments to price the risk of losing control of frontier AI agents inside research labs.",
+   "ts": 1797271200,
+   "zh": "保险能否为前沿 AI 失控风险定价",
+   "brief": "Dean Ball 探讨保险公司如何用独立评估为实验室前沿 AI 智能体失控风险定价。",
+   "why": "AI 风险定价与保险机制，关系企业 AI 责任与合规成本。",
+   "score": 6
+  },
+  {
+   "id": "https://blogs.nvidia.com/blog/investing-when-models-keep-getting-better/",
+   "source": "nvidia",
+   "sourceName": "NVIDIA",
+   "title": "What Should Companies Invest in When AI Models Keep Getting Better?",
+   "link": "https://blogs.nvidia.com/blog/investing-when-models-keep-getting-better/",
+   "summary": "Editor’s note: This post is part of the Nemotron Labs blog series, which explores how the latest open models, datasets and training techniques help businesses build specialized AI systems and applications on NVIDIA platforms. Each post highlights practical ways to use an open stack to deliver real value in production — from transparent research copilots […]",
+   "ts": 1797267657,
+   "zh": "模型持续变强时企业该投资什么",
+   "brief": "NVIDIA 博客讨论在模型不断进步时，企业应如何投资以构建专用 AI 系统。",
+   "why": "回答老板“模型迭代快，现在投什么不浪费”的常见疑问。",
+   "score": 7
+  },
+  {
+   "id": "https://openai.com/index/preserving-human-understanding",
+   "source": "openai",
+   "sourceName": "OpenAI",
+   "title": "Preserving human understanding in the age of superintelligence",
+   "link": "https://openai.com/index/preserving-human-understanding",
+   "summary": "OpenAI outlines how it plans to keep AI research under human direction and why it will not pursue full recursive self-improvement.",
+   "ts": 1797249600,
+   "zh": "OpenAI 阐述超级智能时代保留人类理解",
+   "brief": "OpenAI 说明将如何保持 AI 研究受人类指导，并称不会追求完全递归自我改进。",
+   "why": "头部厂商的 AI 安全立场，影响企业对外沟通与合规预期。",
+   "score": 5
+  },
   {
    "id": "https://arxiv.org/abs/2612.17405",
    "source": "arxiv",
@@ -166,6 +269,45 @@
    "brief": "论文提出企业LLM系统从单模型聊天机器人向多组件智能体集群演进的部署模式分类。",
    "why": "企业AI落地路径参考，可讲清从单点工具到智能体集群的演进。",
    "score": 8
+  },
+  {
+   "id": "https://openai.com/business/customer-stories/mixi-codex",
+   "source": "openai",
+   "sourceName": "OpenAI",
+   "title": "How teams across MIXI build software with Codex",
+   "link": "https://openai.com/business/customer-stories/mixi-codex",
+   "summary": "MIXI uses Codex to test mobile games and build tools across teams. One employee who had never coded connected a robot to a sensor for a trial in about a week.",
+   "ts": 1797206400,
+   "zh": "MIXI 团队如何用 Codex 构建软件",
+   "brief": "MIXI 用 Codex 测试手游并构建工具，一名零编程员工约一周接通机器人与传感器。",
+   "why": "非技术员工用 AI 完成开发，是培训与岗位转型的现成案例。",
+   "score": 7
+  },
+  {
+   "id": "https://openai.com/business/customer-stories/coderabbit-design-production-codex",
+   "source": "openai",
+   "sourceName": "OpenAI",
+   "title": "At CodeRabbit, a designer turns ideas into software with Codex",
+   "link": "https://openai.com/business/customer-stories/coderabbit-design-production-codex",
+   "summary": "From her first pull request to an animation that customers love, Isabella Wang uses Codex to take her designs all the way to production.",
+   "ts": 1797206400,
+   "zh": "CodeRabbit 设计师用 Codex 把想法变成软件",
+   "brief": "设计师 Isabella Wang 用 Codex 从首个 PR 做到客户喜爱的动画并上线生产。",
+   "why": "设计岗用 AI 直通生产，可作跨职能提效案例。",
+   "score": 6
+  },
+  {
+   "id": "https://openai.com/business/customer-stories/ollive-ai-decisions-api",
+   "source": "openai",
+   "sourceName": "OpenAI",
+   "title": "Ollive AI keeps agents in check with the Decisions API and Codex",
+   "link": "https://openai.com/business/customer-stories/ollive-ai-decisions-api",
+   "summary": "Ollive AI is building an insurance layer for AI liability using the Decisions API to flag potential violations and Codex to test fixes.",
+   "ts": 1797206400,
+   "zh": "Ollive AI 用 Decisions API 与 Codex 管控智能体",
+   "brief": "Ollive AI 用 Decisions API 标记潜在违规、用 Codex 测试修复，构建 AI 责任保险层。",
+   "why": "AI 责任与违规管控，提示企业需建立智能体审计机制。",
+   "score": 6
   },
   {
    "id": "https://openai.com/index/introducing-gpt-6-3-astra",
