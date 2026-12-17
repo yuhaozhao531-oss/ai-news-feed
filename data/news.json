@@ -1,11 +1,11 @@
 {
- "updated": 1797487678,
+ "updated": 1797513585,
  "sources": {
   "openai": {
    "name": "OpenAI",
    "ok": true,
    "count": 30,
-   "new": 0
+   "new": 1
   },
   "anthropic": {
    "name": "Anthropic",
@@ -57,11 +57,129 @@
   },
   "arxiv": {
    "name": "arXiv cs.AI",
-   "ok": false,
-   "error": "HTTPSConnectionPool(host='export.arxiv.org', port=443): Read timed out. (read timeout=40)"
+   "ok": true,
+   "count": 8,
+   "new": 8
   }
  },
  "items": [
+  {
+   "id": "https://arxiv.org/abs/2612.25152",
+   "source": "arxiv",
+   "sourceName": "arXiv cs.AI",
+   "title": "RSIGraph: A Recursively Self-Improving Planner for Scalable Graph Reasoning",
+   "link": "https://arxiv.org/abs/2612.25152",
+   "summary": "arXiv:2612.25152v1 Announce Type: new Abstract: Large language models (LLMs) have demonstrated strong capabilities in mathematical reasoning, yet graph algorithmic tasks remain challenging, particularly as graph size and topological complexity increase. A natural approach is to partition a graph into subgraphs and distribute the resulting reasoning subtasks across a multi-agent system. However, the effectiveness of this divide-and-conquer strategy depends critically on graph partitioning and task decomposition. The structural information needed for reasoning varies with both the graph topology",
+   "ts": 1797483600,
+   "zh": "RSIGraph：面向可扩展图推理的自改进规划器",
+   "brief": "arXiv发布RSIGraph，用递归自我改进的规划器处理大规模、复杂拓扑的图算法任务。",
+   "why": "",
+   "score": 2
+  },
+  {
+   "id": "https://arxiv.org/abs/2612.25160",
+   "source": "arxiv",
+   "sourceName": "arXiv cs.AI",
+   "title": "Calibrating Agentic LLMs for Clinical Prediction",
+   "link": "https://arxiv.org/abs/2612.25160",
+   "summary": "arXiv:2612.25160v1 Announce Type: new Abstract: Agentic Large Language Models (LLMs) show great promise in clinical prediction using real-world clinical data. While recent studies have primarily examined their discrimination performance, their calibration performance (that is, whether predicted probabilities accurately reflect absolute clinical risk) remains largely unknown. This gap limits their use in high-stakes medical settings, where well-calibrated risk estimates are essential for guiding treatment and prevention decision-making. In this work, we provide conditional theoretical analyses ",
+   "ts": 1797483600,
+   "zh": "校准临床预测中的智能体大模型",
+   "brief": "arXiv论文研究智能体大模型在真实临床数据预测中的校准表现，而非仅看区分度。",
+   "why": "",
+   "score": 2
+  },
+  {
+   "id": "https://arxiv.org/abs/2612.25198",
+   "source": "arxiv",
+   "sourceName": "arXiv cs.AI",
+   "title": "A Self-Improving Rubric-Generation Agent for Machine Learning Paper Reproduction",
+   "link": "https://arxiv.org/abs/2612.25198",
+   "summary": "arXiv:2612.25198v1 Announce Type: new Abstract: Evaluating agents on long-horizon scientific workflows requires detailed, task-specific criteria that credit meaningful intermediate progress. PaperBench provides such criteria for machine learning paper reproduction through expert-written hierarchical rubrics, but creating them is expensive and difficult to scale. A rubric-generation agent could automate this process, yet its quality would ordinarily depend on a manually designed prompt and workflow. We ask whether such an agent can instead improve itself from experience. Starting from a minimal",
+   "ts": 1797483600,
+   "zh": "自改进评分标准生成智能体用于论文复现",
+   "brief": "arXiv提出自动生成评分标准的智能体，用于评估机器学习论文复现的中间进展。",
+   "why": "",
+   "score": 2
+  },
+  {
+   "id": "https://arxiv.org/abs/2612.25217",
+   "source": "arxiv",
+   "sourceName": "arXiv cs.AI",
+   "title": "AIDE: End-to-end agentic AI for inverse structural design of stretchable electronics",
+   "link": "https://arxiv.org/abs/2612.25217",
+   "summary": "arXiv:2612.25217v1 Announce Type: new Abstract: Stretchable electronics enable intimate integration with soft, curvilinear and dynamic biological tissues, but their structural design remains slow and expertise-intensive because features that improve stretchability often compromise electrical performance. Here we present AIDE, an autonomous multi-agent framework in which large language models and vision-language models drive an end-to-end reasoning-simulation-optimization loop, coupling finite-element analysis with active-learning optimization to guide each design decision. An AIDE-designed ser",
+   "ts": 1797483600,
+   "zh": "AIDE：可拉伸电子器件逆向结构设计的端到端智能体",
+   "brief": "arXiv发布AIDE，用端到端智能体自动完成可拉伸电子器件的逆向结构设计。",
+   "why": "",
+   "score": 2
+  },
+  {
+   "id": "https://arxiv.org/abs/2612.25247",
+   "source": "arxiv",
+   "sourceName": "arXiv cs.AI",
+   "title": "Template-Guided General-Purpose Agent for Closed-Loop TCAD Device Optimization",
+   "link": "https://arxiv.org/abs/2612.25247",
+   "summary": "arXiv:2612.25247v1 Announce Type: new Abstract: Conventional technology computer-aided design (TCAD) automation faces challenges arising from complex scripting syntax and demanding debugging requirements. Although existing TCAD agents have established an initial paradigm for natural-language-driven device optimization using large language models, their heavy reliance on domain-specific fine-tuning and fixed prompting workflows makes preliminary data preparation laborious. With the rapid development of harness-style coding agents, it has become increasingly feasible to use brief initial instruc",
+   "ts": 1797483600,
+   "zh": "模板引导的通用智能体用于TCAD闭环优化",
+   "brief": "arXiv提出模板引导的通用智能体，用自然语言驱动TCAD器件优化并自动调试。",
+   "why": "",
+   "score": 2
+  },
+  {
+   "id": "https://arxiv.org/abs/2612.25282",
+   "source": "arxiv",
+   "sourceName": "arXiv cs.AI",
+   "title": "RoVeRSI: Rolling-Verified Recursive Self-Improvement from Noisy Feedback in Batched Data Streams",
+   "link": "https://arxiv.org/abs/2612.25282",
+   "summary": "arXiv:2612.25282v1 Announce Type: new Abstract: Recursive self-improvement (RSI) enables AI agents to revise their own configurations using feedback on their behavior, offering a path to automated improvement with less manual engineering. In industrial systems, this improvement must continue as user needs and operating conditions change. Providing high-quality feedback for such ongoing evolution can require costly human review or specialized evaluation infrastructure. A more natural choice is to leverage feedback that is generated through everyday user and system interactions and can reflect t",
+   "ts": 1797483600,
+   "zh": "RoVeRSI：噪声反馈下的递归自我改进",
+   "brief": "arXiv提出RoVeRSI，在批量数据流的噪声反馈中实现智能体的滚动验证与自我改进。",
+   "why": "",
+   "score": 2
+  },
+  {
+   "id": "https://arxiv.org/abs/2612.25352",
+   "source": "arxiv",
+   "sourceName": "arXiv cs.AI",
+   "title": "Frames: The Prompt Cache as a Third Category of Agent Context, Beside Memory and Skills",
+   "link": "https://arxiv.org/abs/2612.25352",
+   "summary": "arXiv:2612.25352v1 Announce Type: new Abstract: Language agents manage two categories of context: Memory holds what the agent knows (Park et al., 2023; Packer et al., 2023), and Skills hold how it works (Wang et al., 2023; Anthropic, 2025). Both decide what enters the prompt, but neither governs what the prompt costs. For long-running agents, input cost is dominated by the provider's prompt cache. Across 206,753 model calls and 14,022 sessions recorded in a single developer's production workspace on an agent harness for coding and productivity work between July and November 2026, 89.9% of prom",
+   "ts": 1797483600,
+   "zh": "Frames：提示缓存作为智能体上下文的第三类",
+   "brief": "arXiv提出将提示缓存视为智能体上下文中独立于记忆与技能之外的第三类。",
+   "why": "",
+   "score": 3
+  },
+  {
+   "id": "https://arxiv.org/abs/2612.25357",
+   "source": "arxiv",
+   "sourceName": "arXiv cs.AI",
+   "title": "Toposes as Bridges for Verifying Semantic Interoperability Across Lifecycle Bill-of-Materials Views",
+   "link": "https://arxiv.org/abs/2612.25357",
+   "summary": "arXiv:2612.25357v1 Announce Type: new Abstract: This paper introduces a symbolic AI workflow that combines knowledge representation (geometric theories, bridge morphisms) with automated reasoning (SMT solving) to verify semantic correspondences between heterogeneous data models and to diagnose why they fail. It targets interoperability between engineering, manufacturing and service Bill-of-Materials views in product lifecycle management, where data exchanged between platforms may be structurally correct yet semantically wrong. Schema-matching, ontology-alignment and model-transformation approa",
+   "ts": 1797483600,
+   "zh": "用拓扑斯桥接验证生命周期BOM视图的语义互操作",
+   "brief": "arXiv提出结合知识表示与SMT求解的符号AI流程，验证异构数据模型的语义对应。",
+   "why": "",
+   "score": 1
+  },
+  {
+   "id": "https://openai.com/business/customer-stories/perfectted",
+   "source": "openai",
+   "sourceName": "OpenAI",
+   "title": "PerfectTed is making AI everyone’s advantage",
+   "link": "https://openai.com/business/customer-stories/perfectted",
+   "summary": "Discover how PerfectTed uses ChatGPT, Codex and the OpenAI API to unlock creativity, automate workflows and empower its team to scale a global matcha brand.",
+   "ts": 1797465600,
+   "zh": "PerfectTed如何用AI放大团队优势",
+   "brief": "OpenAI案例介绍抹茶品牌PerfectTed用ChatGPT、Codex和API自动化工作流、扩展全球业务。",
+   "why": "中小企业可参考的AI提效与团队赋能案例",
+   "score": 7
+  },
   {
    "id": "https://aws.amazon.com/blogs/machine-learning/build-agentic-customer-research-workflows-with-aws-quick-and-listen-labs/",
    "source": "aws-ml",
@@ -5287,19 +5405,6 @@
    "brief": "NVIDIA的Ian Buck在芝加哥SC26开幕演讲中发布面向AI智能体的新工具，可规划实验、运行代码并核验结果，同时发布Nemotron for Science与Rubin HPC GPU。",
    "why": "科研场景智能体工具，偏技术前沿，与中小企业关联较弱。",
    "score": 4
-  },
-  {
-   "id": "https://openai.com/index/introducing-chatgpt-for-sales",
-   "source": "openai",
-   "sourceName": "OpenAI",
-   "title": "Introducing ChatGPT for Sales",
-   "link": "https://openai.com/index/introducing-chatgpt-for-sales",
-   "summary": "Explore the new Sales plugin and 30+ new and expanded partner plugins in ChatGPT to research prospects, prepare pitches, update your CRM, and move deals forward.",
-   "ts": 1794902400,
-   "zh": "OpenAI推出ChatGPT销售插件",
-   "brief": "OpenAI推出ChatGPT销售插件及30多个新增和扩展的合作伙伴插件，用于调研潜在客户、准备推介、更新CRM并推进交易。",
-   "why": "销售场景AI工具直接可用，可讲中小企业销售提效的具体切入点。",
-   "score": 8
   }
  ]
 }
