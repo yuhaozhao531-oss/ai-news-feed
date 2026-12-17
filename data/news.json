@@ -1,17 +1,17 @@
 {
- "updated": 1797441686,
+ "updated": 1797466500,
  "sources": {
   "openai": {
    "name": "OpenAI",
    "ok": true,
    "count": 30,
-   "new": 2
+   "new": 0
   },
   "anthropic": {
    "name": "Anthropic",
    "ok": true,
    "count": 5,
-   "new": 1
+   "new": 0
   },
   "anthropic-eng": {
    "name": "Anthropic 工程博客",
@@ -22,32 +22,32 @@
   "deepmind": {
    "name": "Google DeepMind",
    "ok": true,
-   "count": 8,
+   "count": 9,
    "new": 1
   },
   "google-ai": {
    "name": "Google AI",
    "ok": true,
    "count": 17,
-   "new": 1
+   "new": 0
   },
   "huggingface": {
    "name": "Hugging Face",
    "ok": true,
    "count": 19,
-   "new": 2
+   "new": 0
   },
   "nvidia": {
    "name": "NVIDIA",
    "ok": true,
-   "count": 10,
+   "count": 9,
    "new": 0
   },
   "aws-ml": {
    "name": "AWS 机器学习",
    "ok": true,
    "count": 20,
-   "new": 1
+   "new": 2
   },
   "qwen": {
    "name": "通义千问",
@@ -59,10 +59,49 @@
    "name": "arXiv cs.AI",
    "ok": true,
    "count": 8,
-   "new": 8
+   "new": 0
   }
  },
  "items": [
+  {
+   "id": "https://aws.amazon.com/blogs/machine-learning/build-agentic-customer-research-workflows-with-aws-quick-and-listen-labs/",
+   "source": "aws-ml",
+   "sourceName": "AWS 机器学习",
+   "title": "Build agentic customer research workflows with AWS Quick and Listen Labs",
+   "link": "https://aws.amazon.com/blogs/machine-learning/build-agentic-customer-research-workflows-with-aws-quick-and-listen-labs/",
+   "summary": "Connect the Listen Labs MCP server to AWS Quick to run customer research from goal to findings in one conversation. This post walks through designing and launching an AI-moderated concept test with a human approval step, turning finished interviews into a findings brief, and saving the process as a reusable Skill.",
+   "ts": 1797453391,
+   "zh": "用AWS Quick与Listen Labs搭建客户调研智能体工作流",
+   "brief": "介绍将Listen Labs的MCP服务器接入AWS Quick，从目标到结论一站式完成客户调研，含人工审批环节。",
+   "why": "客户调研可自动化，中小企业做概念测试成本更低。",
+   "score": 6
+  },
+  {
+   "id": "https://deepmind.google/blog/introducing-gemini-live-duplex-1-and-gemini-live-1/",
+   "source": "deepmind",
+   "sourceName": "Google DeepMind",
+   "title": "Pushing the frontier of natural conversations with Gemini Live 1 and Gemini Live Duplex 1",
+   "link": "https://deepmind.google/blog/introducing-gemini-live-duplex-1-and-gemini-live-1/",
+   "summary": "",
+   "ts": 1797451418,
+   "zh": "Gemini Live 1与Duplex 1推进自然对话能力",
+   "brief": "Google DeepMind发布Gemini Live 1和Gemini Live Duplex 1，推进自然对话能力。",
+   "why": "语音交互升级，客服与销售场景值得关注。",
+   "score": 6
+  },
+  {
+   "id": "https://aws.amazon.com/blogs/machine-learning/how-sevii-builds-autonomous-cyber-defense-agents-with-amazon-bedrock/",
+   "source": "aws-ml",
+   "sourceName": "AWS 机器学习",
+   "title": "How Sevii builds autonomous cyber defense agents with Amazon Bedrock",
+   "link": "https://aws.amazon.com/blogs/machine-learning/how-sevii-builds-autonomous-cyber-defense-agents-with-amazon-bedrock/",
+   "summary": "Sevii built an Autonomous Defense and Remediation (ADR) platform on AWS, using Amazon Bedrock to power autonomous Cyber Warrior agents that hunt, investigate, and remediate threats at machine speed. This post explores Sevii's AWS architecture, a customer deployment, and the security controls to consider when evaluating autonomous remediation.",
+   "ts": 1797450812,
+   "zh": "Sevii基于Amazon Bedrock构建自主网络防御智能体",
+   "brief": "Sevii在AWS上构建自主防御与修复平台，用Bedrock驱动智能体自动狩猎、调查并修复威胁。",
+   "why": "安全人力不足的中小企业可参考AI安全落地。",
+   "score": 6
+  },
   {
    "id": "https://aws.amazon.com/blogs/machine-learning/trust-in-depth-at-work-let-agents-do-more-on-your-terms/",
    "source": "aws-ml",
@@ -5262,136 +5301,6 @@
    "brief": "OpenAI推出ChatGPT销售插件及30多个新增和扩展的合作伙伴插件，用于调研潜在客户、准备推介、更新CRM并推进交易。",
    "why": "销售场景AI工具直接可用，可讲中小企业销售提效的具体切入点。",
    "score": 8
-  },
-  {
-   "id": "https://openai.com/index/strengthening-nato-allied-cyber-defences-ai",
-   "source": "openai",
-   "sourceName": "OpenAI",
-   "title": "Strengthening NATO and allied cyber defenses with AI",
-   "link": "https://openai.com/index/strengthening-nato-allied-cyber-defences-ai",
-   "summary": "How OpenAI is working with NATO and allied cyber agencies to help trusted defenders find vulnerabilities, test fixes and protect essential systems.",
-   "ts": 1794873600,
-   "zh": "OpenAI与北约合作强化网络防御",
-   "brief": "OpenAI与北约及盟国网络机构合作，帮助防御方发现漏洞、测试修复并保护关键系统。",
-   "why": "AI安全合规信号，涉及政企合作与网络安全治理。",
-   "score": 5
-  },
-  {
-   "id": "https://openai.com/index/introducing-openai-for-chile",
-   "source": "openai",
-   "sourceName": "OpenAI",
-   "title": "Introducing OpenAI for Chile",
-   "link": "https://openai.com/index/introducing-openai-for-chile",
-   "summary": "OpenAI and the Government of Chile are partnering to support responsible AI adoption, build public-sector skills and help local startups develop AI applications.",
-   "ts": 1794873600,
-   "zh": "OpenAI与智利政府合作推动AI应用",
-   "brief": "OpenAI与智利政府合作，支持负责任AI采用、建设公共部门技能并帮助本地创业公司开发AI应用。",
-   "why": "政府级AI落地案例，可参考公共部门与生态合作模式。",
-   "score": 6
-  },
-  {
-   "id": "https://openai.com/index/astra-law-6-2",
-   "source": "openai",
-   "sourceName": "OpenAI",
-   "title": "Astra for Law leads in legal intelligence",
-   "link": "https://openai.com/index/astra-law-6-2",
-   "summary": "Astra for Law ranked first in a launch evaluation spanning 24 areas of law. Every ChatGPT Enterprise customer can now request access.",
-   "ts": 1794873600,
-   "zh": "Astra for Law法律智能评测排名第一",
-   "brief": "Astra for Law在覆盖24个法律领域的发布评测中排名第一，所有ChatGPT Enterprise客户现可申请使用。",
-   "why": "垂直行业AI能力评测案例，可讲专业服务业的AI选型参考。",
-   "score": 6
-  },
-  {
-   "id": "https://blogs.nvidia.com/blog/dgx-spark-hpc-developer-kit-sc26/",
-   "source": "nvidia",
-   "sourceName": "NVIDIA",
-   "title": "NVIDIA DGX Spark Developer Kit Turns a Desk Into a Supercomputing Lab",
-   "link": "https://blogs.nvidia.com/blog/dgx-spark-hpc-developer-kit-sc26/",
-   "summary": "At SC26, an annual supercomputing conference taking place this week in Chicago, NVIDIA is introducing the DGX Spark HPC Developer Kit for researchers, academics and developers. The kit is a four-node cluster of NVIDIA DGX Spark systems, each connected directly to its two neighbors in a ring, with an NVIDIA HPC SDK installation playbook coming […]",
-   "ts": 1794870005,
-   "zh": "英伟达发布DGX Spark HPC开发者套件",
-   "brief": "在SC26超算大会上，英伟达推出面向研究者和开发者的四节点DGX Spark集群套件。",
-   "why": "",
-   "score": 3
-  },
-  {
-   "id": "https://aws.amazon.com/blogs/machine-learning/build-memory-aware-ai-agents-with-agentic-retrieve-on-amazon-bedrock-managed-knowledge-base/",
-   "source": "aws-ml",
-   "sourceName": "AWS 机器学习",
-   "title": "Build memory-aware AI agents with Agentic Retrieve on Amazon Bedrock Managed Knowledge Base",
-   "link": "https://aws.amazon.com/blogs/machine-learning/build-memory-aware-ai-agents-with-agentic-retrieve-on-amazon-bedrock-managed-knowledge-base/",
-   "summary": "Amazon Bedrock Managed Knowledge Base and Amazon Bedrock AgentCore memory now store conversations, extract facts, and bring long-term memory into a single AgenticRetrieveStream call. This post shows how to build a memory-aware, multi-user assistant where each user sees only the documents they may read and each user's memory stays private.",
-   "ts": 1794869010,
-   "zh": "Bedrock知识库新增Agentic Retrieve记忆能力",
-   "brief": "Bedrock托管知识库与AgentCore memory整合，单次调用即可实现多用户长期记忆检索。",
-   "why": "做多用户AI助手的企业可关注记忆与权限隔离的实现路径。",
-   "score": 6
-  },
-  {
-   "id": "https://aws.amazon.com/blogs/machine-learning/how-duco-transforms-financial-data-automation-with-amazon-bedrock-agentcore/",
-   "source": "aws-ml",
-   "sourceName": "AWS 机器学习",
-   "title": "How Duco transforms financial data automation with Amazon Bedrock AgentCore",
-   "link": "https://aws.amazon.com/blogs/machine-learning/how-duco-transforms-financial-data-automation-with-amazon-bedrock-agentcore/",
-   "summary": "Duco, a data automation platform for tier-one banks, rebuilt its agentic AI stack on Amazon Bedrock and Amazon Bedrock AgentCore. With strict per-tenant isolation, a multi-model strategy, and an MCP skills architecture that cut context overhead by 90%, Duco cut reconciliation deployment time 10x and onboarding costs 70%.",
-   "ts": 1794866768,
-   "zh": "Duco用Bedrock AgentCore重构金融数据自动化",
-   "brief": "Duco基于Bedrock与AgentCore重建智能体架构，对账部署时间缩短10倍，上下文开销降90%。",
-   "why": "金融级多租户隔离与降本案例，适合讲给老板听。",
-   "score": 8
-  },
-  {
-   "id": "https://aws.amazon.com/blogs/machine-learning/taxonomy-of-multi-agent-design-patterns-anti-patterns-and-lessons-from-manufacturing/",
-   "source": "aws-ml",
-   "sourceName": "AWS 机器学习",
-   "title": "Taxonomy of multi-agent design patterns, anti-patterns, and lessons from manufacturing",
-   "link": "https://aws.amazon.com/blogs/machine-learning/taxonomy-of-multi-agent-design-patterns-anti-patterns-and-lessons-from-manufacturing/",
-   "summary": "Multi-agent coordination is a distributed systems problem, not a model problem. This post gives a field-tested taxonomy of multi-agent design patterns and anti-patterns, a framework for deciding when multiple agents are warranted, and how to build cost-efficient, reliable systems on AWS.",
-   "ts": 1794866026,
-   "zh": "多智能体设计模式与反模式分类",
-   "brief": "AWS发布多智能体设计模式、反模式分类及何时该用多智能体的判断框架。",
-   "why": "帮企业判断是否真需要多智能体，避免盲目上项目。",
-   "score": 7
-  },
-  {
-   "id": "https://blogs.nvidia.com/blog/ai-infrastructure-supply-chain/",
-   "source": "nvidia",
-   "sourceName": "NVIDIA",
-   "title": "How the World’s Most Advanced AI Infrastructure Supply Chain Invents the Future",
-   "link": "https://blogs.nvidia.com/blog/ai-infrastructure-supply-chain/",
-   "summary": "Deb Shoquist leads operations at NVIDIA, overseeing the supply chain and manufacturing behind its AI platforms. That description sums up the job, but it doesn’t begin to encompass what Shoquist has made possible over decades. Shoquist, her team and their global network of manufacturing partners enable NVIDIA to introduce world-leading technologies year-round. Much of the […]",
-   "ts": 1794859237,
-   "zh": "英伟达谈AI基础设施供应链如何创新",
-   "brief": "英伟达运营负责人Deb Shoquist介绍其AI平台背后的全球供应链与制造网络。",
-   "why": "",
-   "score": 2
-  },
-  {
-   "id": "https://aws.amazon.com/blogs/machine-learning/how-moengage-built-agentic-customer-engagement-on-amazon-bedrock-agentcore/",
-   "source": "aws-ml",
-   "sourceName": "AWS 机器学习",
-   "title": "How MoEngage built agentic customer engagement on Amazon Bedrock AgentCore",
-   "link": "https://aws.amazon.com/blogs/machine-learning/how-moengage-built-agentic-customer-engagement-on-amazon-bedrock-agentcore/",
-   "summary": "MoEngage built Merlin AI, a set of AI agents on Amazon Bedrock and Amazon Bedrock AgentCore that let marketing and product teams draft, analyze, and adjust campaigns from a single conversation. Learn how MoEngage turned its existing APIs into MCP tools and kept each tenant's data isolated while giving agents secure access to live platform data.",
-   "ts": 1794852967,
-   "zh": "MoEngage基于Bedrock AgentCore构建营销智能体",
-   "brief": "MoEngage用Amazon Bedrock与AgentCore打造Merlin AI，营销和产品团队可在单一对话中起草、分析并调整营销活动。",
-   "why": "营销场景智能体落地样板，可讲客服营销一体化怎么起步。",
-   "score": 7
-  },
-  {
-   "id": "https://aws.amazon.com/blogs/machine-learning/modernizing-mainframe-assembler-to-java-using-amazon-bedrock-and-aws-transform/",
-   "source": "aws-ml",
-   "sourceName": "AWS 机器学习",
-   "title": "Modernizing mainframe Assembler to Java using Amazon Bedrock and AWS Transform",
-   "link": "https://aws.amazon.com/blogs/machine-learning/modernizing-mainframe-assembler-to-java-using-amazon-bedrock-and-aws-transform/",
-   "summary": "Legacy mainframe Assembler applications are costly to maintain and hard to staff. This post presents a multi-stage, AI-powered methodology using Amazon Bedrock, Kiro IDE, and AWS Transform to extract business rules, convert Assembler through an intermediate COBOL stage, and deploy modernized Java Spring Boot applications on AWS.",
-   "ts": 1794850169,
-   "zh": "用Bedrock与AWS Transform将大型机汇编迁移至Java",
-   "brief": "AWS介绍多阶段AI方法，用Bedrock、Kiro IDE和AWS Transform提取业务规则，经COBOL中转迁移为Java。",
-   "why": "老系统改造成本与人才断层是老板痛点，可作降本案例。",
-   "score": 7
   }
  ]
 }
