@@ -1,11 +1,11 @@
 {
- "updated": 1797587167,
+ "updated": 1797615891,
  "sources": {
   "openai": {
    "name": "OpenAI",
    "ok": true,
-   "count": 29,
-   "new": 0
+   "count": 30,
+   "new": 3
   },
   "anthropic": {
    "name": "Anthropic",
@@ -22,8 +22,8 @@
   "deepmind": {
    "name": "Google DeepMind",
    "ok": true,
-   "count": 9,
-   "new": 0
+   "count": 10,
+   "new": 1
   },
   "google-ai": {
    "name": "Google AI",
@@ -34,7 +34,7 @@
   "huggingface": {
    "name": "Hugging Face",
    "ok": true,
-   "count": 21,
+   "count": 22,
    "new": 1
   },
   "nvidia": {
@@ -57,11 +57,38 @@
   },
   "arxiv": {
    "name": "arXiv cs.AI",
-   "ok": false,
-   "error": "403 Client Error: Forbidden for url: https://export.arxiv.org/rss/cs.AI"
+   "ok": true,
+   "count": 8,
+   "new": 8
   }
  },
  "items": [
+  {
+   "id": "https://openai.com/index/how-we-built-intelligent-ui",
+   "source": "openai",
+   "sourceName": "OpenAI",
+   "title": "How we built Intelligent UI in ChatGPT",
+   "link": "https://openai.com/index/how-we-built-intelligent-ui",
+   "summary": "Learn how OpenAI built Intelligent UI in ChatGPT using a new response format, server-side compiler, client runtime, and platform-native renderers.",
+   "ts": 1797580800,
+   "zh": "OpenAI详解ChatGPT智能UI的构建方式",
+   "brief": "OpenAI介绍ChatGPT智能UI的构建：新响应格式、服务端编译器、客户端运行时与平台原生渲染器。",
+   "why": "",
+   "score": 3
+  },
+  {
+   "id": "https://openai.com/index/introducing-gpt-live-1-2",
+   "source": "openai",
+   "sourceName": "OpenAI",
+   "title": "Introducing GPT-Live-1.2 with full-duplex video",
+   "link": "https://openai.com/index/introducing-gpt-live-1-2",
+   "summary": "GPT-Live-1.2 brings full-duplex video to ChatGPT and the OpenAI API. It can see what you share while listening and responding to you in real time.",
+   "ts": 1797580800,
+   "zh": "OpenAI发布GPT-Live-1.2，支持全双工视频",
+   "brief": "GPT-Live-1.2为ChatGPT和OpenAI API带来全双工视频，可边看边听边实时回应。",
+   "why": "实时视频交互打开客服、培训、远程协作等新场景，值得关注。",
+   "score": 8
+  },
   {
    "id": "https://huggingface.co/blog/nvidia/nemotron-transcribe-arabic-prompts",
    "source": "huggingface",
@@ -74,6 +101,136 @@
    "brief": "Hugging Face发布技术文章，介绍用NVIDIA Nemotron 3.5 Transcribe做阿拉伯语语音识别，并说明提示语言对结果的影响。",
    "why": "",
    "score": 2
+  },
+  {
+   "id": "https://arxiv.org/abs/2612.27282",
+   "source": "arxiv",
+   "sourceName": "arXiv cs.AI",
+   "title": "Reliable Activation Steering under Sampling",
+   "link": "https://arxiv.org/abs/2612.27282",
+   "summary": "arXiv:2612.27282v1 Announce Type: new Abstract: Activation steering offers a lightweight way to control the behavior of a language model without modifying its weights. Despite the probabilistic nature of language models, prior work typically derives steering interventions from static data and evaluates them on a single response per prompt. Such evaluations can conceal tail risks, as even rare failures can affect many users at deployment scale. In this work, we evaluate six steering methods and find that they are unreliable under repeated sampling, and that increasing steering strength degrades",
+   "ts": 1797570000,
+   "zh": "采样条件下可靠的激活引导方法研究",
+   "brief": "论文研究在模型输出具概率性的情况下，如何让激活引导干预更可靠。",
+   "why": "",
+   "score": 2
+  },
+  {
+   "id": "https://arxiv.org/abs/2612.27320",
+   "source": "arxiv",
+   "sourceName": "arXiv cs.AI",
+   "title": "From Assistants to Coworkers: AI Agents in the Enterprise",
+   "link": "https://arxiv.org/abs/2612.27320",
+   "summary": "arXiv:2612.27320v1 Announce Type: new Abstract: AI agents now read company records, use production tools, and sometimes act without case-by-case approval. This paper studies them as deployments, not as models. We define an enterprise agent as an agent that pursues partly specified goals, observes or acts on an organization's records, systems, members, or outside parties, and works under authority granted by people in the organization. The definition separates three dimensions that are often conflated under the word \"autonomy\": what the agent can do (capability), what it may commit the organiza",
+   "ts": 1797570000,
+   "zh": "从助手到同事：企业中的AI智能体",
+   "brief": "论文将企业AI智能体作为部署而非模型来研究，涉及读取公司记录、使用生产工具、部分自主行动。",
+   "why": "企业AI智能体落地与治理的学术视角，可支撑咨询内容。",
+   "score": 7
+  },
+  {
+   "id": "https://arxiv.org/abs/2612.27331",
+   "source": "arxiv",
+   "sourceName": "arXiv cs.AI",
+   "title": "Agent Arena: Large-Scale Randomized Controlled Trials for AI Evaluation",
+   "link": "https://arxiv.org/abs/2612.27331",
+   "summary": "arXiv:2612.27331v1 Announce Type: new Abstract: How quickly are AI agents improving at knowledge work? How fast is competition among AI labs driving down costs? Answering these questions is challenging, in part because of the interactive and subjective nature of agentic work and the rapidly evolving landscape of AI agents. To answer them, we follow gold-standard practices in experimental science and conduct a large-scale, longitudinal randomized controlled trial of AI agents in the course of real work. We conducted the trial on Agent Arena, a platform we built that randomly assigns AI agents t",
+   "ts": 1797570000,
+   "zh": "Agent Arena：大规模随机对照试验评估AI",
+   "brief": "论文提出用大规模随机对照试验评估AI智能体在知识工作上的进步速度与成本下降。",
+   "why": "提供衡量AI智能体能力与成本趋势的方法论参考。",
+   "score": 6
+  },
+  {
+   "id": "https://arxiv.org/abs/2612.27408",
+   "source": "arxiv",
+   "sourceName": "arXiv cs.AI",
+   "title": "Experience Is Not Evidence: Toward Evidence-Governed Memory for Clinical Diagnostic Agents",
+   "link": "https://arxiv.org/abs/2612.27408",
+   "summary": "arXiv:2612.27408v1 Announce Type: new Abstract: Self-evolving LLM-based medical agents promise to improve as patient encounters accumulate. Memory is central to this process, allowing lessons from completed encounters to persist beyond the cases that produced them. Yet experience is not evidence, and a case-derived lesson does not earn authority to guide subsequent patients merely because it can be stored or retrieved. We therefore propose EviMem (Empirically Informed Experience Memory), a framework for moving self-evolving clinical diagnostic agents toward evidence-governed memory by separati",
+   "ts": 1797570000,
+   "zh": "经验不等于证据：临床诊断智能体的证据治理记忆",
+   "brief": "论文指出医疗智能体积累的经验不能直接当作证据，提出证据治理的记忆机制。",
+   "why": "",
+   "score": 3
+  },
+  {
+   "id": "https://arxiv.org/abs/2612.27552",
+   "source": "arxiv",
+   "sourceName": "arXiv cs.AI",
+   "title": "acumen: optimizing package-specific agentic skills",
+   "link": "https://arxiv.org/abs/2612.27552",
+   "summary": "arXiv:2612.27552v1 Announce Type: new Abstract: General-purpose coding agents can use written instructions (agent skills) to acquire package-specific knowledge without modifying model parameters. It remains unclear whether most available skills improve agent performance on relevant tasks or whether agents even decide to load them. Here, we introduce acumen, a framework for developing and optimizing package-specific skills through iterative, quantitative evaluation across agent models. acumen measures task success, skill loading, and execution cost on curated tasks and iteratively refines instr",
+   "ts": 1797570000,
+   "zh": "acumen：优化特定软件包的智能体技能",
+   "brief": "论文研究通用编码智能体通过书面技能获取特定软件包知识，并检验这些技能是否真能提升表现。",
+   "why": "",
+   "score": 3
+  },
+  {
+   "id": "https://arxiv.org/abs/2612.27557",
+   "source": "arxiv",
+   "sourceName": "arXiv cs.AI",
+   "title": "Refit: LLM-Driven Adaptation of MAPF Algorithms to New Agent Models",
+   "link": "https://arxiv.org/abs/2612.27557",
+   "summary": "arXiv:2612.27557v1 Announce Type: new Abstract: Multi-agent path finding (MAPF) algorithms assume agents that occupy one cell, whereas warehouse robots differ in size, occupy several cells and sweep cells as they turn. So far, each new agent model has required adapting the algorithms by hand. In this paper, we present Refit, which automates this adaptation: given an implementation of a MAPF algorithm with one decision function left open and code that models the agents, a large language model (LLM) writes that function inside a fixed evolutionary loop. Refit can in principle build on any MAPF a",
+   "ts": 1797570000,
+   "zh": "Refit：用LLM适配多智能体路径规划算法",
+   "brief": "论文提出用LLM自动将多智能体路径规划算法适配到新的机器人智能体模型。",
+   "why": "",
+   "score": 2
+  },
+  {
+   "id": "https://arxiv.org/abs/2612.27611",
+   "source": "arxiv",
+   "sourceName": "arXiv cs.AI",
+   "title": "Uncovering the Agentic Cost of Low-Rank Compression",
+   "link": "https://arxiv.org/abs/2612.27611",
+   "summary": "arXiv:2612.27611v1 Announce Type: new Abstract: Low-rank factorization reduces the per-call computation and memory required by large language model (LLM) agents, but its effects on agentic capabilities remain poorly understood. We introduce LACE to systematically evaluate how low-rank factorization affects five agentic capabilities---workflow generation, tool use, complex instruction following, long-context understanding, and interactive real-world application. Experiments with several low-rank factorization methods show that they degrade the evaluated agentic capabilities, with substantial sc",
+   "ts": 1797570000,
+   "zh": "低秩压缩对智能体能力的代价",
+   "brief": "论文提出LACE，系统评估低秩分解压缩对LLM智能体能力的影响。",
+   "why": "",
+   "score": 3
+  },
+  {
+   "id": "https://arxiv.org/abs/2612.27619",
+   "source": "arxiv",
+   "sourceName": "arXiv cs.AI",
+   "title": "MDOBench: A Coding Benchmark for Multidisciplinary Design Optimization",
+   "link": "https://arxiv.org/abs/2612.27619",
+   "summary": "arXiv:2612.27619v1 Announce Type: new Abstract: Multidisciplinary design optimization (MDO) applies numerical optimization to engineering design problems that involve multiple disciplines. MDO problems with moderate to large numbers of design variables are solved using gradient-based MDO workflows. Implementing these workflows requires coding three components: the primal model mapping design variables to the objective and constraints, the derivative model computing the objective gradient and constraint Jacobian, and the overall MDO solution algorithm. Large language models (LLMs) can help redu",
+   "ts": 1797570000,
+   "zh": "MDOBench：多学科设计优化编码基准",
+   "brief": "论文发布面向多学科设计优化问题的编码基准MDOBench。",
+   "why": "",
+   "score": 2
+  },
+  {
+   "id": "https://openai.com/index/market-beyond-your-means",
+   "source": "openai",
+   "sourceName": "OpenAI",
+   "title": "Market beyond your means",
+   "link": "https://openai.com/index/market-beyond-your-means",
+   "summary": "Use ChatGPT for Marketing to turn customer research into campaign briefs, on-brand emails, ads, and videos with the new Marketing plugin.",
+   "ts": 1797552000,
+   "zh": "OpenAI推出ChatGPT营销插件",
+   "brief": "ChatGPT营销插件可将客户研究转化为活动简报、品牌邮件、广告和视频。",
+   "why": "中小企业营销内容生产可提效，适合作为落地案例讲。",
+   "score": 7
+  },
+  {
+   "id": "https://huggingface.co/blog/qwen4-harness-adapters",
+   "source": "huggingface",
+   "sourceName": "Hugging Face",
+   "title": "The finest Qwen4 harness adapters: a single LoRA adapter for efficient agentic coding at every reasoning level",
+   "link": "https://huggingface.co/blog/qwen4-harness-adapters",
+   "summary": "",
+   "ts": 1797552000,
+   "zh": "Qwen4智能体编码的单一LoRA适配器",
+   "brief": "发布面向Qwen4的LoRA适配器，用于各推理强度下的高效智能体编码。",
+   "why": "",
+   "score": 3
   },
   {
    "id": "https://huggingface.co/blog/nvidia/nemotron-decide-handoff",
@@ -2089,6 +2246,19 @@
    "brief": "DeepMind介绍Nano Banana 3图像模型，强调精准的创意控制能力。",
    "why": "",
    "score": 4
+  },
+  {
+   "id": "https://deepmind.google/blog/introducing-gemini-helium/",
+   "source": "deepmind",
+   "sourceName": "Google DeepMind",
+   "title": "Introducing Gemini Helium",
+   "link": "https://deepmind.google/blog/introducing-gemini-helium/",
+   "summary": "",
+   "ts": 1796739638,
+   "zh": "Google DeepMind 发布 Gemini Helium",
+   "brief": "Google DeepMind 宣布推出 Gemini Helium，原文未提供更多细节。",
+   "why": "",
+   "score": 3
   },
   {
    "id": "https://openai.com/business/customer-stories/perplexity-builds-and-secures-codex",
@@ -5131,45 +5301,6 @@
    "brief": "Google DeepMind宣布Genie 4现已可用。",
    "why": "",
    "score": 4
-  },
-  {
-   "id": "https://blog.google/innovation-and-ai/products/gemini-app/gemini-lower-memory-devices/",
-   "source": "google-ai",
-   "sourceName": "Google AI",
-   "title": "The Gemini app is now available on lower-memory Android devices.",
-   "link": "https://blog.google/innovation-and-ai/products/gemini-app/gemini-lower-memory-devices/",
-   "summary": "The Google Gemini app now supports lower-memory Android devices. Access Gemini Live and custom image creation on your phone. Download the app today.",
-   "ts": 1795021200,
-   "zh": "Gemini应用支持低内存安卓设备",
-   "brief": "Google Gemini应用现支持低内存安卓手机，可使用Gemini Live和自定义图像生成。",
-   "why": "员工端AI工具门槛降低，利于全员AI普及。",
-   "score": 4
-  },
-  {
-   "id": "https://huggingface.co/blog/ibm-research/time-series-powered-streamhouse",
-   "source": "huggingface",
-   "sourceName": "Hugging Face",
-   "title": "Time-Series Models in the Streamhouse: A New Frontier and Use Cases",
-   "link": "https://huggingface.co/blog/ibm-research/time-series-powered-streamhouse",
-   "summary": "",
-   "ts": 1795014023,
-   "zh": "Streamhouse中的时序模型新前沿",
-   "brief": "Hugging Face文章介绍时序模型在Streamhouse场景的新前沿与应用案例。",
-   "why": "",
-   "score": 3
-  },
-  {
-   "id": "https://blogs.nvidia.com/blog/rtx-spark-desktop-local-ai-available-now/",
-   "source": "nvidia",
-   "sourceName": "NVIDIA",
-   "title": "NVIDIA RTX Spark Compact Desktops Out Now",
-   "link": "https://blogs.nvidia.com/blog/rtx-spark-desktop-local-ai-available-now/",
-   "summary": "New NVIDIA RTX Spark compact desktops from ASUS, Dell and MSI are available today, bringing local AI agents, image and video generation, and model fine-tuning to a dedicated Windows PC. With up to 128GB of unified memory and NVIDIA’s AI software stack, these systems provide room for larger local models alongside RTX-accelerated creative and development […]",
-   "ts": 1795010431,
-   "zh": "NVIDIA RTX Spark紧凑台式机开售",
-   "brief": "华硕、戴尔、微星推出RTX Spark紧凑台式机，最高128GB统一内存，支持本地AI智能体与模型微调。",
-   "why": "本地跑大模型的硬件成本下降，涉及数据不出内网的场景。",
-   "score": 5
   }
  ]
 }
