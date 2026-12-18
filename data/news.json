@@ -1,5 +1,5 @@
 {
- "updated": 1797554563,
+ "updated": 1797587167,
  "sources": {
   "openai": {
    "name": "OpenAI",
@@ -47,7 +47,7 @@
    "name": "AWS 机器学习",
    "ok": true,
    "count": 20,
-   "new": 1
+   "new": 0
   },
   "qwen": {
    "name": "通义千问",
@@ -57,12 +57,24 @@
   },
   "arxiv": {
    "name": "arXiv cs.AI",
-   "ok": true,
-   "count": 8,
-   "new": 0
+   "ok": false,
+   "error": "403 Client Error: Forbidden for url: https://export.arxiv.org/rss/cs.AI"
   }
  },
  "items": [
+  {
+   "id": "https://huggingface.co/blog/nvidia/nemotron-transcribe-arabic-prompts",
+   "source": "huggingface",
+   "sourceName": "Hugging Face",
+   "title": "Arabic ASR with NVIDIA Nemotron 3.5 Transcribe: Why the Prompt Language Matters",
+   "link": "https://huggingface.co/blog/nvidia/nemotron-transcribe-arabic-prompts",
+   "summary": "",
+   "ts": 1797570013,
+   "zh": "NVIDIA Nemotron 3.5语音识别：提示语言影响阿拉伯语效果",
+   "brief": "Hugging Face发布技术文章，介绍用NVIDIA Nemotron 3.5 Transcribe做阿拉伯语语音识别，并说明提示语言对结果的影响。",
+   "why": "",
+   "score": 2
+  },
   {
    "id": "https://huggingface.co/blog/nvidia/nemotron-decide-handoff",
    "source": "huggingface",
@@ -5158,162 +5170,6 @@
    "brief": "华硕、戴尔、微星推出RTX Spark紧凑台式机，最高128GB统一内存，支持本地AI智能体与模型微调。",
    "why": "本地跑大模型的硬件成本下降，涉及数据不出内网的场景。",
    "score": 5
-  },
-  {
-   "id": "https://openai.com/index/inside-the-codex-sandbox",
-   "source": "openai",
-   "sourceName": "OpenAI",
-   "title": "Inside the Codex sandbox",
-   "link": "https://openai.com/index/inside-the-codex-sandbox",
-   "summary": "See how Codex runs commands on your machine while enforcing the filesystem and network limits you control across macOS, Linux, and Windows.",
-   "ts": 1794988800,
-   "zh": "Codex沙箱运行机制解析",
-   "brief": "OpenAI介绍Codex如何在macOS、Linux、Windows上执行命令并强制文件系统与网络限制。",
-   "why": "企业评估AI编程工具的安全边界时可参考。",
-   "score": 5
-  },
-  {
-   "id": "https://openai.com/index/research-acceleration-jagged-frontier",
-   "source": "openai",
-   "sourceName": "OpenAI",
-   "title": "Research acceleration: The jagged frontier",
-   "link": "https://openai.com/index/research-acceleration-jagged-frontier",
-   "summary": "OpenAI measures how coding agents are accelerating AI research, where their performance remains uneven, and what this signals about recursive self-improvement.",
-   "ts": 1794988800,
-   "zh": "OpenAI研究：编码智能体的锯齿前沿",
-   "brief": "OpenAI测量编码智能体加速AI研究的效果，指出其表现不均衡及对递归自我改进的启示。",
-   "why": "",
-   "score": 4
-  },
-  {
-   "id": "https://openai.com/business/customer-stories/sumitomo-life",
-   "source": "openai",
-   "sourceName": "OpenAI",
-   "title": "How Sumitomo Life’s leaders helped teams adopt ChatGPT Enterprise",
-   "link": "https://openai.com/business/customer-stories/sumitomo-life",
-   "summary": "Sumitomo Life uses ChatGPT Enterprise to research insurers, prepare proposals, and draft code for investment analysis. Early use by executives helped drive adoption.",
-   "ts": 1794988800,
-   "zh": "住友生命高管推动ChatGPT企业版落地",
-   "brief": "住友生命用ChatGPT Enterprise做保险调研、提案准备和投资分析代码，高管先行使用带动采纳。",
-   "why": "高管带头推动AI采纳的企业案例，可直接用于培训内容。",
-   "score": 9
-  },
-  {
-   "id": "https://openai.com/index/managing-frontier-ai-risk",
-   "source": "openai",
-   "sourceName": "OpenAI",
-   "title": "Managing frontier AI risk: From training to deployment",
-   "link": "https://openai.com/index/managing-frontier-ai-risk",
-   "summary": "OpenAI explains how it manages frontier AI risk from training through deployment with model alignment, sandboxing, blocking safeguards, and monitoring.",
-   "ts": 1794981600,
-   "zh": "OpenAI详解前沿AI风险管理全流程",
-   "brief": "OpenAI发文介绍从训练到部署的前沿AI风险管理方法，包括模型对齐、沙箱、拦截防护与监控。",
-   "why": "帮老板理解大模型供应商的安全机制，评估合规与数据风险。",
-   "score": 7
-  },
-  {
-   "id": "https://arxiv.org/abs/2611.21799",
-   "source": "arxiv",
-   "sourceName": "arXiv cs.AI",
-   "title": "Chain-of-Thought Controllability Can Reduce Chain-of-Thought Monitorability",
-   "link": "https://arxiv.org/abs/2611.21799",
-   "summary": "arXiv:2611.21799v1 Announce Type: new Abstract: Chain-of-thought (CoT) monitoring is a promising tool for detecting hidden goals, off-task behavior, and other failures in AI agents. One risk is that models could deliberately shape their reasoning to make it opaque to monitors. We stress-test this risk through persona-control training: supervised fine-tuning on mathematical reasoning traces rewritten in the voices of diverse personas. This induces a broader ability to control CoT, even though training contains no monitor-evasion examples. In covert side-task evaluations, traces in which a gpt-o",
-   "ts": 1794978000,
-   "zh": "研究：思维链可控性可能削弱其可监控性",
-   "brief": "arXiv新论文指出，模型若能有意识地塑造推理过程，思维链监控作为检测隐藏目标的手段可能失效。",
-   "why": "提示企业：别把AI推理日志当审计依据，需配套其他风控手段。",
-   "score": 5
-  },
-  {
-   "id": "https://arxiv.org/abs/2611.21948",
-   "source": "arxiv",
-   "sourceName": "arXiv cs.AI",
-   "title": "Honest Brokers in AI Regulation: How Public Comments Introduce Evidence to Regulators",
-   "link": "https://arxiv.org/abs/2611.21948",
-   "summary": "arXiv:2611.21948v1 Announce Type: new Abstract: The regulation of Artificial Intelligence is susceptible to various forms of capture by industry actors that hold undue influence over the policymaking process, due in part to their information advantage in developing these technologies. In the following paper, we investigate the roles of public commenters in providing evidence to potential regulation in the USA. We build a corpus of 40 potential regulations, and 2,664 public comments submitted by a variety of stakeholders. We computationally process these texts to extract evidence meant to infor",
-   "ts": 1794978000,
-   "zh": "研究：公众意见如何为AI监管引入证据",
-   "brief": "arXiv论文分析公众评论如何向监管机构提供行业外的证据，缓解AI政策被产业界俘获的风险。",
-   "why": "关注AI监管走向的老板可留意合规环境变化，但短期无直接动作。",
-   "score": 4
-  },
-  {
-   "id": "https://arxiv.org/abs/2611.21950",
-   "source": "arxiv",
-   "sourceName": "arXiv cs.AI",
-   "title": "DiscoveryAgent: A Framework for Scientist-centric Agentic AI",
-   "link": "https://arxiv.org/abs/2611.21950",
-   "summary": "arXiv:2611.21950v1 Announce Type: new Abstract: AI agents can assist scientific research, but balancing autonomous investigation with scientists' ability to inspect and redirect ongoing work remains a central design challenge. We present DiscoveryAgent, a domain-agnostic, scientist-centric system that combines autonomous investigation with scientist-directed hypothesis steering. Scientists select, refine, or replace hypotheses between research rounds, while audit agents interrogate checkpointed records to trace claims, reproduce analyses, and inform subsequent decisions. Across two predictive ",
-   "ts": 1794978000,
-   "zh": "DiscoveryAgent：以科学家为中心的科研智能体框架",
-   "brief": "提出一个领域无关的智能体系统，让科研人员能随时查看并调整AI的自主研究过程。",
-   "why": "",
-   "score": 2
-  },
-  {
-   "id": "https://arxiv.org/abs/2611.21978",
-   "source": "arxiv",
-   "sourceName": "arXiv cs.AI",
-   "title": "WebAgents: Unbundling Agent Creation, Hosting, and Execution for an Agent-Native Web",
-   "link": "https://arxiv.org/abs/2611.21978",
-   "summary": "arXiv:2611.21978v1 Announce Type: new Abstract: Large language models are moving from isolated assistants toward autonomous agents that can plan, use tools, and coordinate with others, motivating an emerging Agentic Web of independently developed agents and services. Realizing this vision requires agent behavior to move across creators, hosts, and runtimes without coupling publication to a particular execution environment or transferring authority over user resources. We introduce WebAgents, which unbundles these roles through a signed agent.pkg that carries portable workflows, skills, schemas",
-   "ts": 1794978000,
-   "zh": "WebAgents：拆分智能体创建、托管与执行",
-   "brief": "提出面向智能体原生网络的架构，将智能体的创建、托管与执行解耦，便于独立开发与协作。",
-   "why": "",
-   "score": 2
-  },
-  {
-   "id": "https://arxiv.org/abs/2611.22017",
-   "source": "arxiv",
-   "sourceName": "arXiv cs.AI",
-   "title": "SkillBuffBench: Measuring What Agent Skills Contribute across Harnesses, Models, Skill Access Modes and Memory",
-   "link": "https://arxiv.org/abs/2611.22017",
-   "summary": "arXiv:2611.22017v1 Announce Type: new Abstract: Agent Skills, file-based packages of procedural knowledge that a coding agent can discover and load on demand, are now shipped by every major agent harness, yet the evidence for how much they help comes almost entirely from settings in which the right Skill is hand-picked for the task and the agent starts from a blank slate. Neither holds in deployment, where an agent chooses from whatever library happens to be installed and frequently carries memory from earlier work. We present SkillBuffBench, a benchmark and paired evaluation protocol that tre",
-   "ts": 1794978000,
-   "zh": "SkillBuffBench：量化智能体技能的实际贡献",
-   "brief": "新基准测试智能体技能包在不同框架、模型、访问方式和记忆条件下带来的实际增益。",
-   "why": "",
-   "score": 3
-  },
-  {
-   "id": "https://arxiv.org/abs/2611.22030",
-   "source": "arxiv",
-   "sourceName": "arXiv cs.AI",
-   "title": "What Does an Agent Need? Bundle-Aware Agent Resource Composition",
-   "link": "https://arxiv.org/abs/2611.22030",
-   "summary": "arXiv:2611.22030v1 Announce Type: new Abstract: An agent resource's value depends on its backbone and companion resources and is known only after execution. Token-based generators remain tied to their training catalog, while independent resource scoring misses complementarities and reused bundles target other tasks. We formulate Task-Conditioned Agent Resource Composition (AgentComposition): jointly selecting a backbone model and a tool-skill bundle to maximize end-to-end execution utility. Our Retrieval-Grounded Bundle-Aware Agent Generation retrieves candidate resources and past configuratio",
-   "ts": 1794978000,
-   "zh": "Bundle-Aware：智能体资源的组合式选择",
-   "brief": "论文提出按组合效果而非单独打分来为智能体挑选配套资源，考虑资源间的互补性。",
-   "why": "",
-   "score": 2
-  },
-  {
-   "id": "https://arxiv.org/abs/2611.22033",
-   "source": "arxiv",
-   "sourceName": "arXiv cs.AI",
-   "title": "Thinking Harder Doesn't Lead to Better Choices: Reasoning Effort Increases the Confidence but Not the Correctness of LLM Shopping Agents",
-   "link": "https://arxiv.org/abs/2611.22033",
-   "summary": "arXiv:2611.22033v1 Announce Type: new Abstract: Large language models (LLMs) are increasingly deployed as autonomous shopping agents that process multimodal product listings (consisting of visual and text data) and recommend purchases on behalf of consumers. Naturally, one might assume that models with more thinking power would make higher-quality purchasing decisions. To test this belief, we ask two questions about such agents: does asking a model to think harder make it choose better products, and does the confidence it reports tell us the likelihood it may be wrong? We benchmark ten frontie",
-   "ts": 1794978000,
-   "zh": "研究：推理更久只增自信不增正确率",
-   "brief": "针对LLM购物智能体的研究发现，提高推理投入会提升模型信心，但并未提升选择正确性。",
-   "why": "提醒老板：别盲目追求“更会思考”的模型，效果需实测验证。",
-   "score": 6
-  },
-  {
-   "id": "https://arxiv.org/abs/2611.22075",
-   "source": "arxiv",
-   "sourceName": "arXiv cs.AI",
-   "title": "Can You Undo It? Reversibility Classes for AI Agent Actions",
-   "link": "https://arxiv.org/abs/2611.22075",
-   "summary": "arXiv:2611.22075v1 Announce Type: new Abstract: Tool-using AI agents change files, databases, access rights and public information, yet permission to call a tool does not establish whether a mistake can be undone. We present Reversibility Classes, a declared five-level vocabulary with argument-sensitive rules, conservative defaults and an explicit prior-state capture contract. The pinned implementation and evidence-linked registry cover 536 tools across 20 MCP servers. All 738 rule-case checks conform to declared expectations, while native annotation mapping differs from draft registry labels ",
-   "ts": 1794978000,
-   "zh": "AI智能体动作可逆性分级框架",
-   "brief": "论文提出五级可逆性词汇表，用于判断智能体调用工具造成的改动能否撤销。",
-   "why": "给企业设计AI权限与回滚机制提供参考，降低误操作风险。",
-   "score": 6
   }
  ]
 }
