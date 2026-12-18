@@ -1,11 +1,11 @@
 {
- "updated": 1797615891,
+ "updated": 1797631642,
  "sources": {
   "openai": {
    "name": "OpenAI",
    "ok": true,
    "count": 30,
-   "new": 3
+   "new": 1
   },
   "anthropic": {
    "name": "Anthropic",
@@ -23,19 +23,19 @@
    "name": "Google DeepMind",
    "ok": true,
    "count": 10,
-   "new": 1
+   "new": 0
   },
   "google-ai": {
    "name": "Google AI",
    "ok": true,
-   "count": 17,
-   "new": 0
+   "count": 18,
+   "new": 1
   },
   "huggingface": {
    "name": "Hugging Face",
    "ok": true,
    "count": 22,
-   "new": 1
+   "new": 0
   },
   "nvidia": {
    "name": "NVIDIA",
@@ -47,7 +47,7 @@
    "name": "AWS 机器学习",
    "ok": true,
    "count": 20,
-   "new": 0
+   "new": 3
   },
   "qwen": {
    "name": "通义千问",
@@ -59,10 +59,75 @@
    "name": "arXiv cs.AI",
    "ok": true,
    "count": 8,
-   "new": 8
+   "new": 0
   }
  },
  "items": [
+  {
+   "id": "https://aws.amazon.com/blogs/machine-learning/introducing-glm-5-4-on-amazon-bedrock/",
+   "source": "aws-ml",
+   "sourceName": "AWS 机器学习",
+   "title": "Introducing GLM 5.4 on Amazon Bedrock",
+   "link": "https://aws.amazon.com/blogs/machine-learning/introducing-glm-5-4-on-amazon-bedrock/",
+   "summary": "GLM 5.4, the latest flagship model from Z.ai, is now available on Amazon Bedrock. In this post, we show you how to try it on the Amazon Bedrock console, call it through APIs from Python, and connect it to OpenCode for AI-assisted coding.",
+   "ts": 1797621024,
+   "zh": "GLM 5.4 上线 Amazon Bedrock",
+   "brief": "智谱最新旗舰模型 GLM 5.4 已在 Amazon Bedrock 上线，可通过控制台、API 调用并接入 OpenCode。",
+   "why": "多一个可选的国产旗舰模型，企业选型时可纳入比价与测试。",
+   "score": 6
+  },
+  {
+   "id": "https://aws.amazon.com/blogs/machine-learning/set-numeric-targets-in-amazon-sagemaker-ai-inference-recommendations/",
+   "source": "aws-ml",
+   "sourceName": "AWS 机器学习",
+   "title": "Set numeric targets in Amazon SageMaker AI inference recommendations",
+   "link": "https://aws.amazon.com/blogs/machine-learning/set-numeric-targets-in-amazon-sagemaker-ai-inference-recommendations/",
+   "summary": "Amazon SageMaker AI inference recommendations now support numeric performance targets. Instead of optimizing toward a direction such as lowest cost or lowest latency, you set the exact latency, throughput, or cost number your application needs, and get ranked, deployment-ready recommendations marked MET or NOT_MET against it.",
+   "ts": 1797619495,
+   "zh": "SageMaker 推理推荐支持数值目标",
+   "brief": "SageMaker AI 推理推荐可按指定延迟、吞吐或成本数值给出排序后的部署建议。",
+   "why": "企业可把性能与成本要求量化，降低 AI 部署调优门槛。",
+   "score": 5
+  },
+  {
+   "id": "https://aws.amazon.com/blogs/machine-learning/understanding-ai-agent-costs-agent-level-cost-visibility-with-amazon-bedrock-agentcore/",
+   "source": "aws-ml",
+   "sourceName": "AWS 机器学习",
+   "title": "Understanding AI agent costs: Agent-level cost visibility with Amazon Bedrock AgentCore",
+   "link": "https://aws.amazon.com/blogs/machine-learning/understanding-ai-agent-costs-agent-level-cost-visibility-with-amazon-bedrock-agentcore/",
+   "summary": "AI agents choose their execution paths at runtime, which makes their costs hard to predict. This first post in a series explores agent cost visibility in Amazon Bedrock AgentCore Observability: how to attribute estimated costs to agents, sessions, traces, and spans, set Amazon CloudWatch cost alarms, and score cost efficiency against task success.",
+   "ts": 1797617832,
+   "zh": "Bedrock AgentCore 提供智能体成本可见性",
+   "brief": "AgentCore 可观测性支持按智能体、会话、追踪归因估算成本，并设置 CloudWatch 成本告警。",
+   "why": "智能体成本难预测，企业需按会话核算并设预算告警。",
+   "score": 7
+  },
+  {
+   "id": "https://blog.google/innovation-and-ai/technology/ai/2026-google-year-in-review/",
+   "source": "google-ai",
+   "sourceName": "Google AI",
+   "title": "Google’s 2026 year in review: Research breakthroughs for the agentic era",
+   "link": "https://blog.google/innovation-and-ai/technology/ai/2026-google-year-in-review/",
+   "summary": "Collage of 2026 research visuals, including a robot in a kitchen, a hummingbird, and tiles for Gemini Neon and Gemma 4.",
+   "ts": 1797609600,
+   "zh": "谷歌 2026 年度回顾：智能体时代研究突破",
+   "brief": "谷歌发布 2026 年研究回顾，展示机器人、Gemini Neon、Gemma 4 等成果。",
+   "why": "可作行业趋势素材，判断智能体方向的技术演进。",
+   "score": 5
+  },
+  {
+   "id": "https://openai.com/index/human-oversight-of-ai-research",
+   "source": "openai",
+   "sourceName": "OpenAI",
+   "title": "Staying in the loop: Measuring human oversight of agent-mediated AI research",
+   "link": "https://openai.com/index/human-oversight-of-ai-research",
+   "summary": "OpenAI measures human oversight in AI research, tracking the decisions Codex makes when designing experiments and how often researchers can identify them.",
+   "ts": 1797593400,
+   "zh": "OpenAI 研究人类对智能体研究的监督",
+   "brief": "OpenAI 测量研究人员对 Codex 实验设计决策的识别程度，以评估人类监督效果。",
+   "why": "提示企业用 AI 做研究时需保留人工复核环节。",
+   "score": 4
+  },
   {
    "id": "https://openai.com/index/how-we-built-intelligent-ui",
    "source": "openai",
@@ -5145,162 +5210,6 @@
    "brief": "AWS推出JumpStart模型排行榜，在Studio内对比70多个基础模型的质量、速度和成本。",
    "why": "选型有公开对比参考，降低企业挑模型的试错成本。",
    "score": 7
-  },
-  {
-   "id": "https://aws.amazon.com/blogs/machine-learning/how-airbnb-uses-cost-per-task-to-operate-coding-agents-on-amazon-bedrock/",
-   "source": "aws-ml",
-   "sourceName": "AWS 机器学习",
-   "title": "How Airbnb uses cost per task to operate coding agents on Amazon Bedrock",
-   "link": "https://aws.amazon.com/blogs/machine-learning/how-airbnb-uses-cost-per-task-to-operate-coding-agents-on-amazon-bedrock/",
-   "summary": "Airbnb runs evals on real engineering tasks and uses Amazon Bedrock observability to choose models for its coding agents and control production costs. This post shows how cost per task guides model selection, why production spending can differ from eval results, and how to monitor latency, manage quotas, and attribute spend.",
-   "ts": 1795038499,
-   "zh": "Airbnb用单任务成本运营编码智能体",
-   "brief": "Airbnb基于真实工程任务做评测，用Bedrock可观测性选模型并控制编码智能体成本。",
-   "why": "提供按任务成本管控AI智能体预算的企业实践参考。",
-   "score": 8
-  },
-  {
-   "id": "https://aws.amazon.com/blogs/machine-learning/design-responsible-ai-controls-for-amazon-aurora-postgresql/",
-   "source": "aws-ml",
-   "sourceName": "AWS 机器学习",
-   "title": "Design responsible AI controls for Amazon Aurora PostgreSQL",
-   "link": "https://aws.amazon.com/blogs/machine-learning/design-responsible-ai-controls-for-amazon-aurora-postgresql/",
-   "summary": "Learn how to make RAG chatbot answers traceable with Amazon Aurora PostgreSQL, pgvector, and Amazon Bedrock Guardrails, logging sources, scores, and guardrail traces in SQL.",
-   "ts": 1795037902,
-   "zh": "Aurora PostgreSQL的负责任AI控制设计",
-   "brief": "介绍用Aurora PostgreSQL、pgvector和Bedrock Guardrails让RAG回答可溯源并记录日志。",
-   "why": "RAG可溯源与合规审计，是落地企业知识库的关键设计。",
-   "score": 7
-  },
-  {
-   "id": "https://deepmind.google/blog/introducing-gemini-4-neon/",
-   "source": "deepmind",
-   "sourceName": "Google DeepMind",
-   "title": "Introducing Gemini 4 Neon",
-   "link": "https://deepmind.google/blog/introducing-gemini-4-neon/",
-   "summary": "",
-   "ts": 1795037743,
-   "zh": "DeepMind发布Gemini 4 Neon",
-   "brief": "",
-   "why": "",
-   "score": 0
-  },
-  {
-   "id": "https://aws.amazon.com/blogs/machine-learning/private-certificate-authority-support-in-amazon-bedrock-agentcore-identity/",
-   "source": "aws-ml",
-   "sourceName": "AWS 机器学习",
-   "title": "Private certificate authority support in Amazon Bedrock AgentCore Identity",
-   "link": "https://aws.amazon.com/blogs/machine-learning/private-certificate-authority-support-in-amazon-bedrock-agentcore-identity/",
-   "summary": "Amazon Bedrock AgentCore Identity now supports private certificate authorities (CAs), so your agents can connect to self-hosted identity providers that use a private CA. This post shows how to issue an IdP certificate with AWS Private CA, configure a credential provider to trust it, rotate the CA, and protect the certificate.",
-   "ts": 1795035221,
-   "zh": "Bedrock AgentCore支持私有证书机构",
-   "brief": "Amazon Bedrock AgentCore Identity支持私有CA，可连接使用私有CA的自托管身份提供商。",
-   "why": "",
-   "score": 3
-  },
-  {
-   "id": "https://aws.amazon.com/blogs/machine-learning/how-salesforce-is-advancing-global-scale-model-serving-with-cross-region-inference-routing-in-amazon-sagemaker-ai/",
-   "source": "aws-ml",
-   "sourceName": "AWS 机器学习",
-   "title": "How Salesforce is advancing global-scale model serving with cross-Region inference routing in Amazon SageMaker AI",
-   "link": "https://aws.amazon.com/blogs/machine-learning/how-salesforce-is-advancing-global-scale-model-serving-with-cross-region-inference-routing-in-amazon-sagemaker-ai/",
-   "summary": "Learn how Salesforce uses the cross-Region inference router in Amazon SageMaker AI to turn fragmented Regional capacity into reliable model serving. Salesforce adds capacity securely across Regions and accounts while keeping its data residency commitments, and sees per request where each call was served and why.",
-   "ts": 1795032798,
-   "zh": "Salesforce用SageMaker跨区域推理路由",
-   "brief": "AWS介绍Salesforce如何用SageMaker AI跨区域推理路由器，整合分散区域算力并满足数据驻留要求。",
-   "why": "多云多区域部署AI时，算力调度与数据合规可兼得，可作架构参考。",
-   "score": 6
-  },
-  {
-   "id": "https://huggingface.co/blog/RadixArk/daisyrose-27b-pushing-the-frontier-of-post-trainin",
-   "source": "huggingface",
-   "sourceName": "Hugging Face",
-   "title": "DaisyRose-27B: Pushing the Frontier of Post-Training Efficiency",
-   "link": "https://huggingface.co/blog/RadixArk/daisyrose-27b-pushing-the-frontier-of-post-trainin",
-   "summary": "",
-   "ts": 1795031696,
-   "zh": "DaisyRose-27B：后训练效率新突破",
-   "brief": "Hugging Face发布DaisyRose-27B模型，主打后训练效率提升。",
-   "why": "",
-   "score": 3
-  },
-  {
-   "id": "https://aws.amazon.com/blogs/machine-learning/how-social-department-built-culture-aware-video-discovery/",
-   "source": "aws-ml",
-   "sourceName": "AWS 机器学习",
-   "title": "How Social Department built culture-aware video discovery",
-   "link": "https://aws.amazon.com/blogs/machine-learning/how-social-department-built-culture-aware-video-discovery/",
-   "summary": "Social Department, an AI operating system for entertainment marketing, worked with TrackIt and AWS to build QuickSearch: single-action queries that surface shareable scenes, quotable lines, memeable frames, and trend-aligned moments across large video libraries, using TwelveLabs models on Amazon Bedrock and Amazon OpenSearch Serverless.",
-   "ts": 1795030076,
-   "zh": "Social Department构建文化感知视频检索",
-   "brief": "Social Department联合TrackIt与AWS，用TwelveLabs模型在Bedrock上做视频场景与台词检索。",
-   "why": "内容营销团队可参考AI视频素材检索的落地方式。",
-   "score": 5
-  },
-  {
-   "id": "https://aws.amazon.com/blogs/machine-learning/connect-amazon-bedrock-agentcore-gateway-to-private-apis-in-a-hub-and-spoke-network-with-centralized-inspection/",
-   "source": "aws-ml",
-   "sourceName": "AWS 机器学习",
-   "title": "Connect Amazon Bedrock AgentCore Gateway to private APIs in a hub-and-spoke network with centralized inspection",
-   "link": "https://aws.amazon.com/blogs/machine-learning/connect-amazon-bedrock-agentcore-gateway-to-private-apis-in-a-hub-and-spoke-network-with-centralized-inspection/",
-   "summary": "Many enterprises run a centralized network model: one account owns every VPC and a central firewall inspects all traffic. This post shows a tested pattern for connecting Amazon Bedrock AgentCore Gateway to private APIs and MCP servers in that model, with the VPC Lattice resource gateway in the network account so every hop crosses the firewall.",
-   "ts": 1795028745,
-   "zh": "AgentCore网关接入私有API的集线辐条方案",
-   "brief": "AWS给出在集中式网络与防火墙审查下，将AgentCore Gateway连接私有API和MCP服务器的模式。",
-   "why": "企业上Agent前必答的网络与安全架构问题，有实操价值。",
-   "score": 7
-  },
-  {
-   "id": "https://aws.amazon.com/blogs/machine-learning/how-stretto-built-an-ai-voice-agent-with-amazon-nova-2-sonic/",
-   "source": "aws-ml",
-   "sourceName": "AWS 机器学习",
-   "title": "How Stretto built an AI voice agent with Amazon Nova 2 Sonic",
-   "link": "https://aws.amazon.com/blogs/machine-learning/how-stretto-built-an-ai-voice-agent-with-amazon-nova-2-sonic/",
-   "summary": "Stretto replaced its web-form lead capture with Tara, an AI voice agent built on Amazon Nova 2 Sonic that conducts bankruptcy intake interviews by phone and qualifies leads. See how Stretto, the AWS Generative AI Innovation Center, and CI&T designed the voice architecture, validated it for sensitive conversations, and moved it to production.",
-   "ts": 1795028322,
-   "zh": "Stretto用Nova 2 Sonic做AI语音坐席",
-   "brief": "Stretto用Amazon Nova 2 Sonic构建电话语音坐席Tara，替代网页表单做破产咨询初筛。",
-   "why": "语音Agent替代表单获客的完整案例，适合讲给老板听。",
-   "score": 7
-  },
-  {
-   "id": "https://aws.amazon.com/blogs/machine-learning/from-reporting-to-reasoning-getting-enterprise-data-ready-for-ai-agents/",
-   "source": "aws-ml",
-   "sourceName": "AWS 机器学习",
-   "title": "From reporting to reasoning: Getting enterprise data ready for AI agents",
-   "link": "https://aws.amazon.com/blogs/machine-learning/from-reporting-to-reasoning-getting-enterprise-data-ready-for-ai-agents/",
-   "summary": "A recap of the inaugural AWS Quick User Group DC meetup, where data leaders explored getting enterprise data ready for AI agents. It covers what's new in AWS Quick, Financial Independence Group's AI analytics journey, and hands-on app and no-code flow building.",
-   "ts": 1795028048,
-   "zh": "企业数据如何为AI Agent做好准备",
-   "brief": "AWS用户组活动回顾，讨论企业数据为AI Agent做准备、Quick新功能与无代码流程搭建。",
-   "why": "数据治理是AI落地前置条件，可作培训素材。",
-   "score": 6
-  },
-  {
-   "id": "https://huggingface.co/blog/Dharma-AI/predicting-fine-tuning-time",
-   "source": "huggingface",
-   "sourceName": "Hugging Face",
-   "title": "Why your fine-tuning job takes longer than the FLOPs say",
-   "link": "https://huggingface.co/blog/Dharma-AI/predicting-fine-tuning-time",
-   "summary": "",
-   "ts": 1795028023,
-   "zh": "微调耗时为何超出FLOPs预期",
-   "brief": "Hugging Face技术文章分析微调任务实际耗时高于理论算力的原因。",
-   "why": "",
-   "score": 2
-  },
-  {
-   "id": "https://deepmind.google/blog/genie-4-is-now-available/",
-   "source": "deepmind",
-   "sourceName": "Google DeepMind",
-   "title": "Genie 4 is now available",
-   "link": "https://deepmind.google/blog/genie-4-is-now-available/",
-   "summary": "",
-   "ts": 1795025622,
-   "zh": "Genie 4正式发布",
-   "brief": "Google DeepMind宣布Genie 4现已可用。",
-   "why": "",
-   "score": 4
   }
  ]
 }
