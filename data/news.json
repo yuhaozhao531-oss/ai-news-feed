@@ -1,17 +1,17 @@
 {
- "updated": 1797536787,
+ "updated": 1797554563,
  "sources": {
   "openai": {
    "name": "OpenAI",
    "ok": true,
-   "count": 30,
-   "new": 1
+   "count": 29,
+   "new": 0
   },
   "anthropic": {
    "name": "Anthropic",
    "ok": true,
    "count": 6,
-   "new": 1
+   "new": 0
   },
   "anthropic-eng": {
    "name": "Anthropic 工程博客",
@@ -29,25 +29,25 @@
    "name": "Google AI",
    "ok": true,
    "count": 17,
-   "new": 3
+   "new": 0
   },
   "huggingface": {
    "name": "Hugging Face",
    "ok": true,
-   "count": 22,
-   "new": 4
+   "count": 21,
+   "new": 1
   },
   "nvidia": {
    "name": "NVIDIA",
    "ok": true,
-   "count": 7,
+   "count": 5,
    "new": 0
   },
   "aws-ml": {
    "name": "AWS 机器学习",
    "ok": true,
    "count": 20,
-   "new": 5
+   "new": 1
   },
   "qwen": {
    "name": "通义千问",
@@ -63,6 +63,32 @@
   }
  },
  "items": [
+  {
+   "id": "https://huggingface.co/blog/nvidia/nemotron-decide-handoff",
+   "source": "huggingface",
+   "sourceName": "Hugging Face",
+   "title": "Fine-Tuning NVIDIA Nemotron 3.5 Decision for Model Handoff in Agents",
+   "link": "https://huggingface.co/blog/nvidia/nemotron-decide-handoff",
+   "summary": "",
+   "ts": 1797547863,
+   "zh": "微调Nemotron 3.5用于智能体模型交接",
+   "brief": "Hugging Face发布教程，介绍微调NVIDIA Nemotron 3.5以支持智能体间的模型交接。",
+   "why": "",
+   "score": 3
+  },
+  {
+   "id": "https://aws.amazon.com/blogs/machine-learning/build-and-refine-dashboards-through-conversation-in-aws-quick/",
+   "source": "aws-ml",
+   "sourceName": "AWS 机器学习",
+   "title": "Build and refine dashboards through conversation in AWS Quick",
+   "link": "https://aws.amazon.com/blogs/machine-learning/build-and-refine-dashboards-through-conversation-in-aws-quick/",
+   "summary": "AWS Quick now lets authors build and refine a complete multi-sheet analysis through conversation, then publish it as a dashboard. This post follows one category review from the first prompt to a finished analysis in AWS Quick chat and the docked analysis editor, and the checks that stay with you as the author.",
+   "ts": 1797541374,
+   "zh": "AWS Quick支持对话式构建仪表盘",
+   "brief": "AWS Quick新增对话式功能，可通过对话构建多表分析并发布为仪表盘。",
+   "why": "数据分析门槛降低，中小企业可让业务人员自助做报表。",
+   "score": 6
+  },
   {
    "id": "https://huggingface.co/blog/allenai/molmo3-vllm",
    "source": "huggingface",
@@ -5288,162 +5314,6 @@
    "brief": "论文提出五级可逆性词汇表，用于判断智能体调用工具造成的改动能否撤销。",
    "why": "给企业设计AI权限与回滚机制提供参考，降低误操作风险。",
    "score": 6
-  },
-  {
-   "id": "https://openai.com/index/le-groupe-figaro-and-openai-announce-partnership",
-   "source": "openai",
-   "sourceName": "OpenAI",
-   "title": "Le Groupe Figaro and OpenAI partner to bring Le Figaro journalism to ChatGPT",
-   "link": "https://openai.com/index/le-groupe-figaro-and-openai-announce-partnership",
-   "summary": "Le Groupe Figaro and OpenAI partner to bring Le Figaro’s journalism to ChatGPT through summaries and excerpts, with links to original stories.",
-   "ts": 1794960000,
-   "zh": "费加罗报业集团与OpenAI合作接入ChatGPT",
-   "brief": "双方合作将《费加罗报》新闻以摘要和摘录形式引入ChatGPT，并附原文链接。",
-   "why": "内容行业与AI合作模式样本，可参考媒体版权变现路径。",
-   "score": 5
-  },
-  {
-   "id": "https://openai.com/index/advancing-chip-design-with-our-models",
-   "source": "openai",
-   "sourceName": "OpenAI",
-   "title": "Advancing chip design with OpenAI models",
-   "link": "https://openai.com/index/advancing-chip-design-with-our-models",
-   "summary": "OpenAI models optimized circuits used in Jalapeño silicon and improved RISC‑V core designs, showing progress in AI-assisted chip design with GPT‑6 Astra.",
-   "ts": 1794960000,
-   "zh": "OpenAI模型辅助芯片电路设计取得进展",
-   "brief": "OpenAI称其模型优化了Jalapeño芯片电路并改进RISC-V核心设计，展示AI辅助芯片设计进展。",
-   "why": "AI进入研发核心环节的案例，可讲AI提效不止于文案。",
-   "score": 7
-  },
-  {
-   "id": "https://openai.com/index/the-silent-consensus",
-   "source": "openai",
-   "sourceName": "OpenAI",
-   "title": "The Silent Consensus",
-   "link": "https://openai.com/index/the-silent-consensus",
-   "summary": "Dean Ball, Head of Strategic Futures at OpenAI, examines how more capable AI could reshape society and how people can retain control of their institutions.",
-   "ts": 1794960000,
-   "zh": "OpenAI战略未来负责人谈AI与社会控制",
-   "brief": "OpenAI战略未来负责人Dean Ball撰文探讨更强AI如何重塑社会及人们如何保持对机构的控制。",
-   "why": "适合做AI治理与长期趋势话题，对中小企业落地关联较弱。",
-   "score": 4
-  },
-  {
-   "id": "https://huggingface.co/blog/moe-expert-streaming",
-   "source": "huggingface",
-   "sourceName": "Hugging Face",
-   "title": "180B Parameters, 32GB of RAM: Pushing MoE Inference to the Limit with Transformers",
-   "link": "https://huggingface.co/blog/moe-expert-streaming",
-   "summary": "",
-   "ts": 1794960000,
-   "zh": "180B参数模型在32GB内存上跑MoE推理",
-   "brief": "Hugging Face介绍用Transformers将MoE推理推到极限，180B参数模型仅需32GB内存。",
-   "why": "降低大模型部署硬件门槛，可讲企业私有化成本。",
-   "score": 6
-  },
-  {
-   "id": "https://huggingface.co/blog/rumble-2-flash",
-   "source": "huggingface",
-   "sourceName": "Hugging Face",
-   "title": "Rumble-2-Flash: an open 0.5B speech model for 40+ languages",
-   "link": "https://huggingface.co/blog/rumble-2-flash",
-   "summary": "",
-   "ts": 1794960000,
-   "zh": "开源0.5B语音模型支持40多种语言",
-   "brief": "Hugging Face发布Rumble-2-Flash，开源0.5B语音模型，支持40多种语言。",
-   "why": "小模型开源利好语音客服等低成本落地场景。",
-   "score": 6
-  },
-  {
-   "id": "https://www.anthropic.com/news/anthropic-prices-initial-public-offering",
-   "source": "anthropic",
-   "sourceName": "Anthropic",
-   "title": "Anthropic prices initial public offering",
-   "link": "https://www.anthropic.com/news/anthropic-prices-initial-public-offering",
-   "summary": "Anthropic prices initial public offering",
-   "ts": 1794960000,
-   "zh": "Anthropic公布IPO发行定价",
-   "brief": "Anthropic公布首次公开募股的发行定价。",
-   "why": "头部AI公司上市，影响企业AI供应商格局与采购判断。",
-   "score": 6
-  },
-  {
-   "id": "https://aws.amazon.com/blogs/machine-learning/managed-nvidia-dynamo-on-amazon-sagemaker-hyperpod-inference/",
-   "source": "aws-ml",
-   "sourceName": "AWS 机器学习",
-   "title": "Managed NVIDIA Dynamo on Amazon SageMaker HyperPod Inference",
-   "link": "https://aws.amazon.com/blogs/machine-learning/managed-nvidia-dynamo-on-amazon-sagemaker-hyperpod-inference/",
-   "summary": "Amazon SageMaker HyperPod Inference now supports NVIDIA Dynamo for distributed inference, with multi-node and disaggregated serving, KV-aware routing, and automatic fault recovery. Serve large models across many nodes without building the orchestration layer yourself.",
-   "ts": 1794958406,
-   "zh": "SageMaker HyperPod 支持 NVIDIA Dynamo 分布式推理",
-   "brief": "SageMaker HyperPod 推理新增 NVIDIA Dynamo 支持，具备多节点、分离式服务、KV 感知路由与自动故障恢复。",
-   "why": "大模型自建推理门槛降低，可评估私有化部署成本。",
-   "score": 6
-  },
-  {
-   "id": "https://aws.amazon.com/blogs/machine-learning/reducing-token-costs-and-latency-in-amazon-bedrock-agentcore-json-workloads/",
-   "source": "aws-ml",
-   "sourceName": "AWS 机器学习",
-   "title": "Reducing token costs and latency in Amazon Bedrock AgentCore JSON workloads",
-   "link": "https://aws.amazon.com/blogs/machine-learning/reducing-token-costs-and-latency-in-amazon-bedrock-agentcore-json-workloads/",
-   "summary": "As production agents on Amazon Bedrock AgentCore process multi-megabyte JSON payloads, token costs and latency climb. This post shares three composable strategies: offloading heavy artifacts to Amazon S3, on-demand result paging, and dictionary compaction. Together they cut per-turn token use by up to 71% and latency by up to 80%.",
-   "ts": 1794955491,
-   "zh": "降低 AgentCore JSON 负载的 token 成本与延迟",
-   "brief": "介绍三种可组合策略：大文件卸载至 S3、按需分页返回结果、字典压缩，显著降低每轮 token 消耗。",
-   "why": "Agent 上线后 token 成本可控，直接影响 AI 项目 ROI。",
-   "score": 8
-  },
-  {
-   "id": "https://aws.amazon.com/blogs/machine-learning/cut-generative-ai-costs-code-for-rules-models-for-judgment/",
-   "source": "aws-ml",
-   "sourceName": "AWS 机器学习",
-   "title": "Cut generative AI costs: Code for rules, models for judgment",
-   "link": "https://aws.amazon.com/blogs/machine-learning/cut-generative-ai-costs-code-for-rules-models-for-judgment/",
-   "summary": "The biggest cost lever in a generative AI system is whether you call a model at all. Learn how to decide whether each workflow step needs a model, and map each option to AWS: deterministic code, a constrained decision call, or a right-sized model on Amazon Bedrock.",
-   "ts": 1794950095,
-   "zh": "用代码处理规则，用模型处理判断以省成本",
-   "brief": "提出判断每个流程步骤是否真需调用模型，并映射到确定性代码、受限决策调用或合适规模模型。",
-   "why": "给老板讲清 AI 成本结构的最佳素材，落地方法论。",
-   "score": 9
-  },
-  {
-   "id": "https://aws.amazon.com/blogs/machine-learning/amazon-sagemaker-ai-real-time-endpoints-now-support-kv-cache-aware-routing/",
-   "source": "aws-ml",
-   "sourceName": "AWS 机器学习",
-   "title": "Amazon SageMaker AI real-time endpoints now support KV cache aware routing",
-   "link": "https://aws.amazon.com/blogs/machine-learning/amazon-sagemaker-ai-real-time-endpoints-now-support-kv-cache-aware-routing/",
-   "summary": "Amazon SageMaker AI real-time endpoints now support KV cache-aware routing, a new strategy that routes each request to the instance holding the longest cached match for its prompt. Learn how it works, when to use it compared with prefix-aware routing, and how to enable, invoke, and verify it on single model and inference component endpoints.",
-   "ts": 1794949911,
-   "zh": "SageMaker 实时端点支持 KV 缓存感知路由",
-   "brief": "实时端点新增 KV 缓存感知路由，将请求路由到缓存匹配最长的实例，并说明与前缀感知路由的取舍。",
-   "why": "",
-   "score": 4
-  },
-  {
-   "id": "https://aws.amazon.com/blogs/machine-learning/govern-and-discover-records-with-common-metadata-in-aws-agent-registry/",
-   "source": "aws-ml",
-   "sourceName": "AWS 机器学习",
-   "title": "Govern and discover records with common metadata in AWS Agent Registry",
-   "link": "https://aws.amazon.com/blogs/machine-learning/govern-and-discover-records-with-common-metadata-in-aws-agent-registry/",
-   "summary": "Custom metadata schemas in AWS Agent Registry let an administrator define typed, validated fields that every agent, MCP server, and skill must carry. This post follows an MCP record from schema definition through registration, enrichment, approval, and discovery, so teams govern and find resources with one shared set of facts.",
-   "ts": 1794947464,
-   "zh": "AWS Agent Registry 支持自定义元数据治理",
-   "brief": "管理员可定义带类型校验的元数据字段，要求每个 agent、MCP 服务器和技能携带，便于注册与发现。",
-   "why": "多 Agent 上规模后的资产治理与合规抓手。",
-   "score": 6
-  },
-  {
-   "id": "https://aws.amazon.com/blogs/machine-learning/secure-oauth-patterns-for-snowflake-cortex-ai-through-amazon-bedrock-agentcore/",
-   "source": "aws-ml",
-   "sourceName": "AWS 机器学习",
-   "title": "Secure OAuth patterns for Snowflake Cortex AI through Amazon Bedrock AgentCore",
-   "link": "https://aws.amazon.com/blogs/machine-learning/secure-oauth-patterns-for-snowflake-cortex-ai-through-amazon-bedrock-agentcore/",
-   "summary": "When an AI agent on Amazon Bedrock AgentCore calls Snowflake Cortex AI over MCP, how does it authenticate? This post walks through three OAuth patterns we tested on AgentCore Identity: Snowflake OAuth, three-legged OAuth with a corporate IdP, and two-legged OAuth, so you can match your organization's identity, audit, and compliance needs.",
-   "ts": 1794947123,
-   "zh": "AgentCore 调用 Snowflake Cortex 的 OAuth 模式",
-   "brief": "介绍在 AgentCore Identity 上验证的三种 OAuth 模式：Snowflake OAuth、三方 OAuth 与两方 OAuth。",
-   "why": "企业数据接入 AI 的身份认证方案参考。",
-   "score": 5
   }
  ]
 }
