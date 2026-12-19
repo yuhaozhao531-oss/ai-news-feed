@@ -1,17 +1,17 @@
 {
- "updated": 1797657800,
+ "updated": 1797683051,
  "sources": {
   "openai": {
    "name": "OpenAI",
    "ok": true,
    "count": 30,
-   "new": 3
+   "new": 0
   },
   "anthropic": {
    "name": "Anthropic",
    "ok": true,
    "count": 6,
-   "new": 1
+   "new": 0
   },
   "anthropic-eng": {
    "name": "Anthropic 工程博客",
@@ -5145,19 +5145,6 @@
    "brief": "GeForce NOW 黑五活动回归六个月会员，Performance 与 Ultimate 首期享七折优惠。",
    "why": "",
    "score": 1
-  },
-  {
-   "id": "https://openai.com/index/how-openai-performance-factory-keeps-chatgpt-fast",
-   "source": "openai",
-   "sourceName": "OpenAI",
-   "title": "How OpenAI’s Performance Factory keeps ChatGPT fast",
-   "link": "https://openai.com/index/how-openai-performance-factory-keeps-chatgpt-fast",
-   "summary": "Learn how OpenAI built the Performance Factory, a system of Codex-powered workflows that finds and fixes performance issues to help keep ChatGPT fast.",
-   "ts": 1795075200,
-   "zh": "OpenAI如何用性能工厂保持ChatGPT速度",
-   "brief": "OpenAI介绍其Performance Factory系统，用Codex驱动的工作流发现并修复性能问题，以保持ChatGPT响应速度。",
-   "why": "",
-   "score": 3
   }
  ]
 }
