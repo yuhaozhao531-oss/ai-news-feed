@@ -1,5 +1,5 @@
 {
- "updated": 1797707328,
+ "updated": 1797724465,
  "sources": {
   "openai": {
    "name": "OpenAI",
@@ -4923,110 +4923,6 @@
    "zh": "Hebbia 测试 GPT-6 Astra 提升金融研究效果",
    "brief": "Hebbia 预发布评测显示 GPT-6 Astra 在来源覆盖、引用相关性和呈现质量上有提升。",
    "why": "新模型在专业场景的能力信号，可作选型参考。",
-   "score": 6
-  },
-  {
-   "id": "https://aws.amazon.com/blogs/machine-learning/enable-ai-agents-to-pay-for-aws-marketplace-x402-products-with-amazon-bedrock-agentcore-payments/",
-   "source": "aws-ml",
-   "sourceName": "AWS 机器学习",
-   "title": "Enable AI agents to pay for AWS Marketplace x402 products with Amazon Bedrock AgentCore payments",
-   "link": "https://aws.amazon.com/blogs/machine-learning/enable-ai-agents-to-pay-for-aws-marketplace-x402-products-with-amazon-bedrock-agentcore-payments/",
-   "summary": "Amazon Bedrock AgentCore payments now supports AWS Marketplace, so agents can discover and buy x402-enabled products, APIs, data, and content and pay in USD on the developer's AWS bill, with no stablecoin wallets or API keys. This post walks through a research agent that finds a tool, pays per request through AWS Billing, and answers with sources.",
-   "ts": 1795129336,
-   "zh": "AgentCore支付支持AWS Marketplace采购",
-   "brief": "Bedrock AgentCore payments支持Marketplace，智能体可按次付费购买x402产品并计入AWS账单。",
-   "why": "智能体自主采购能力落地，预示企业AI预算与采购流程需重新设计。",
-   "score": 7
-  },
-  {
-   "id": "https://aws.amazon.com/blogs/machine-learning/how-the-bmw-group-governs-hundreds-of-agents-across-thousands-of-developers/",
-   "source": "aws-ml",
-   "sourceName": "AWS 机器学习",
-   "title": "How the BMW Group governs hundreds of agents across thousands of developers",
-   "link": "https://aws.amazon.com/blogs/machine-learning/how-the-bmw-group-governs-hundreds-of-agents-across-thousands-of-developers/",
-   "summary": "When hundreds of agents serve thousands of developers, governance cannot be an afterthought. The BMW Group shares the practices and patterns its R&D teams use to build, govern, and operate AI agents at enterprise scale without sacrificing speed, quality, or compliance.",
-   "ts": 1795126823,
-   "zh": "宝马如何治理数千开发者数百智能体",
-   "brief": "宝马集团分享研发团队在规模化下构建、治理和运营AI智能体的实践与模式。",
-   "why": "大型企业智能体治理范本，可作中小企业AI治理培训的标杆案例。",
-   "score": 9
-  },
-  {
-   "id": "https://aws.amazon.com/blogs/machine-learning/run-your-whole-selling-business-in-aws-quick/",
-   "source": "aws-ml",
-   "sourceName": "AWS 机器学习",
-   "title": "Run your whole selling business in AWS Quick",
-   "link": "https://aws.amazon.com/blogs/machine-learning/run-your-whole-selling-business-in-aws-quick/",
-   "summary": "Most sellers do not need another AI product to learn. They need the tools and information they already use brought together, so they can see what is happening in their business and act on it.",
-   "ts": 1795126582,
-   "zh": "在AWS Quick中经营整个销售业务",
-   "brief": "AWS介绍Quick产品，将卖家现有工具和信息整合以查看并处理业务。",
-   "why": "",
-   "score": 2
-  },
-  {
-   "id": "https://aws.amazon.com/blogs/machine-learning/amazon-sagemaker-ai-now-detects-latency-drift-idle-gpus-and-missed-optimizations-on-your-inference-endpoints/",
-   "source": "aws-ml",
-   "sourceName": "AWS 机器学习",
-   "title": "Amazon SageMaker AI now detects latency drift, idle GPUs, and missed optimizations on your inference endpoints",
-   "link": "https://aws.amazon.com/blogs/machine-learning/amazon-sagemaker-ai-now-detects-latency-drift-idle-gpus-and-missed-optimizations-on-your-inference-endpoints/",
-   "summary": "Amazon SageMaker AI now monitors your generative AI inference endpoints by default and tells you when a change could improve performance or lower cost. It tracks latency, GPU utilization, and serving configuration, then sends a finding through AWS Health with a one-click path to benchmark alternatives in SageMaker Studio before you apply any change.",
-   "ts": 1795123698,
-   "zh": "SageMaker默认监测推理端点延迟漂移",
-   "brief": "SageMaker AI默认监控生成式AI推理端点，检测延迟漂移、GPU闲置与优化机会并通过Health告警。",
-   "why": "推理成本与性能可自动发现，企业AI运维降本有了现成抓手。",
-   "score": 7
-  },
-  {
-   "id": "https://aws.amazon.com/blogs/machine-learning/inside-amazon-connect-talent-the-science-of-structured-ai-interviews/",
-   "source": "aws-ml",
-   "sourceName": "AWS 机器学习",
-   "title": "Inside Amazon Connect Talent: The science of structured AI interviews",
-   "link": "https://aws.amazon.com/blogs/machine-learning/inside-amazon-connect-talent-the-science-of-structured-ai-interviews/",
-   "summary": "For organizations hiring hundreds or thousands of people, every interview presents the same challenge: How do you give candidates a consistent opportunity to demonstrate their skills while gathering the evidence needed to make informed hiring decisions? Structured behavioral interviews offer a research-backed approach to this challenge. They use consistent, job-related questions and clear scoring criteria […]",
-   "ts": 1795123400,
-   "zh": "Amazon Connect Talent结构化AI面试",
-   "brief": "AWS介绍Connect Talent中结构化行为面试的科学方法，用于大规模招聘一致性评估。",
-   "why": "HR负责人可关注AI面试规模化落地，提升招聘一致性与证据质量。",
-   "score": 6
-  },
-  {
-   "id": "https://aws.amazon.com/blogs/machine-learning/amazon-bedrock-agentcore-harness-adds-strands-harness-defaults-built-in-tools-and-lifecycle-hooks/",
-   "source": "aws-ml",
-   "sourceName": "AWS 机器学习",
-   "title": "Amazon Bedrock AgentCore harness adds Strands harness defaults, built-in tools, and lifecycle hooks",
-   "link": "https://aws.amazon.com/blogs/machine-learning/amazon-bedrock-agentcore-harness-adds-strands-harness-defaults-built-in-tools-and-lifecycle-hooks/",
-   "summary": "Amazon Bedrock AgentCore harness now runs on the open-source Strands harness, bringing a recommended model, task-oriented defaults, automatic prompt caching, proactive context management, and new built-in tools. It also adds lifecycle hooks so you can run deterministic allow or deny checks at defined points in the agent loop.",
-   "ts": 1795118466,
-   "zh": "Bedrock AgentCore harness 新增 Strands 默认配置与内置工具",
-   "brief": "AgentCore harness 改用开源 Strands 框架，提供推荐模型、任务默认配置、自动提示缓存、上下文管理和生命周期钩子。",
-   "why": "企业搭智能体可少写底层代码，权限校验更可控，落地门槛降低。",
-   "score": 7
-  },
-  {
-   "id": "https://blogs.nvidia.com/blog/microsoft-ignite-accelerated-computing-azure-windows-pcs/",
-   "source": "nvidia",
-   "sourceName": "NVIDIA",
-   "title": "NVIDIA and Microsoft Expand Accelerated Computing From Azure to Windows PCs",
-   "link": "https://blogs.nvidia.com/blog/microsoft-ignite-accelerated-computing-azure-windows-pcs/",
-   "summary": "NVIDIA and Microsoft are extending their full-stack collaboration to help organizations build, customize and deploy intelligent applications — from next-generation infrastructure on Azure to industrial systems and Windows PCs. At Microsoft Ignite, the companies are expanding access to Azure virtual machines powered by NVIDIA Vera Rubin NVL72 systems, as well as adding customer availability to […]",
-   "ts": 1795118415,
-   "zh": "英伟达与微软扩大合作，从 Azure 延伸至 Windows PC",
-   "brief": "双方在 Ignite 宣布扩展全栈合作，覆盖 Azure 基础设施、工业系统和 Windows PC 的智能应用部署。",
-   "why": "企业 AI 算力与终端入口进一步打通，采购与部署选择增多。",
-   "score": 6
-  },
-  {
-   "id": "https://aws.amazon.com/blogs/machine-learning/amazon-polly-launches-voice-cloning-a-unique-voice-for-your-brand/",
-   "source": "aws-ml",
-   "sourceName": "AWS 机器学习",
-   "title": "Amazon Polly launches voice cloning: A unique voice for your brand",
-   "link": "https://aws.amazon.com/blogs/machine-learning/amazon-polly-launches-voice-cloning-a-unique-voice-for-your-brand/",
-   "summary": "Voice cloning in Amazon Polly is now generally available. Give Amazon Polly a few minutes of recordings from a consenting speaker, and it builds a custom voice that reads new text in that speaker's voice. Cloned voices run on the Amazon Polly generative engine and support seven languages.",
-   "ts": 1795118012,
-   "zh": "亚马逊 Polly 上线语音克隆功能",
-   "brief": "Polly 语音克隆正式可用，几分钟录音即可生成定制声音，支持七种语言，运行于生成式引擎。",
-   "why": "客服、培训、品牌内容可用自有声音，内容生产成本下降。",
    "score": 6
   }
  ]
