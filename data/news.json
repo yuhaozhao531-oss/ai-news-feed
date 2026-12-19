@@ -1,17 +1,17 @@
 {
- "updated": 1797631642,
+ "updated": 1797657800,
  "sources": {
   "openai": {
    "name": "OpenAI",
    "ok": true,
    "count": 30,
-   "new": 1
+   "new": 3
   },
   "anthropic": {
    "name": "Anthropic",
    "ok": true,
    "count": 6,
-   "new": 0
+   "new": 1
   },
   "anthropic-eng": {
    "name": "Anthropic 工程博客",
@@ -29,7 +29,7 @@
    "name": "Google AI",
    "ok": true,
    "count": 18,
-   "new": 1
+   "new": 0
   },
   "huggingface": {
    "name": "Hugging Face",
@@ -47,7 +47,7 @@
    "name": "AWS 机器学习",
    "ok": true,
    "count": 20,
-   "new": 3
+   "new": 0
   },
   "qwen": {
    "name": "通义千问",
@@ -58,7 +58,7 @@
   "arxiv": {
    "name": "arXiv cs.AI",
    "ok": true,
-   "count": 8,
+   "count": 0,
    "new": 0
   }
  },
@@ -296,6 +296,58 @@
    "brief": "发布面向Qwen4的LoRA适配器，用于各推理强度下的高效智能体编码。",
    "why": "",
    "score": 3
+  },
+  {
+   "id": "https://openai.com/business/customer-stories/abundance-wealth-counselors",
+   "source": "openai",
+   "sourceName": "OpenAI",
+   "title": "How a small wealth firm puts ChatGPT, Codex, and dots to work",
+   "link": "https://openai.com/business/customer-stories/abundance-wealth-counselors",
+   "summary": "Abundance Wealth Counselors leverages AI to automate paperwork, build custom tools, and catch issues before they become problems.",
+   "ts": 1797552000,
+   "zh": "小型财富管理公司如何用ChatGPT等自动化文书",
+   "brief": "Abundance Wealth Counselors用ChatGPT、Codex和dots自动化文书、搭建定制工具并提前发现问题。",
+   "why": "小团队也能用AI替代重复文书工作，可作中小企业落地案例。",
+   "score": 8
+  },
+  {
+   "id": "https://openai.com/business/customer-stories/qodo",
+   "source": "openai",
+   "sourceName": "OpenAI",
+   "title": "Qodo reviews code 1.5x as fast with 50% fewer tokens",
+   "link": "https://openai.com/business/customer-stories/qodo",
+   "summary": "GPT-5.6 speeds up reviews and cuts token use compared with GPT-5.5, while GPT-6 raises the share of bug findings users act on by 20%.",
+   "ts": 1797552000,
+   "zh": "Qodo用GPT-5.6代码审查提速1.5倍、省50%token",
+   "brief": "Qodo称GPT-5.6比GPT-5.5审查更快、token更省，GPT-6使被采纳的缺陷发现占比提升20%。",
+   "why": "研发团队可量化AI代码审查的降本增效，适合讲ROI。",
+   "score": 7
+  },
+  {
+   "id": "https://openai.com/index/faster-inference-with-etched",
+   "source": "openai",
+   "sourceName": "OpenAI",
+   "title": "From better models to faster inference with Etched",
+   "link": "https://openai.com/index/faster-inference-with-etched",
+   "summary": "OpenAI models sped up inference on Etched chips. In 28 hours, they built and optimized a Kimi-K3 kernel to reach 97% of its estimated performance ceiling.",
+   "ts": 1797552000,
+   "zh": "OpenAI与Etched合作加速模型推理",
+   "brief": "OpenAI模型在Etched芯片上推理提速，28小时内优化Kimi-K3内核达预估性能97%。",
+   "why": "",
+   "score": 3
+  },
+  {
+   "id": "https://www.anthropic.com/news/expanding-safeguards-ai-research",
+   "source": "anthropic",
+   "sourceName": "Anthropic",
+   "title": "Expanding our safeguards on AI research",
+   "link": "https://www.anthropic.com/news/expanding-safeguards-ai-research",
+   "summary": "Our Responsible Scaling Officer, Sam McCandlish, explains why Anthropic will block pretraining research on our next Opus model and slow how quickly Claude improves at LLM research and development.",
+   "ts": 1797552000,
+   "zh": "Anthropic收紧AI研究安全防护措施",
+   "brief": "Anthropic称将阻止下一代Opus模型的预训练研究，并放缓Claude在LLM研发上的提升速度。",
+   "why": "提示前沿模型安全监管趋严，企业选型需关注合规与供应稳定性。",
+   "score": 6
   },
   {
    "id": "https://huggingface.co/blog/nvidia/nemotron-decide-handoff",
@@ -5106,110 +5158,6 @@
    "brief": "OpenAI介绍其Performance Factory系统，用Codex驱动的工作流发现并修复性能问题，以保持ChatGPT响应速度。",
    "why": "",
    "score": 3
-  },
-  {
-   "id": "https://aws.amazon.com/blogs/machine-learning/full-fine-tuning-fft-on-sagemaker-ai-serverless-model-customization/",
-   "source": "aws-ml",
-   "sourceName": "AWS 机器学习",
-   "title": "Full Fine-Tuning (FFT) on SageMaker AI Serverless Model Customization",
-   "link": "https://aws.amazon.com/blogs/machine-learning/full-fine-tuning-fft-on-sagemaker-ai-serverless-model-customization/",
-   "summary": "Amazon SageMaker AI Serverless Model Customization now supports Full Fine-Tuning (FFT). This post explores when FFT outperforms LoRA across key benchmarks, examines the spectral properties of model weight matrices behind the quality gap, shares practical hyperparameter tuning guidelines, and shows how to get started.",
-   "ts": 1795047358,
-   "zh": "SageMaker无服务器定制支持全量微调",
-   "brief": "Amazon SageMaker AI无服务器模型定制新增全量微调（FFT）支持，并对比其与LoRA的效果差异。",
-   "why": "",
-   "score": 3
-  },
-  {
-   "id": "https://openai.com/business/learn/deploying-daybreak-red",
-   "source": "openai",
-   "sourceName": "OpenAI",
-   "title": "Deploying Daybreak Red",
-   "link": "https://openai.com/business/learn/deploying-daybreak-red",
-   "summary": "Explore a reference architecture for supervised security investigations with Daybreak Red, including safety controls, setup, and monitoring.",
-   "ts": 1795046400,
-   "zh": "Daybreak Red部署参考架构",
-   "brief": "OpenAI发布Daybreak Red监督式安全调查的参考架构，含安全控制、部署与监控。",
-   "why": "",
-   "score": 4
-  },
-  {
-   "id": "https://openai.com/business/learn/pr-scans-demo",
-   "source": "openai",
-   "sourceName": "OpenAI",
-   "title": "See PR scans in action",
-   "link": "https://openai.com/business/learn/pr-scans-demo",
-   "summary": "Watch a walkthrough of PR scans and see how the presenter reviews scan results in a pull request workflow.",
-   "ts": 1795046400,
-   "zh": "PR扫描功能实操演示",
-   "brief": "OpenAI演示在拉取请求工作流中查看PR扫描结果的完整流程。",
-   "why": "",
-   "score": 2
-  },
-  {
-   "id": "https://openai.com/business/learn/codex-security-plugin-demo",
-   "source": "openai",
-   "sourceName": "OpenAI",
-   "title": "Explore the Codex Security Plugin",
-   "link": "https://openai.com/business/learn/codex-security-plugin-demo",
-   "summary": "Watch a demo of the Codex Security Plugin and see the workflow in action, from getting started to reviewing the results shown in the recording.",
-   "ts": 1795046400,
-   "zh": "Codex安全插件演示",
-   "brief": "OpenAI演示Codex安全插件从入门到查看结果的工作流。",
-   "why": "",
-   "score": 2
-  },
-  {
-   "id": "https://openai.com/business/learn/daybreak-blue-onboarding-demo",
-   "source": "openai",
-   "sourceName": "OpenAI",
-   "title": "Get started with Daybreak Blue",
-   "link": "https://openai.com/business/learn/daybreak-blue-onboarding-demo",
-   "summary": "Watch a walkthrough of onboarding to Daybreak Blue, with a closer look at the setup experience and how to get started.",
-   "ts": 1795046400,
-   "zh": "Daybreak Blue入门演示",
-   "brief": "OpenAI演示Daybreak Blue的入门引导与初始设置体验。",
-   "why": "",
-   "score": 2
-  },
-  {
-   "id": "https://aws.amazon.com/blogs/machine-learning/exa-boosts-embedding-throughput-by-50-to-index-billions-of-documents-on-aws-ai-chips/",
-   "source": "aws-ml",
-   "sourceName": "AWS 机器学习",
-   "title": "Exa boosts embedding throughput by 50% to index billions of documents on AWS AI chips",
-   "link": "https://aws.amazon.com/blogs/machine-learning/exa-boosts-embedding-throughput-by-50-to-index-billions-of-documents-on-aws-ai-chips/",
-   "summary": "Exa's neural search engine is backed by an in-house vector database, so the unit economics of embedding tens of billions of web documents drive the business. This post shares how Exa optimized embedding inference on AWS Neuron hardware (Inferentia2 and Trainium2) with custom NKI kernels, reaching a 47% gain in performance and cost per million documents.",
-   "ts": 1795046302,
-   "zh": "Exa在AWS AI芯片上提升嵌入吞吐50%",
-   "brief": "Exa分享在AWS Inferentia2和Trainium2上用自研NKI内核优化嵌入推理，吞吐提升50%。",
-   "why": "",
-   "score": 2
-  },
-  {
-   "id": "https://aws.amazon.com/blogs/machine-learning/introducing-workload-recovery-and-expanded-infrastructure-checks-on-amazon-sagemaker-hyperpod/",
-   "source": "aws-ml",
-   "sourceName": "AWS 机器学习",
-   "title": "Introducing workload recovery and expanded infrastructure checks on Amazon SageMaker HyperPod",
-   "link": "https://aws.amazon.com/blogs/machine-learning/introducing-workload-recovery-and-expanded-infrastructure-checks-on-amazon-sagemaker-hyperpod/",
-   "summary": "Large training jobs can stall or compute wrong results even when every node looks healthy. Amazon SageMaker HyperPod now adds workload recovery and expanded infrastructure checks that catch these failures sooner and raise the goodput of your training workloads.",
-   "ts": 1795043009,
-   "zh": "SageMaker HyperPod新增工作负载恢复",
-   "brief": "Amazon SageMaker HyperPod新增工作负载恢复和扩展基础设施检查，提升训练有效吞吐。",
-   "why": "",
-   "score": 2
-  },
-  {
-   "id": "https://aws.amazon.com/blogs/machine-learning/introducing-the-amazon-sagemaker-jumpstart-model-leaderboard/",
-   "source": "aws-ml",
-   "sourceName": "AWS 机器学习",
-   "title": "Introducing the Amazon SageMaker JumpStart Model Leaderboard",
-   "link": "https://aws.amazon.com/blogs/machine-learning/introducing-the-amazon-sagemaker-jumpstart-model-leaderboard/",
-   "summary": "The Amazon SageMaker JumpStart Model Leaderboard compares 70+ foundation models side by side on quality, speed, and cost, directly in SageMaker Studio. Learn what the leaderboard shows, how AWS benchmarks models, and how to go from a shortlist to a deployed model.",
-   "ts": 1795041064,
-   "zh": "SageMaker JumpStart推出模型排行榜",
-   "brief": "AWS推出JumpStart模型排行榜，在Studio内对比70多个基础模型的质量、速度和成本。",
-   "why": "选型有公开对比参考，降低企业挑模型的试错成本。",
-   "score": 7
   }
  ]
 }
