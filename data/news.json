@@ -1,5 +1,5 @@
 {
- "updated": 1797769831,
+ "updated": 1797794544,
  "sources": {
   "openai": {
    "name": "OpenAI",
@@ -4703,19 +4703,6 @@
    "brief": "Amazon Textract Insights正式可用，用户用自然语言描述所需字段，提交文档或混合包后返回带置信度和页码定位的结构化结果。",
    "why": "票据、合同、表单等文档自动化提取有了可验证的生成式AI方案，适合评估财务与行政流程降本。",
    "score": 8
-  },
-  {
-   "id": "https://aws.amazon.com/blogs/machine-learning/introducing-enhanced-observability-in-amazon-sagemaker-hyperpod-to-diagnose-gpu-training-issues/",
-   "source": "aws-ml",
-   "sourceName": "AWS 机器学习",
-   "title": "Introducing enhanced infrastructure observability in Amazon SageMaker HyperPod",
-   "link": "https://aws.amazon.com/blogs/machine-learning/introducing-enhanced-observability-in-amazon-sagemaker-hyperpod-to-diagnose-gpu-training-issues/",
-   "summary": "Amazon SageMaker HyperPod now offers enhanced observability to help you diagnose GPU training issues faster. It brings together diagnostic and profiling capabilities for training workloads on both Amazon EKS and Slurm orchestrators, pinpointing issues across GPU, network, and host layers.",
-   "ts": 1795199046,
-   "zh": "SageMaker HyperPod增强基础设施可观测性",
-   "brief": "SageMaker HyperPod新增可观测性能力，聚合诊断与性能分析，定位GPU、网络、主机层训练问题。",
-   "why": "",
-   "score": 3
   }
  ]
 }
