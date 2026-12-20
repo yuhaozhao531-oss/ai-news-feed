@@ -1,5 +1,5 @@
 {
- "updated": 1797743622,
+ "updated": 1797769831,
  "sources": {
   "openai": {
    "name": "OpenAI",
@@ -57,8 +57,9 @@
   },
   "arxiv": {
    "name": "arXiv cs.AI",
-   "ok": false,
-   "error": "HTTPSConnectionPool(host='export.arxiv.org', port=443): Read timed out. (read timeout=40)"
+   "ok": true,
+   "count": 0,
+   "new": 0
   }
  },
  "items": [
@@ -4715,19 +4716,6 @@
    "brief": "SageMaker HyperPod新增可观测性能力，聚合诊断与性能分析，定位GPU、网络、主机层训练问题。",
    "why": "",
    "score": 3
-  },
-  {
-   "id": "https://openai.com/index/combatting-adversarial-distillation",
-   "source": "openai",
-   "sourceName": "OpenAI",
-   "title": "Combatting adversarial distillation",
-   "link": "https://openai.com/index/combatting-adversarial-distillation",
-   "summary": "OpenAI’s layered approach to adversarial distillation combines model training, safeguards, detection, and enforcement to protect against capability extraction.",
-   "ts": 1795168800,
-   "zh": "OpenAI介绍对抗性蒸馏的防护做法",
-   "brief": "OpenAI发文说明其对抗性蒸馏的分层防护思路，结合模型训练、安全措施、检测与执法来防止能力被提取。",
-   "why": "提示企业使用第三方模型或自研模型时需关注模型能力被窃取与合规风险。",
-   "score": 5
   }
  ]
 }
