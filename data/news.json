@@ -1,5 +1,5 @@
 {
- "updated": 1797812837,
+ "updated": 1797849981,
  "sources": {
   "openai": {
    "name": "OpenAI",
@@ -57,9 +57,8 @@
   },
   "arxiv": {
    "name": "arXiv cs.AI",
-   "ok": true,
-   "count": 0,
-   "new": 0
+   "ok": false,
+   "error": "403 Client Error: Forbidden for url: https://export.arxiv.org/rss/cs.AI"
   }
  },
  "items": [
@@ -4625,19 +4624,6 @@
    "brief": "OpenAI发文介绍perplexity如何衡量AI模型进展，以及为何有助于开发者建立评估新兴能力的共同方法。",
    "why": "",
    "score": 3
-  },
-  {
-   "id": "https://aws.amazon.com/blogs/machine-learning/new-in-aws-quick-more-capable-flows-an-updated-web-experience-and-agents-that-work-together/",
-   "source": "aws-ml",
-   "sourceName": "AWS 机器学习",
-   "title": "New in AWS Quick: More capable flows, an updated web experience, and agents that work together",
-   "link": "https://aws.amazon.com/blogs/machine-learning/new-in-aws-quick-more-capable-flows-an-updated-web-experience-and-agents-that-work-together/",
-   "summary": "AWS Quick is the AI workspace built only for work. Today we're releasing updates that help your team get more done: build and run business-process flows in chat, triage your day in the updated web app, get more complete answers from multiple agents at once, and connect new data sources like Meta ads and Amplitude.",
-   "ts": 1795223202,
-   "zh": "AWS Quick 更新：流程、网页体验与多智能体协作",
-   "brief": "AWS Quick 发布更新，支持在聊天中构建业务流程、新版网页应用、多智能体协同回答及接入 Meta 广告等数据源。",
-   "why": "展示 AI 工作台如何嵌入业务流程，可作为企业办公自动化的参考案例。",
-   "score": 6
   }
  ]
 }
