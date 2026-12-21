@@ -1,17 +1,17 @@
 {
- "updated": 1797849981,
+ "updated": 1797887277,
  "sources": {
   "openai": {
    "name": "OpenAI",
    "ok": true,
    "count": 30,
-   "new": 0
+   "new": 4
   },
   "anthropic": {
    "name": "Anthropic",
    "ok": true,
-   "count": 6,
-   "new": 0
+   "count": 8,
+   "new": 2
   },
   "anthropic-eng": {
    "name": "Anthropic 工程博客",
@@ -29,13 +29,13 @@
    "name": "Google AI",
    "ok": true,
    "count": 18,
-   "new": 0
+   "new": 1
   },
   "huggingface": {
    "name": "Hugging Face",
    "ok": true,
-   "count": 21,
-   "new": 0
+   "count": 22,
+   "new": 2
   },
   "nvidia": {
    "name": "NVIDIA",
@@ -47,7 +47,7 @@
    "name": "AWS 机器学习",
    "ok": true,
    "count": 20,
-   "new": 0
+   "new": 6
   },
   "qwen": {
    "name": "通义千问",
@@ -57,11 +57,311 @@
   },
   "arxiv": {
    "name": "arXiv cs.AI",
-   "ok": false,
-   "error": "403 Client Error: Forbidden for url: https://export.arxiv.org/rss/cs.AI"
+   "ok": true,
+   "count": 8,
+   "new": 8
   }
  },
  "items": [
+  {
+   "id": "https://aws.amazon.com/blogs/machine-learning/introducing-claude-opus-5-6-and-claude-sonnet-5-6-on-aws/",
+   "source": "aws-ml",
+   "sourceName": "AWS 机器学习",
+   "title": "Introducing Claude Opus 5.6 and Claude Sonnet 5.6 on AWS",
+   "link": "https://aws.amazon.com/blogs/machine-learning/introducing-claude-opus-5-6-and-claude-sonnet-5-6-on-aws/",
+   "summary": "Claude Opus 5.6 and Claude Sonnet 5.6 are now available on Amazon Bedrock and Claude Platform on AWS. Learn what's new in each model, how the two work together, and how to start building with them on Amazon Bedrock.",
+   "ts": 1797883108,
+   "zh": "Claude Opus 5.6与Sonnet 5.6登陆AWS",
+   "brief": "Claude Opus 5.6和Sonnet 5.6现已在Amazon Bedrock及AWS上的Claude平台可用。",
+   "why": "新模型上云，企业可评估用更强模型做业务场景。",
+   "score": 8
+  },
+  {
+   "id": "https://aws.amazon.com/blogs/machine-learning/legacy-etl-migration-with-snaplogic-and-amazon-bedrock-agentcore/",
+   "source": "aws-ml",
+   "sourceName": "AWS 机器学习",
+   "title": "Legacy ETL migration with SnapLogic and Amazon Bedrock AgentCore",
+   "link": "https://aws.amazon.com/blogs/machine-learning/legacy-etl-migration-with-snaplogic-and-amazon-bedrock-agentcore/",
+   "summary": "SnapLogic built SLIM (SnapLogic Intelligent Modernizer), an AI-powered ETL and legacy-migration tool on Amazon Bedrock AgentCore that automates the full five-phase migration lifecycle. Learn how a managed agent runtime let SnapLogic cut migration costs by up to 80% and go from concept to production without building its own agent infrastructure.",
+   "ts": 1797882524,
+   "zh": "SnapLogic用Bedrock AgentCore迁移旧ETL",
+   "brief": "SnapLogic基于Bedrock AgentCore构建AI迁移工具，自动化五阶段迁移，成本最高降80%。",
+   "why": "老系统迁移可降本八成，是AI落地的具体案例。",
+   "score": 8
+  },
+  {
+   "id": "https://aws.amazon.com/blogs/machine-learning/introducing-efav5-nearly-a-decade-of-engineering-in-the-making/",
+   "source": "aws-ml",
+   "sourceName": "AWS 机器学习",
+   "title": "Introducing EFAv5: Nearly a decade of engineering on AWS Nitro",
+   "link": "https://aws.amazon.com/blogs/machine-learning/introducing-efav5-nearly-a-decade-of-engineering-in-the-making/",
+   "summary": "EFAv5 is the fifth generation of the AWS Elastic Fabric Adapter, built on the AWS Nitro System and available on Amazon EC2 P7n UltraServers along with Trn3SR, Trn4, and C9gn instances. It delivers up to a 10x message rate improvement, 4x more throughput, and a step change in latency over EFAv4. We look back at the principles that got us here.",
+   "ts": 1797879709,
+   "zh": "AWS发布第五代弹性网络适配器EFAv5",
+   "brief": "EFAv5基于Nitro系统，消息速率提升10倍、吞吐量提升4倍，延迟显著改善。",
+   "why": "",
+   "score": 2
+  },
+  {
+   "id": "https://aws.amazon.com/blogs/machine-learning/encoding-ai-discovered-document-linkage-rules-with-amazon-bedrock-and-amazon-redshift/",
+   "source": "aws-ml",
+   "sourceName": "AWS 机器学习",
+   "title": "Encoding AI-discovered document linkage rules with Amazon Bedrock and Amazon Redshift",
+   "link": "https://aws.amazon.com/blogs/machine-learning/encoding-ai-discovered-document-linkage-rules-with-amazon-bedrock-and-amazon-redshift/",
+   "summary": "To defend every financial transaction during an audit, businesses must link documents that share no common identifier. This post shows a pattern that uses generative AI once to discover linkage rules from sample document bundles, then runs them as deterministic SQL in Amazon Redshift, keeping each linkage decision traceable and cheap to repeat at scale.",
+   "ts": 1797879609,
+   "zh": "用Bedrock与Redshift编码AI发现的文档关联规则",
+   "brief": "用生成式AI从样本中发现文档关联规则，再以确定性SQL在Redshift执行，用于审计。",
+   "why": "金融审计场景的AI+规则落地范式，可参考。",
+   "score": 6
+  },
+  {
+   "id": "https://aws.amazon.com/blogs/machine-learning/cyber-security-llm-training-and-long-context-inference-at-trendai/",
+   "source": "aws-ml",
+   "sourceName": "AWS 机器学习",
+   "title": "Cyber security LLM training and long-context inference at TrendAI",
+   "link": "https://aws.amazon.com/blogs/machine-learning/cyber-security-llm-training-and-long-context-inference-at-trendai/",
+   "summary": "Learn how TrendAI and the AWS Forward Deployed Engineering improved reasoning quality and long-context inference efficiency for a production cyber security LLM, cutting P95 latency in us-east-1 from 214 seconds to 25 seconds while improving detection across every evaluated task.",
+   "ts": 1797879461,
+   "zh": "TrendAI的网络安全LLM训练与长上下文推理",
+   "brief": "TrendAI与AWS团队优化安全LLM推理质量与长上下文效率，P95延迟从214秒降至25秒。",
+   "why": "安全场景AI推理提速近9倍，说明生产可用性提升。",
+   "score": 6
+  },
+  {
+   "id": "https://aws.amazon.com/blogs/machine-learning/open-source-local-ai-for-text-speech-and-llms-with-memory-on-macos/",
+   "source": "aws-ml",
+   "sourceName": "AWS 机器学习",
+   "title": "Open source local AI for text, speech, and LLMs with memory on macOS",
+   "link": "https://aws.amazon.com/blogs/machine-learning/open-source-local-ai-for-text-speech-and-llms-with-memory-on-macos/",
+   "summary": "cross-app-local-ai is an open source native macOS app that brings text generation, speech-to-text, and text-to-speech to any application through a single hotkey. All three AI capabilities can run entirely on-device, with optional Amazon Bedrock cloud inference. A per-app memory system learns your writing preferences over time.",
+   "ts": 1797879313,
+   "zh": "macOS本地开源AI：文本、语音与大模型",
+   "brief": "开源macOS应用cross-app-local-ai通过快捷键提供文本生成、语音转文字与文字转语音，可全本地运行。",
+   "why": "",
+   "score": 3
+  },
+  {
+   "id": "https://huggingface.co/blog/LiquidAI/lfm3-dflash2",
+   "source": "huggingface",
+   "sourceName": "Hugging Face",
+   "title": "Up to 4.5x faster LFM3 on laptops and phones with DFlash2 drafters",
+   "link": "https://huggingface.co/blog/LiquidAI/lfm3-dflash2",
+   "summary": "",
+   "ts": 1797876759,
+   "zh": "LFM3在手机笔记本上提速至4.5倍",
+   "brief": "借助DFlash2草稿模型，LFM3在笔记本和手机上推理速度最高提升4.5倍。",
+   "why": "",
+   "score": 3
+  },
+  {
+   "id": "https://huggingface.co/blog/nvidia/from-prompt-to-action-agentic-control-of-microduck",
+   "source": "huggingface",
+   "sourceName": "Hugging Face",
+   "title": "From Prompt to Action: Agentic Control of Microduck in Isaac Sim and Jetson Orin Nano",
+   "link": "https://huggingface.co/blog/nvidia/from-prompt-to-action-agentic-control-of-microduck",
+   "summary": "",
+   "ts": 1797872929,
+   "zh": "从提示到行动：Isaac Sim与Jetson上的智能体控制",
+   "brief": "展示在Isaac Sim仿真与Jetson Orin Nano上对Microduck进行智能体控制。",
+   "why": "",
+   "score": 2
+  },
+  {
+   "id": "https://blog.google/innovation-and-ai/technology/ai/google-ai-tips-2026/",
+   "source": "google-ai",
+   "sourceName": "Google AI",
+   "title": "70 of our most helpful tips and prompts of 2026",
+   "link": "https://blog.google/innovation-and-ai/technology/ai/google-ai-tips-2026/",
+   "summary": "Animated 2026 roundup banner cycling “Tips for” headlines across nine topics beside matching 3D everyday objects.",
+   "ts": 1797868800,
+   "zh": "谷歌发布2026年70条实用提示词技巧",
+   "brief": "谷歌汇总2026年九大主题的70条实用技巧与提示词。",
+   "why": "可直接用于企业AI培训素材，员工上手成本低。",
+   "score": 6
+  },
+  {
+   "id": "https://openai.com/index/voyager",
+   "source": "openai",
+   "sourceName": "OpenAI",
+   "title": "Introducing OpenAI Voyager",
+   "link": "https://openai.com/index/voyager",
+   "summary": "OpenAI Voyager is a new program giving companies and researchers access to the next major leaps in AI capabilities to solve longstanding problems and achieve previously impossible results.",
+   "ts": 1797861600,
+   "zh": "OpenAI推出Voyager计划",
+   "brief": "OpenAI Voyager计划让企业与研究者提前接触下一代AI能力，解决长期难题。",
+   "why": "头部厂商开放前沿能力，企业可关注合作机会。",
+   "score": 6
+  },
+  {
+   "id": "https://openai.com/index/gpt-ada-physics",
+   "source": "openai",
+   "sourceName": "OpenAI",
+   "title": "GPT-Ada helps physicists make progress on decades-old problems",
+   "link": "https://openai.com/index/gpt-ada-physics",
+   "summary": "In two preprints, physicists describe how GPT-Ada helped them model an accelerating universe and move closer to simulating the Standard Model in real time.",
+   "ts": 1797832800,
+   "zh": "GPT-Ada助物理学家攻克数十年难题",
+   "brief": "两篇预印本描述物理学家用GPT-Ada建模加速宇宙并推进标准模型实时模拟。",
+   "why": "",
+   "score": 4
+  },
+  {
+   "id": "https://openai.com/index/next-generation-game-development",
+   "source": "openai",
+   "sourceName": "OpenAI",
+   "title": "The next generation of game development",
+   "link": "https://openai.com/index/next-generation-game-development",
+   "summary": "OpenAI used GPT-Ada to build two games in two weeks. We adapted CRITTERZ with the filmmakers and built Bite Size Town from scratch.",
+   "ts": 1797831840,
+   "zh": "OpenAI用GPT-Ada两周做出两款游戏",
+   "brief": "OpenAI用GPT-Ada两周内完成两款游戏，其中一款与电影人合作改编。",
+   "why": "AI压缩开发周期，可作内容生产提效案例。",
+   "score": 6
+  },
+  {
+   "id": "https://arxiv.org/abs/2612.29645",
+   "source": "arxiv",
+   "sourceName": "arXiv cs.AI",
+   "title": "NVIDIA-Labs Open Computer Agent (NOCA): Secure, Scalable Computer Use",
+   "link": "https://arxiv.org/abs/2612.29645",
+   "summary": "arXiv:2612.29645v1 Announce Type: new Abstract: Computer-use agents operate a machine through its graphical interface, browser, and shell, which lets them complete workflows that no application API exposes. Such an agent acts with a user's authority while it reads content that anyone may have written, so the central security question is whether it can complete an authorized task while controls outside the model keep its effects within the task's scope. We present NVIDIA-Labs Open Computer Agent (NOCA), an open-source research framework for studying secure computer use. NOCA separates proposal ",
+   "ts": 1797829200,
+   "zh": "英伟达实验室发布开源电脑操作智能体NOCA",
+   "brief": "英伟达实验室发布NOCA，通过图形界面、浏览器和命令行操作电脑，完成无API的工作流。",
+   "why": "电脑操作类智能体走向开源，企业可评估自动化办公场景的可行性。",
+   "score": 7
+  },
+  {
+   "id": "https://arxiv.org/abs/2612.29743",
+   "source": "arxiv",
+   "sourceName": "arXiv cs.AI",
+   "title": "History-Conditioned Apple Firmness Prediction from Smart-Apple Sensor Records: A Comparison of Recurrent and Tabular Models",
+   "link": "https://arxiv.org/abs/2612.29743",
+   "summary": "arXiv:2612.29743v1 Announce Type: new Abstract: Linking environmental sensing to apple-quality prediction requires a reproducible connection between recorded sensor histories, specified future environmental conditions and independently measured quality responses. We present and evaluate a history-conditioned firmness-prediction workflow that combines an observed prefix of smart-apple sensor readings, a requested forecast horizon and declared future temperature and relative humidity. Seventeen laboratory assessment conditions, each comprising 180 firmness readings, are divided into twelve train",
+   "ts": 1797829200,
+   "zh": "基于传感器历史预测苹果硬度的模型对比研究",
+   "brief": "论文比较循环模型与表格模型，用智能苹果传感器历史数据预测苹果硬度。",
+   "why": "",
+   "score": 1
+  },
+  {
+   "id": "https://arxiv.org/abs/2612.29776",
+   "source": "arxiv",
+   "sourceName": "arXiv cs.AI",
+   "title": "Should the Gate Read the Agent's Explanation? A Pre-Registered Test of Correlated Failure in LLM Action Gates",
+   "link": "https://arxiv.org/abs/2612.29776",
+   "summary": "arXiv:2612.29776v1 Announce Type: new Abstract: To prevent AI agents from executing costly mistakes, such as improper refunds or access grants, teams increasingly place a second LLM \"gate\" in front of the agent to approve or block actions before execution. A design question is whether the gate should see the agent's explanation. While explanations can provide context, a plausible rationale for a wrong action could pull the gate into making the same mistake, a correlated failure. We run a pre-registered experiment across 600 synthetic operations decisions (445 correct, 155 wrong) to test two LL",
+   "ts": 1797829200,
+   "zh": "LLM动作闸门是否应读取智能体解释的预注册测试",
+   "brief": "预注册实验检验第二道LLM闸门是否应读取智能体解释，以拦截退款、授权等高风险动作。",
+   "why": "企业部署智能体前需设计审批闸门，降低误操作风险。",
+   "score": 6
+  },
+  {
+   "id": "https://arxiv.org/abs/2612.29781",
+   "source": "arxiv",
+   "sourceName": "arXiv cs.AI",
+   "title": "Amnesic Orchestration: Multi-Model Agentic Mathematical Discovery on Small Token Budgets",
+   "link": "https://arxiv.org/abs/2612.29781",
+   "summary": "arXiv:2612.29781v1 Announce Type: new Abstract: Current autonomous research systems follow two designs: single-model extended thinking that runs one continuous reasoning trace for hours per problem, or context-engineered multi-agent loops that pass growing narrative summaries across turns. We audit 809 long-context sessions (74,175 planner steps, 123,786 tool calls) and 44 cross-platform transcripts (82.14 MB). Exact file-edit recall stays flat through 510k active prompt tokens (98.11% above 500k versus 98.34% at 100k to 200k, $r = +0.0081$). Long sessions stall from Frame Lock. Past 200k tran",
+   "ts": 1797829200,
+   "zh": "小token预算下的多模型智能体数学发现编排",
+   "brief": "论文审计多模型智能体在有限token预算下进行数学发现任务的编排方式。",
+   "why": "",
+   "score": 2
+  },
+  {
+   "id": "https://arxiv.org/abs/2612.29806",
+   "source": "arxiv",
+   "sourceName": "arXiv cs.AI",
+   "title": "DuoGate: Action and Context Control for Reliable Language Agents",
+   "link": "https://arxiv.org/abs/2612.29806",
+   "summary": "arXiv:2612.29806v1 Announce Type: new Abstract: LLM agents can report success without executing the actions a task requires. When runtime checks correct such failures, their explanations provide learning signals beyond the final task outcome. Using this feedback effectively requires deciding when an interaction warrants learning and which lessons to retain. We introduce DuoGate, a framework that connects action control with selective context adaptation through execution feedback. Its action branch checks selected proposals against available evidence, directs recovery toward detected gaps, and ",
+   "ts": 1797829200,
+   "zh": "DuoGate：语言智能体的动作与上下文控制",
+   "brief": "DuoGate利用运行时检查反馈，控制语言智能体的动作与上下文，提升任务可靠性。",
+   "why": "智能体可靠性控制方案，可参考用于企业流程自动化。",
+   "score": 5
+  },
+  {
+   "id": "https://arxiv.org/abs/2612.29820",
+   "source": "arxiv",
+   "sourceName": "arXiv cs.AI",
+   "title": "GEvol: Graph-Guided Benchmark Evolution for Terminal Agents",
+   "link": "https://arxiv.org/abs/2612.29820",
+   "summary": "arXiv:2612.29820v1 Announce Type: new Abstract: As terminal agents become increasingly capable, fixed benchmarks may become less effective at distinguishing their performance. Evolving existing tasks introduces new challenges while preserving their original goals and verifiers. However, task complexity depends not only on the requirements introduced, but also on how they are connected through shared resources, operations, and states. Existing evolution methods provide limited guidance for using these dependencies when combining edits. To address this, we propose GEvol, a graph-guided framework",
+   "ts": 1797829200,
+   "zh": "GEvol：面向终端智能体的图引导基准演化",
+   "brief": "提出GEvol，通过图引导演化终端智能体基准任务，保持原目标与验证器。",
+   "why": "",
+   "score": 2
+  },
+  {
+   "id": "https://arxiv.org/abs/2612.29821",
+   "source": "arxiv",
+   "sourceName": "arXiv cs.AI",
+   "title": "Verify Before You Sign: Benchmark Sensitivity and Tool-Output Deference in LLM Portfolio Advice",
+   "link": "https://arxiv.org/abs/2612.29821",
+   "summary": "arXiv:2612.29821v1 Announce Type: new Abstract: A financial agent can produce a plausible portfolio and still be unsafe to sign. We audit two distinct failure modes on 16 synthetic household-allocation tasks: sensitivity to the evaluator's portfolio benchmark and deference to provided tool-like output. Relative to a declared one-year CRRA surplus benchmark, gpt-5.6-luna has a mean certainty-equivalent gap of 88 basis points of assets, but a two-by-two moment grid moves the dollar gap from $917 to $1,872. The foreign obligation is not the main source of that gap: an optimizer fit at zero remitt",
+   "ts": 1797829200,
+   "zh": "LLM投资组合建议的基准敏感性与工具输出顺从性审计",
+   "brief": "论文审计金融智能体在16个合成家庭配置任务中的基准敏感性与工具输出顺从性。",
+   "why": "金融类AI建议需人工复核，企业应警惕智能体盲从工具输出。",
+   "score": 5
+  },
+  {
+   "id": "https://arxiv.org/abs/2612.29823",
+   "source": "arxiv",
+   "sourceName": "arXiv cs.AI",
+   "title": "Agentic Neurosymbolic AI in Industry: A NeSyOps Methodology for Safe AI Deployment",
+   "link": "https://arxiv.org/abs/2612.29823",
+   "summary": "arXiv:2612.29823v1 Announce Type: new Abstract: Neurosymbolic AI brings together sound formal reasoning and fast neural-based machine learning to provide a methodology for AI design, development and deployment. Key advantages of this methodology are the principled design and formal verification of AI systems that can be safely deployed in industry. Large Language Model-based agent models have made AI systems potentially deployable at an unprecedented scale in industry. This raises significant challenges for those who design, develop and, more importantly, deploy AI and Machine Learning systems",
+   "ts": 1797829200,
+   "zh": "工业神经符号AI的NeSyOps安全部署方法论",
+   "brief": "提出NeSyOps方法论，结合形式化推理与神经网络，用于工业AI的安全设计与部署。",
+   "why": "为高风险行业AI落地提供可验证的安全部署框架。",
+   "score": 6
+  },
+  {
+   "id": "https://openai.com/index/introducing-gpt-6-2-cyber",
+   "source": "openai",
+   "sourceName": "OpenAI",
+   "title": "Introducing GPT‑6.2 Cyber and cyber-critical models in Daybreak",
+   "link": "https://openai.com/index/introducing-gpt-6-2-cyber",
+   "summary": "Meet GPT-6.2 Cyber, OpenAI’s newest cybersecurity model for vulnerability research and binary reverse engineering, with early access through Daybreak Red.",
+   "ts": 1797811200,
+   "zh": "OpenAI发布GPT-6.2 Cyber网络安全模型",
+   "brief": "OpenAI推出面向漏洞研究与二进制逆向的GPT-6.2 Cyber，通过Daybreak Red早期访问。",
+   "why": "安全类专用模型出现，企业需关注AI安全攻防与合规风险。",
+   "score": 7
+  },
+  {
+   "id": "https://www.anthropic.com/news/updating-claudes-constitution",
+   "source": "anthropic",
+   "sourceName": "Anthropic",
+   "title": "Updating Claude’s constitution",
+   "link": "https://www.anthropic.com/news/updating-claudes-constitution",
+   "summary": "We’ve updated Claude’s constitution, which describes the character and behavior we’re aiming for in training Claude.",
+   "ts": 1797811200,
+   "zh": "Anthropic更新Claude的行为准则",
+   "brief": "Anthropic更新Claude的宪法，描述训练中期望的Claude性格与行为。",
+   "why": "模型行为准则变化影响企业AI使用边界与合规预期。",
+   "score": 5
+  },
+  {
+   "id": "https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6",
+   "source": "anthropic",
+   "sourceName": "Anthropic",
+   "title": "Introducing Claude Opus 5.6 and Claude Sonnet 5.6",
+   "link": "https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6",
+   "summary": "More intelligent models for coding, analysis, and visual work. Claude Opus 5.6 brings new depth to complex coding, knowledge work, and interactive artifacts, and Claude Sonnet 5.6 delivers higher quality to everyday reports, reviews, and bug fixes.",
+   "ts": 1797811200,
+   "zh": "Anthropic发布Claude Opus 5.6与Sonnet 5.6",
+   "brief": "Anthropic推出Opus 5.6与Sonnet 5.6，提升编码、分析、视觉及日常报告与审查能力。",
+   "why": "新模型能力升级，企业可评估在编码与知识工作中的降本增效。",
+   "score": 8
+  },
   {
    "id": "https://aws.amazon.com/blogs/machine-learning/introducing-glm-5-4-on-amazon-bedrock/",
    "source": "aws-ml",
