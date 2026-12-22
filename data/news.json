@@ -1,17 +1,17 @@
 {
- "updated": 1797907347,
+ "updated": 1797935042,
  "sources": {
   "openai": {
    "name": "OpenAI",
    "ok": true,
    "count": 30,
-   "new": 1
+   "new": 0
   },
   "anthropic": {
    "name": "Anthropic",
    "ok": true,
    "count": 9,
-   "new": 1
+   "new": 0
   },
   "anthropic-eng": {
    "name": "Anthropic 工程博客",
@@ -47,7 +47,7 @@
    "name": "AWS 机器学习",
    "ok": true,
    "count": 20,
-   "new": 1
+   "new": 0
   },
   "qwen": {
    "name": "通义千问",
@@ -57,9 +57,8 @@
   },
   "arxiv": {
    "name": "arXiv cs.AI",
-   "ok": true,
-   "count": 8,
-   "new": 0
+   "ok": false,
+   "error": "403 Client Error: Forbidden for url: https://export.arxiv.org/rss/cs.AI"
   }
  },
  "items": [
