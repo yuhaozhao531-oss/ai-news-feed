@@ -1,11 +1,11 @@
 {
- "updated": 1797967453,
+ "updated": 1797989236,
  "sources": {
   "openai": {
    "name": "OpenAI",
    "ok": true,
    "count": 30,
-   "new": 2
+   "new": 1
   },
   "anthropic": {
    "name": "Anthropic",
@@ -23,7 +23,7 @@
    "name": "Google DeepMind",
    "ok": true,
    "count": 9,
-   "new": 1
+   "new": 0
   },
   "google-ai": {
    "name": "Google AI",
@@ -34,7 +34,7 @@
   "huggingface": {
    "name": "Hugging Face",
    "ok": true,
-   "count": 21,
+   "count": 20,
    "new": 0
   },
   "nvidia": {
@@ -47,7 +47,7 @@
    "name": "AWS 机器学习",
    "ok": true,
    "count": 20,
-   "new": 1
+   "new": 6
   },
   "qwen": {
    "name": "通义千问",
@@ -59,10 +59,88 @@
    "name": "arXiv cs.AI",
    "ok": true,
    "count": 8,
-   "new": 8
+   "new": 0
   }
  },
  "items": [
+  {
+   "id": "https://aws.amazon.com/blogs/machine-learning/zuora-closes-the-agent-optimization-loop-turning-production-traces-for-agentic-rl-with-amazon-bedrock-agentcore-and-amazon-sagemaker-ai/",
+   "source": "aws-ml",
+   "sourceName": "AWS 机器学习",
+   "title": "Zuora closes the agent optimization loop: Turning production traces for agentic RL with Amazon Bedrock AgentCore and Amazon SageMaker AI",
+   "link": "https://aws.amazon.com/blogs/machine-learning/zuora-closes-the-agent-optimization-loop-turning-production-traces-for-agentic-rl-with-amazon-bedrock-agentcore-and-amazon-sagemaker-ai/",
+   "summary": "Zuora moved its on-call incident-triage agent from Claude Sonnet 4.5 to the open-weight Qwen3.6-27B model using only production traces. With Amazon Bedrock AgentCore optimization and Amazon SageMaker AI multi-turn reinforcement learning, Zuora raised P2 incident recall from 45.3% to 93.3% on live shadow traffic, with no human-labeled data required.",
+   "ts": 1797981982,
+   "zh": "Zuora用生产数据优化客服Agent，召回率升至93%",
+   "brief": "Zuora将值班事件分诊Agent从Claude Sonnet 4.5换为开源Qwen3.6-27B，仅用生产轨迹做强化学习优化。",
+   "why": "企业可用自有生产数据微调开源模型，显著提升业务准确率。",
+   "score": 8
+  },
+  {
+   "id": "https://aws.amazon.com/blogs/machine-learning/from-keywords-to-intent-how-nice-one-built-ai-powered-arabic-product-search-on-amazon-bedrock/",
+   "source": "aws-ml",
+   "sourceName": "AWS 机器学习",
+   "title": "From keywords to intent: How Nice One built AI-powered Arabic product search on Amazon Bedrock",
+   "link": "https://aws.amazon.com/blogs/machine-learning/from-keywords-to-intent-how-nice-one-built-ai-powered-arabic-product-search-on-amazon-bedrock/",
+   "summary": "Nice One, a leading beauty and personal care ecommerce platform in Saudi Arabia, replaced keyword search with AI-powered semantic search on Amazon Bedrock and Amazon OpenSearch Service. See how the team built intent-aware Arabic search, the pragmatic engineering choices they made, and the results it delivered for customers.",
+   "ts": 1797980602,
+   "zh": "Nice One在Bedrock上构建阿拉伯语语义搜索",
+   "brief": "沙特美妆电商Nice One用Amazon Bedrock和OpenSearch替换关键词搜索，实现意图感知的阿拉伯语语义搜索。",
+   "why": "非英语市场电商可用语义搜索提升转化，值得参考。",
+   "score": 6
+  },
+  {
+   "id": "https://aws.amazon.com/blogs/machine-learning/build-a-self-correcting-text-to-sql-agent-with-semantic-caching-on-amazon-bedrock/",
+   "source": "aws-ml",
+   "sourceName": "AWS 机器学习",
+   "title": "Build a self-correcting Text-to-SQL agent with semantic caching on Amazon Bedrock",
+   "link": "https://aws.amazon.com/blogs/machine-learning/build-a-self-correcting-text-to-sql-agent-with-semantic-caching-on-amazon-bedrock/",
+   "summary": "Deploy a self-correcting Text-to-SQL agent on Amazon Bedrock with the Strands Agents SDK. A single AWS CloudFormation template provisions the vector store, semantic cache, and multi-engine connectors for Amazon Redshift, Amazon RDS, and Snowflake, deployable in under 30 minutes on AgentCore runtime with full observability.",
+   "ts": 1797979537,
+   "zh": "Bedrock上构建可自纠错的Text-to-SQL Agent",
+   "brief": "基于Strands Agents SDK在Bedrock部署自纠错Text-to-SQL Agent，含语义缓存和多引擎连接器，30分钟内可部署。",
+   "why": "企业可低成本搭建自然语言查数据库的Agent。",
+   "score": 5
+  },
+  {
+   "id": "https://aws.amazon.com/blogs/machine-learning/author-dogwood-policies-in-your-coding-agent-for-amazon-bedrock-agentcore/",
+   "source": "aws-ml",
+   "sourceName": "AWS 机器学习",
+   "title": "Author Dogwood policies in your coding agent for Amazon Bedrock AgentCore",
+   "link": "https://aws.amazon.com/blogs/machine-learning/author-dogwood-policies-in-your-coding-agent-for-amazon-bedrock-agentcore/",
+   "summary": "The writing-agentcore-policy skill turns natural language policy rules into validated Dogwood policies for Amazon Bedrock AgentCore, right inside your coding agent. This post shows how the skill translates a bank's policy document, which authoring decisions it makes, and how the wording of a rule shapes the policy you get.",
+   "ts": 1797975614,
+   "zh": "在编码Agent中编写AgentCore策略",
+   "brief": "新技能可将自然语言策略规则转为经过验证的Dogwood策略，用于Amazon Bedrock AgentCore。",
+   "why": "合规策略可自动转成Agent可执行规则，降低治理门槛。",
+   "score": 5
+  },
+  {
+   "id": "https://aws.amazon.com/blogs/machine-learning/how-sap-post-trained-amazon-nova-for-abap-and-proprietary-enterprise-code-with-amazon-nova-forge/",
+   "source": "aws-ml",
+   "sourceName": "AWS 机器学习",
+   "title": "How SAP post-trained Amazon Nova for ABAP and proprietary enterprise code with Amazon Nova Forge",
+   "link": "https://aws.amazon.com/blogs/machine-learning/how-sap-post-trained-amazon-nova-for-abap-and-proprietary-enterprise-code-with-amazon-nova-forge/",
+   "summary": "Code LLMs do well on languages common in public data and poorly on those that aren't. This post covers a joint AWS and SAP engagement that post-trained Amazon Nova 2 Lite for ABAP and the SAP Ariba codebase using a two-stage continued pre-training and supervised fine-tuning recipe, with execution-based evaluation on a live SAP system.",
+   "ts": 1797968573,
+   "zh": "SAP用Nova Forge后训练ABAP专有代码模型",
+   "brief": "AWS与SAP合作，用两阶段继续预训练加监督微调，为ABAP和Ariba代码库后训练Amazon Nova 2 Lite。",
+   "why": "专有代码/语言可微调模型，企业私有知识落地有路径。",
+   "score": 7
+  },
+  {
+   "id": "https://aws.amazon.com/blogs/machine-learning/build-agentic-workflows-for-in-house-legal-teams-with-aws-quick-and-harvey/",
+   "source": "aws-ml",
+   "sourceName": "AWS 机器学习",
+   "title": "Build agentic workflows for in-house legal teams with AWS Quick and Harvey",
+   "link": "https://aws.amazon.com/blogs/machine-learning/build-agentic-workflows-for-in-house-legal-teams-with-aws-quick-and-harvey/",
+   "summary": "Learn how in-house legal teams can use the Harvey Legal AI connector in AWS Quick to get cited responses from Harvey Vaults and research knowledge sources, and combine them with business data. We walk through two agentic workflows, a cross-border tax memo and a clause review across agreements, then save the process as a reusable Skill.",
+   "ts": 1797968325,
+   "zh": "AWS Quick联合Harvey构建法务Agent工作流",
+   "brief": "介绍Harvey Legal AI连接器在AWS Quick中的用法，演示跨境税务备忘录和条款审查两个Agent工作流。",
+   "why": "法务等专业场景的Agent落地案例，可作行业参考。",
+   "score": 6
+  },
   {
    "id": "https://openai.com/index/chatgpt-financial-services-updates",
    "source": "openai",
@@ -101,6 +179,19 @@
    "brief": "Google DeepMind发布内置安全监督智能体的早期评估结果。",
    "why": "部署AI智能体的企业需关注其安全与可控性。",
    "score": 6
+  },
+  {
+   "id": "https://openai.com/index/openai-safety-cases-update",
+   "source": "openai",
+   "sourceName": "OpenAI",
+   "title": "An update on OpenAI’s approach to safety cases",
+   "link": "https://openai.com/index/openai-safety-cases-update",
+   "summary": "OpenAI uses safety cases to decide when to start or pause a training run. We explain how teams assess alignment, containment, and monitoring.",
+   "ts": 1797940800,
+   "zh": "OpenAI更新其安全案例方法",
+   "brief": "OpenAI说明如何用安全案例决定何时启动或暂停训练，涵盖对齐、遏制和监控评估。",
+   "why": "",
+   "score": 3
   },
   {
    "id": "https://arxiv.org/abs/2612.31455",
@@ -5080,19 +5171,6 @@
    "brief": "论文研究预测性信息在文本历史中的分布规律，发现其呈自相似组织。",
    "why": "",
    "score": 1
-  },
-  {
-   "id": "https://huggingface.co/blog/agentic-evals",
-   "source": "huggingface",
-   "sourceName": "Hugging Face",
-   "title": "How to build and maintain an agentic evaluation",
-   "link": "https://huggingface.co/blog/agentic-evals",
-   "summary": "",
-   "ts": 1795392000,
-   "zh": "如何构建与维护智能体评估体系",
-   "brief": "Hugging Face发布教程，讲解如何构建和维护智能体（agentic）评估。",
-   "why": "智能体上线需评估机制，可作企业AI项目治理参考。",
-   "score": 5
   }
  ]
 }
