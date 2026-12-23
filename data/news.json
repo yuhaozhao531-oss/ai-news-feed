@@ -1,11 +1,11 @@
 {
- "updated": 1798021084,
+ "updated": 1798052690,
  "sources": {
   "openai": {
    "name": "OpenAI",
    "ok": true,
    "count": 30,
-   "new": 0
+   "new": 1
   },
   "anthropic": {
    "name": "Anthropic",
@@ -28,7 +28,7 @@
   "google-ai": {
    "name": "Google AI",
    "ok": true,
-   "count": 16,
+   "count": 15,
    "new": 0
   },
   "huggingface": {
@@ -47,7 +47,7 @@
    "name": "AWS 机器学习",
    "ok": true,
    "count": 20,
-   "new": 0
+   "new": 1
   },
   "qwen": {
    "name": "通义千问",
@@ -63,6 +63,32 @@
   }
  },
  "items": [
+  {
+   "id": "https://aws.amazon.com/blogs/machine-learning/centralize-your-dashboards-in-aws-quick-with-agentic-bi-migration/",
+   "source": "aws-ml",
+   "sourceName": "AWS 机器学习",
+   "title": "Centralize your dashboards in AWS Quick with agentic BI migration",
+   "link": "https://aws.amazon.com/blogs/machine-learning/centralize-your-dashboards-in-aws-quick-with-agentic-bi-migration/",
+   "summary": "BI migration in AWS Quick rebuilds an existing Tableau or Power BI dashboard as an AWS Quick Sight analysis from a single conversation in Quick chat. Upload a file or pick one from a connected account, approve a migration plan, and get a working analysis plus a report of what was migrated, approximated, or left to finish.",
+   "ts": 1798042910,
+   "zh": "AWS Quick 推出智能体 BI 迁移功能",
+   "brief": "在 Quick chat 中通过一次对话，将 Tableau 或 Power BI 仪表板重建为 Quick Sight 分析。",
+   "why": "企业 BI 迁移成本可能大幅降低，存量报表资产可快速复用。",
+   "score": 6
+  },
+  {
+   "id": "https://openai.com/index/animating-worlds",
+   "source": "openai",
+   "sourceName": "OpenAI",
+   "title": "Animating worlds",
+   "link": "https://openai.com/index/animating-worlds",
+   "summary": "A deeper preview of how artists can use AI to create and refine fully editable animations.",
+   "ts": 1797984000,
+   "zh": "OpenAI 展示 AI 生成可编辑动画",
+   "brief": "OpenAI 发布艺术家用 AI 创建并精修完全可编辑动画的深度预览。",
+   "why": "创意内容生产流程或改变，但距企业通用落地尚远。",
+   "score": 4
+  },
   {
    "id": "https://aws.amazon.com/blogs/machine-learning/zuora-closes-the-agent-optimization-loop-turning-production-traces-for-agentic-rl-with-amazon-bedrock-agentcore-and-amazon-sagemaker-ai/",
    "source": "aws-ml",
@@ -4989,58 +5015,6 @@
    "brief": "OpenAI与思科发布面向Linux的开源运行时Shirudo，帮助团队在打补丁期间保护运行中的系统。",
    "why": "提示企业补丁窗口期的安全风险，可作为IT运维与安全合规话题。",
    "score": 5
-  },
-  {
-   "id": "https://huggingface.co/blog/allenai/robotrack",
-   "source": "huggingface",
-   "sourceName": "Hugging Face",
-   "title": "RoboTrack: Point tracking for real-world robotic manipulation",
-   "link": "https://huggingface.co/blog/allenai/robotrack",
-   "summary": "",
-   "ts": 1795454437,
-   "zh": "RoboTrack：真实机器人操作的点跟踪方法",
-   "brief": "Hugging Face发布RoboTrack，用于真实世界机器人操作场景的点跟踪研究。",
-   "why": "",
-   "score": 2
-  },
-  {
-   "id": "https://blogs.nvidia.com/blog/nvidia-technologies-holidays-2026/",
-   "source": "nvidia",
-   "sourceName": "NVIDIA",
-   "title": "Merry Making: Play, Build and Create With NVIDIA Technologies This Holiday Season",
-   "link": "https://blogs.nvidia.com/blog/nvidia-technologies-holidays-2026/",
-   "summary": "The elves don’t have to be the only ones busy in the workshop this holiday season. With the lights twinkling and the gift wrap out, it’s the perfect time to give someone — or yourself — a spark to take a hobby to the next level. For some, that means diving into a new game. […]",
-   "ts": 1795453208,
-   "zh": "英伟达假日季游戏与创作技术推荐",
-   "brief": "英伟达发布假日季内容，介绍其技术可用于游戏、创作等个人娱乐场景。",
-   "why": "",
-   "score": 1
-  },
-  {
-   "id": "https://blog.google/products-and-platforms/products/search/google-search-personal-intelligence-apps/",
-   "source": "google-ai",
-   "sourceName": "Google AI",
-   "title": "A more tailored Google Search that’s uniquely yours",
-   "link": "https://blog.google/products-and-platforms/products/search/google-search-personal-intelligence-apps/",
-   "summary": "Google Search bar with the text \"Personal Intelligence\" surrounded by the Google Wallet, Google Drive, GMail, Google Photos, Google Calendar, and Google G logo icons",
-   "ts": 1795453200,
-   "zh": "谷歌搜索推出更个性化的“个人智能”",
-   "brief": "谷歌展示带“Personal Intelligence”字样的搜索栏，关联钱包、云盘、邮箱、相册、日历等个人数据。",
-   "why": "个人数据与AI搜索结合，可引申企业知识库与数据治理话题。",
-   "score": 5
-  },
-  {
-   "id": "https://deepmind.google/blog/finding-faster-quantum-algorithms-with-agents-and-formal-verification/",
-   "source": "deepmind",
-   "sourceName": "Google DeepMind",
-   "title": "Finding faster quantum algorithms with agents and formal verification",
-   "link": "https://deepmind.google/blog/finding-faster-quantum-algorithms-with-agents-and-formal-verification/",
-   "summary": "Using agent teams and formal verification to improve quantum algorithms for fusion and chemistry.",
-   "ts": 1795453180,
-   "zh": "用智能体与形式验证寻找更快量子算法",
-   "brief": "谷歌DeepMind用智能体团队和形式验证改进用于聚变与化学的量子算法。",
-   "why": "",
-   "score": 2
   }
  ]
 }
