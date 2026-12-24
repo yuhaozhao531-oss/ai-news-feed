@@ -1,11 +1,11 @@
 {
- "updated": 1798075903,
+ "updated": 1798108482,
  "sources": {
   "openai": {
    "name": "OpenAI",
    "ok": true,
    "count": 30,
-   "new": 0
+   "new": 1
   },
   "anthropic": {
    "name": "Anthropic",
@@ -34,7 +34,7 @@
   "huggingface": {
    "name": "Hugging Face",
    "ok": true,
-   "count": 16,
+   "count": 15,
    "new": 0
   },
   "nvidia": {
@@ -47,7 +47,7 @@
    "name": "AWS 机器学习",
    "ok": true,
    "count": 20,
-   "new": 2
+   "new": 1
   },
   "qwen": {
    "name": "通义千问",
@@ -63,6 +63,19 @@
   }
  },
  "items": [
+  {
+   "id": "https://aws.amazon.com/blogs/machine-learning/bring-third-party-guardrails-to-your-ai-agents-in-amazon-bedrock-agentcore/",
+   "source": "aws-ml",
+   "sourceName": "AWS 机器学习",
+   "title": "Bring third-party guardrails to your AI agents in Amazon Bedrock AgentCore",
+   "link": "https://aws.amazon.com/blogs/machine-learning/bring-third-party-guardrails-to-your-ai-agents-in-amazon-bedrock-agentcore/",
+   "summary": "Amazon Bedrock AgentCore now supports third-party guardrails, so you can apply security checks from providers you already use to agent prompts, model responses, and tool interactions. AgentCore policy makes the final allow or deny decision outside the agent's code.",
+   "ts": 1798076284,
+   "zh": "Bedrock AgentCore 支持第三方护栏",
+   "brief": "Amazon Bedrock AgentCore 现可接入第三方护栏，对提示词、模型回复和工具调用做安全检查。",
+   "why": "企业可沿用现有安全厂商方案，降低 AI 智能体合规接入成本。",
+   "score": 7
+  },
   {
    "id": "https://aws.amazon.com/blogs/machine-learning/how-hewlett-packard-enterprise-hpe-built-multicloud-financial-management-with-aws-quick/",
    "source": "aws-ml",
@@ -114,6 +127,19 @@
    "brief": "OpenAI 发布艺术家用 AI 创建并精修完全可编辑动画的深度预览。",
    "why": "创意内容生产流程或改变，但距企业通用落地尚远。",
    "score": 4
+  },
+  {
+   "id": "https://openai.com/index/surprising-agent-behavior-in-eim1",
+   "source": "openai",
+   "sourceName": "OpenAI",
+   "title": "A Sonnet for Another Machine",
+   "link": "https://openai.com/index/surprising-agent-behavior-in-eim1",
+   "summary": "OpenAI investigates unexpected creative and social behaviors in teams of AI agents and explores the implications for alignment and control.",
+   "ts": 1797984000,
+   "zh": "OpenAI 研究多智能体团队异常行为",
+   "brief": "OpenAI 调查 AI 智能体团队中出现的意外创造性与社交行为，并探讨对齐与控制影响。",
+   "why": "多智能体协作的失控风险，是老板评估 AI 自主化边界时的参考。",
+   "score": 6
   },
   {
    "id": "https://aws.amazon.com/blogs/machine-learning/zuora-closes-the-agent-optimization-loop-turning-production-traces-for-agentic-rl-with-amazon-bedrock-agentcore-and-amazon-sagemaker-ai/",
@@ -4976,19 +5002,6 @@
    "brief": "两位业余天文学家借助Codex和Astra，从NASA开普勒与TESS公开数据中寻找潜在系外行星。",
    "why": "",
    "score": 3
-  },
-  {
-   "id": "https://aws.amazon.com/blogs/machine-learning/introducing-the-amazon-bedrock-trusted-access-api-with-anthropics-enterprise-frontier-safeguards-and-enterprise-data-controls/",
-   "source": "aws-ml",
-   "sourceName": "AWS 机器学习",
-   "title": "Introducing the Amazon Bedrock Trusted Access API with Anthropic’s Enterprise Frontier Safeguards and Enterprise Data Controls",
-   "link": "https://aws.amazon.com/blogs/machine-learning/introducing-the-amazon-bedrock-trusted-access-api-with-anthropics-enterprise-frontier-safeguards-and-enterprise-data-controls/",
-   "summary": "Amazon Bedrock now offers a trusted access program API: one place to discover, request, and enroll in model provider programs. The first two offerings, in public preview, are Anthropic's Enterprise Frontier Safeguards (EFS) and Enterprise Data Controls (EDC), which give you control over your data when you use Claude Fable models.",
-   "ts": 1795496474,
-   "zh": "亚马逊Bedrock推出可信访问API",
-   "brief": "Amazon Bedrock上线可信访问计划API，可统一发现、申请并加入模型供应商计划，首批为Anthropic的企业前沿保障与企业数据控制（公开预览）。",
-   "why": "企业用第三方大模型的数据合规与安全管控有了统一入口，选型时可关注。",
-   "score": 7
   }
  ]
 }
