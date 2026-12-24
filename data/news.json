@@ -1,16 +1,16 @@
 {
- "updated": 1798052690,
+ "updated": 1798075903,
  "sources": {
   "openai": {
    "name": "OpenAI",
    "ok": true,
    "count": 30,
-   "new": 1
+   "new": 0
   },
   "anthropic": {
    "name": "Anthropic",
    "ok": true,
-   "count": 9,
+   "count": 8,
    "new": 0
   },
   "anthropic-eng": {
@@ -28,13 +28,13 @@
   "google-ai": {
    "name": "Google AI",
    "ok": true,
-   "count": 15,
+   "count": 14,
    "new": 0
   },
   "huggingface": {
    "name": "Hugging Face",
    "ok": true,
-   "count": 20,
+   "count": 16,
    "new": 0
   },
   "nvidia": {
@@ -47,7 +47,7 @@
    "name": "AWS 机器学习",
    "ok": true,
    "count": 20,
-   "new": 1
+   "new": 2
   },
   "qwen": {
    "name": "通义千问",
@@ -63,6 +63,32 @@
   }
  },
  "items": [
+  {
+   "id": "https://aws.amazon.com/blogs/machine-learning/how-hewlett-packard-enterprise-hpe-built-multicloud-financial-management-with-aws-quick/",
+   "source": "aws-ml",
+   "sourceName": "AWS 机器学习",
+   "title": "How Hewlett Packard Enterprise (HPE) built multicloud financial management with AWS Quick",
+   "link": "https://aws.amazon.com/blogs/machine-learning/how-hewlett-packard-enterprise-hpe-built-multicloud-financial-management-with-aws-quick/",
+   "summary": "HPE's FinOps team made multicloud cost management self-service by building an AI-powered semantic layer on AWS Quick. Engineers and executives can now ask natural language questions about AWS and other cloud provider costs and get fast, trustworthy answers in seconds, instead of filing a ticket and waiting for the FinOps team.",
+   "ts": 1798070065,
+   "zh": "HPE用AWS Quick搭建多云FinOps自助分析",
+   "brief": "HPE的FinOps团队在AWS Quick上构建AI语义层，让工程师和高管用自然语言查询多云成本。",
+   "why": "多云成本管理可自助化，企业可参考降低FinOps人力与沟通成本。",
+   "score": 7
+  },
+  {
+   "id": "https://aws.amazon.com/blogs/machine-learning/seattles-inaugural-aws-quick-user-group-smarter-workdays-with-agentic-ai/",
+   "source": "aws-ml",
+   "sourceName": "AWS 机器学习",
+   "title": "Seattle’s inaugural AWS Quick User Group: smarter workdays with agentic AI",
+   "link": "https://aws.amazon.com/blogs/machine-learning/seattles-inaugural-aws-quick-user-group-smarter-workdays-with-agentic-ai/",
+   "summary": "A recap of the inaugural Seattle AWS Quick User Group meetup, where more than 120 attendees learned and built with agentic AI using AWS Quick, including a personal \"second brain\" that runs on your calendar and email and an app built and published in a single session.",
+   "ts": 1798062739,
+   "zh": "西雅图首届AWS Quick用户组活动回顾",
+   "brief": "活动吸引120余人，现场用AWS Quick构建智能体AI应用，包括个人“第二大脑”和单场发布的应用。",
+   "why": "",
+   "score": 4
+  },
   {
    "id": "https://aws.amazon.com/blogs/machine-learning/centralize-your-dashboards-in-aws-quick-with-agentic-bi-migration/",
    "source": "aws-ml",
@@ -4963,58 +4989,6 @@
    "brief": "Amazon Bedrock上线可信访问计划API，可统一发现、申请并加入模型供应商计划，首批为Anthropic的企业前沿保障与企业数据控制（公开预览）。",
    "why": "企业用第三方大模型的数据合规与安全管控有了统一入口，选型时可关注。",
    "score": 7
-  },
-  {
-   "id": "https://openai.com/business/customer-stories/intentful-dots",
-   "source": "openai",
-   "sourceName": "OpenAI",
-   "title": "How Intentful uses dots to make more time for growth",
-   "link": "https://openai.com/business/customer-stories/intentful-dots",
-   "summary": "Marina Petrova’s dot Aria helps research websites and build proposals, while proactively flagging messages and resolving issues.",
-   "ts": 1795478400,
-   "zh": "Intentful用dots为增长腾出时间",
-   "brief": "Marina Petrova的dot Aria可研究网站、生成提案，并主动标记消息和解决问题。",
-   "why": "展示AI助手替代重复性知识工作的具体场景。",
-   "score": 5
-  },
-  {
-   "id": "https://openai.com/business/customer-stories/ifood",
-   "source": "openai",
-   "sourceName": "OpenAI",
-   "title": "How iFood scales coding agents across 15,000 repositories",
-   "link": "https://openai.com/business/customer-stories/ifood",
-   "summary": "",
-   "ts": 1795478400,
-   "zh": "iFood在1.5万个代码库中扩展编码智能体",
-   "brief": "OpenAI介绍iFood如何在15000个代码仓库中规模化部署编码智能体。",
-   "why": "大规模工程提效案例，技术团队可借鉴。",
-   "score": 7
-  },
-  {
-   "id": "https://openai.com/business/customer-stories/clay-plugins-openai",
-   "source": "openai",
-   "sourceName": "OpenAI",
-   "title": "Clay helps sales teams win with Codex and ChatGPT",
-   "link": "https://openai.com/business/customer-stories/clay-plugins-openai",
-   "summary": "ChatGPT and Codex integrations help Clay’s users research deals and turn data into go-to-market plays, with GPT-6 models handling the reasoning.",
-   "ts": 1795478400,
-   "zh": "Clay用Codex与ChatGPT助力销售团队",
-   "brief": "ChatGPT与Codex集成帮助Clay用户研究交易、把数据转化为市场进入策略，由GPT-6负责推理。",
-   "why": "销售场景AI落地案例，中小企业可直接对标。",
-   "score": 7
-  },
-  {
-   "id": "https://openai.com/index/introducing-shirudo",
-   "source": "openai",
-   "sourceName": "OpenAI",
-   "title": "OpenAI and Cisco introduce Shirudo",
-   "link": "https://openai.com/index/introducing-shirudo",
-   "summary": "OpenAI and Cisco introduce Shirudo, an open-source runtime for Linux. It helps teams protect running systems while they roll out patches.",
-   "ts": 1795468800,
-   "zh": "OpenAI与思科推出开源运行时Shirudo",
-   "brief": "OpenAI与思科发布面向Linux的开源运行时Shirudo，帮助团队在打补丁期间保护运行中的系统。",
-   "why": "提示企业补丁窗口期的安全风险，可作为IT运维与安全合规话题。",
-   "score": 5
   }
  ]
 }
