@@ -1,11 +1,11 @@
 {
- "updated": 1798108482,
+ "updated": 1798138316,
  "sources": {
   "openai": {
    "name": "OpenAI",
    "ok": true,
    "count": 30,
-   "new": 1
+   "new": 0
   },
   "anthropic": {
    "name": "Anthropic",
@@ -22,13 +22,13 @@
   "deepmind": {
    "name": "Google DeepMind",
    "ok": true,
-   "count": 9,
+   "count": 7,
    "new": 0
   },
   "google-ai": {
    "name": "Google AI",
    "ok": true,
-   "count": 14,
+   "count": 10,
    "new": 0
   },
   "huggingface": {
@@ -47,7 +47,7 @@
    "name": "AWS 机器学习",
    "ok": true,
    "count": 20,
-   "new": 1
+   "new": 0
   },
   "qwen": {
    "name": "通义千问",
@@ -4937,71 +4937,6 @@
    "brief": "Hugging Face分享在单张RTX PRO 6000显卡上优化Inkling 2 Mini推理的实践。",
    "why": "",
    "score": 2
-  },
-  {
-   "id": "https://huggingface.co/blog/nvidia/microduck-obstacle-avoidance",
-   "source": "huggingface",
-   "sourceName": "Hugging Face",
-   "title": "Microduck Obstacle Avoidance: A Sim2Real Workflow with Isaac Lab and Newton",
-   "link": "https://huggingface.co/blog/nvidia/microduck-obstacle-avoidance",
-   "summary": "",
-   "ts": 1795538053,
-   "zh": "Microduck避障：基于Isaac Lab与Newton的Sim2Real流程",
-   "brief": "Hugging Face发布用Isaac Lab和Newton实现微型机器人避障的仿真到现实迁移工作流。",
-   "why": "",
-   "score": 2
-  },
-  {
-   "id": "https://blog.google/products-and-platforms/products/gemini/gemini-golden-state/",
-   "source": "google-ai",
-   "sourceName": "Google AI",
-   "title": "How Gemini is changing the game for Golden State's organization and fans.",
-   "link": "https://blog.google/products-and-platforms/products/gemini/gemini-golden-state/",
-   "summary": "Google Gemini partners with Golden State to power fan experiences and business operations for the Warriors, Valkyries, and Chase Center. See the news.",
-   "ts": 1795536000,
-   "zh": "Gemini助力金州勇士队球迷体验与运营",
-   "brief": "Google Gemini与金州勇士合作，为勇士、女武神队及大通中心提供球迷体验和业务运营支持。",
-   "why": "体育娱乐行业的AI落地案例，可作行业参考。",
-   "score": 6
-  },
-  {
-   "id": "https://deepmind.google/blog/interpreting-mass-spectra-with-google-antigravity/",
-   "source": "deepmind",
-   "sourceName": "Google DeepMind",
-   "title": "From spectrum to structure: Identifying molecules with Mass Spec Skills for Google Antigravity",
-   "link": "https://deepmind.google/blog/interpreting-mass-spectra-with-google-antigravity/",
-   "summary": "Mass Spec Skills empowers scientists using Google Antigravity to interpret tandem mass spectra.",
-   "ts": 1795525673,
-   "zh": "谷歌推出质谱分析AI技能工具",
-   "brief": "Google DeepMind发布Mass Spec Skills，助科研人员用Antigravity解读串联质谱。",
-   "why": "",
-   "score": 2
-  },
-  {
-   "id": "https://openai.com/index/gpt-6-models-demonstrate-intrinsic-protein-design-capabilities",
-   "source": "openai",
-   "sourceName": "OpenAI",
-   "title": "GPT-6 models demonstrate intrinsic protein-design capabilities",
-   "link": "https://openai.com/index/gpt-6-models-demonstrate-intrinsic-protein-design-capabilities",
-   "summary": "GPT-6 models design protein structures and sequences using reasoning and code. Lab tests found evidence of binding across five targets.",
-   "ts": 1795525200,
-   "zh": "GPT-6展现内在蛋白质设计能力",
-   "brief": "GPT-6通过推理和代码设计蛋白质结构与序列，实验室测试发现五个靶点存在结合证据。",
-   "why": "AI进入科研研发环节，提示生物医药企业关注。",
-   "score": 7
-  },
-  {
-   "id": "https://openai.com/index/searching-for-distant-planets-with-astra",
-   "source": "openai",
-   "sourceName": "OpenAI",
-   "title": "Searching for distant planets with Astra",
-   "link": "https://openai.com/index/searching-for-distant-planets-with-astra",
-   "summary": "See how two amateur astronomers used Codex and Astra to find potential exoplanets in public data from NASA’s Kepler and TESS space telescopes.",
-   "ts": 1795518000,
-   "zh": "用Astra搜寻遥远行星",
-   "brief": "两位业余天文学家借助Codex和Astra，从NASA开普勒与TESS公开数据中寻找潜在系外行星。",
-   "why": "",
-   "score": 3
   }
  ]
 }
