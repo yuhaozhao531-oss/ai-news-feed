@@ -1,5 +1,5 @@
 {
- "updated": 1798138316,
+ "updated": 1798161871,
  "sources": {
   "openai": {
    "name": "OpenAI",
@@ -34,7 +34,7 @@
   "huggingface": {
    "name": "Hugging Face",
    "ok": true,
-   "count": 15,
+   "count": 13,
    "new": 0
   },
   "nvidia": {
@@ -4911,32 +4911,6 @@
    "brief": "Hugging Face展示一个使用CUGA构建的印度语语音智能体项目。",
    "why": "",
    "score": 3
-  },
-  {
-   "id": "https://www.anthropic.com/research/migrating-api-to-rust",
-   "source": "anthropic-eng",
-   "sourceName": "Anthropic 工程博客",
-   "title": "Migrating our Messages API to Rust",
-   "link": "https://www.anthropic.com/research/migrating-api-to-rust",
-   "summary": "How we migrated our Messages API from Python to Rust.",
-   "ts": 1795564800,
-   "zh": "Anthropic将Messages API迁移至Rust",
-   "brief": "Anthropic工程博客介绍其Messages API从Python迁移到Rust的过程。",
-   "why": "",
-   "score": 2
-  },
-  {
-   "id": "https://huggingface.co/blog/inkling-2-mini-inference-hillclimb",
-   "source": "huggingface",
-   "sourceName": "Hugging Face",
-   "title": "Hill-climbing Inkling 2 Mini inference on one RTX PRO 6000",
-   "link": "https://huggingface.co/blog/inkling-2-mini-inference-hillclimb",
-   "summary": "",
-   "ts": 1795564800,
-   "zh": "单张RTX PRO 6000上的Inkling 2 Mini推理",
-   "brief": "Hugging Face分享在单张RTX PRO 6000显卡上优化Inkling 2 Mini推理的实践。",
-   "why": "",
-   "score": 2
   }
  ]
 }
