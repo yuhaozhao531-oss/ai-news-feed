@@ -1,5 +1,5 @@
 {
- "updated": 1798161871,
+ "updated": 1798195401,
  "sources": {
   "openai": {
    "name": "OpenAI",
@@ -15,9 +15,8 @@
   },
   "anthropic-eng": {
    "name": "Anthropic 工程博客",
-   "ok": true,
-   "count": 0,
-   "new": 0
+   "ok": false,
+   "error": "503 Server Error: Backend.max_conn reached for url: https://raw.githubusercontent.com/Olshansk/rss-feeds/main/feeds/feed_anthropic_engineering.xml"
   },
   "deepmind": {
    "name": "Google DeepMind",
@@ -58,11 +57,115 @@
   "arxiv": {
    "name": "arXiv cs.AI",
    "ok": true,
-   "count": 0,
-   "new": 0
+   "count": 8,
+   "new": 8
   }
  },
  "items": [
+  {
+   "id": "https://arxiv.org/abs/2612.37838",
+   "source": "arxiv",
+   "sourceName": "arXiv cs.AI",
+   "title": "Production Engineering Benchmark (PEB): Grading AI Agents on Live Production Systems",
+   "link": "https://arxiv.org/abs/2612.37838",
+   "summary": "arXiv:2612.37838v1 Announce Type: new Abstract: AI agents are increasingly used for complex, real-world engineering work. Yet current frontier benchmarks still grade them with fixed tests in frozen environments, leaving many production-grade situations unevaluated. In production engineering, an agent changes a system that is already running and serving users, ships the change through the team's release process, and makes sure it still works as production moves on. Existing live-system benchmarks focus mostly on incident response, where the agent changes production directly rather than through ",
+   "ts": 1798174800,
+   "zh": "新基准：在生产系统上评测AI智能体",
+   "brief": "arXiv发布PEB基准，用真实生产环境而非固定测试来评测AI智能体的工程能力。",
+   "why": "企业选型AI智能体时，可参考更贴近真实运维的评测标准。",
+   "score": 5
+  },
+  {
+   "id": "https://arxiv.org/abs/2612.37840",
+   "source": "arxiv",
+   "sourceName": "arXiv cs.AI",
+   "title": "The Narrative Supply Chain: Scoping Behavioral Safety Evidence Across LLM Training, Distillation, and Deployment Handoffs",
+   "link": "https://arxiv.org/abs/2612.37840",
+   "summary": "arXiv:2612.37840v1 Announce Type: new Abstract: Safety claims about the behavior of large language models (LLMs) are supported by evaluations of a specific system state, yet the systems that such claims are later used to justify keep changing: fine-tuning, distillation, prompting, tool integration, and handoffs between organizations alter the build, the operating context, or the dependencies of a claim. Safety cases, provenance records, and change management can represent these relationships but leave the LLM-specific question of when earlier evidence still supports a current claim to each org",
+   "ts": 1798174800,
+   "zh": "研究：LLM安全证据在训练与部署间失效",
+   "brief": "论文指出模型微调、蒸馏、部署后安全评估结论可能不再成立，需跨环节追踪证据。",
+   "why": "企业上线AI后模型变更需重新做安全评估，不能沿用旧结论。",
+   "score": 6
+  },
+  {
+   "id": "https://arxiv.org/abs/2612.37879",
+   "source": "arxiv",
+   "sourceName": "arXiv cs.AI",
+   "title": "Rethinking Abstraction in AI",
+   "link": "https://arxiv.org/abs/2612.37879",
+   "summary": "arXiv:2612.37879v1 Announce Type: new Abstract: As AI systems, especially foundation models, become societally impactful agents, understanding their abilities and shortcomings becomes increasingly important. Today's statistical AI often learns patterns that fail to generalize to novel contexts, prompting renewed interest in abstraction. We argue that abstraction remains a key challenge for AI meant to empower users reliably, and that progress requires critically examining what abstraction entails. Specifically, four aspects that current AI leaves implicit should become explicit objects of mode",
+   "ts": 1798174800,
+   "zh": "论文：重新思考AI的抽象与泛化能力",
+   "brief": "探讨统计式AI学到的模式难以泛化到新场景，呼吁重新审视抽象能力。",
+   "why": "",
+   "score": 3
+  },
+  {
+   "id": "https://arxiv.org/abs/2612.37911",
+   "source": "arxiv",
+   "sourceName": "arXiv cs.AI",
+   "title": "SHARP: Structured Hierarchical Agentic Reasoning for Corporate Bond Pricing",
+   "link": "https://arxiv.org/abs/2612.37911",
+   "summary": "arXiv:2612.37911v1 Announce Type: new Abstract: Corporate bond pricing is challenging due to wide variations in bond liquidity and high sensitivity to market volatility. We introduce a multi-agent LLM pipeline, SHARP, that adapts to a bond's liquidity and the prevailing market volatility in two ways: spatially, it routes through a hierarchy of pricing agents which look at trades from bonds in progressively broader cohorts, stopping when an agent's elicited confidence crosses a threshold; temporally, each agent selects its lookback window and time-decay profile based on trade density and market",
+   "ts": 1798174800,
+   "zh": "多智能体LLM流水线用于公司债定价",
+   "brief": "提出SHARP多智能体框架，按债券流动性和市场波动自适应定价。",
+   "why": "金融类企业可关注多智能体在专业定价场景的落地思路。",
+   "score": 4
+  },
+  {
+   "id": "https://arxiv.org/abs/2612.37982",
+   "source": "arxiv",
+   "sourceName": "arXiv cs.AI",
+   "title": "Glass-Box Your Compaction: Explaining and Controlling AgentWorking Memory with Graph Edits",
+   "link": "https://arxiv.org/abs/2612.37982",
+   "summary": "arXiv:2612.37982v1 Announce Type: new Abstract: Existing context compaction methods for agents remove or reorganize interaction histories to reduce computational cost while preserving task success as far as possible. However, these methods are primarily evaluated by context length and task success rates, without explicitly describing information retention, removal, and merging. This limits our ability to explain compaction outcomes and control information selection. We represent histories as graphs to control compaction and trace what different methods retain, remove, merge, or rewrite. A risk",
+   "ts": 1798174800,
+   "zh": "可解释的智能体记忆压缩方法",
+   "brief": "提出用图编辑解释并控制智能体上下文压缩，兼顾成本与任务成功率。",
+   "why": "",
+   "score": 3
+  },
+  {
+   "id": "https://arxiv.org/abs/2612.38007",
+   "source": "arxiv",
+   "sourceName": "arXiv cs.AI",
+   "title": "Where Does the Error Live? A Three-Level Framework for Evaluating Multi-Agent Workflows in Production",
+   "link": "https://arxiv.org/abs/2612.38007",
+   "summary": "arXiv:2612.38007v1 Announce Type: new Abstract: Agents that recommend under uncertainty, in medical triage, incident response, security operations, produce outputs whose correctness is revealed only when a human resolves the case. We present a three-level evaluation framework that exploits this structure: resolution records, generated as a byproduct of normal operations, serve as free ground truth requiring no labeling effort. Deployed on a large infrastructure diagnostic workflow, which comprises more than 90 steps and 70 individual agents, processing hundreds of incidents weekly, the framewo",
+   "ts": 1798174800,
+   "zh": "多智能体工作流生产环境三层评估框架",
+   "brief": "针对医疗分诊、故障响应等场景，提出定位错误来源的三层评估框架。",
+   "why": "企业部署多智能体流程时，可用分层方法定位出错环节。",
+   "score": 5
+  },
+  {
+   "id": "https://arxiv.org/abs/2612.38017",
+   "source": "arxiv",
+   "sourceName": "arXiv cs.AI",
+   "title": "Small Language Models as Autonomous Operational Agents",
+   "link": "https://arxiv.org/abs/2612.38017",
+   "summary": "arXiv:2612.38017v1 Announce Type: new Abstract: Small language models are usually cast as executors inside agentic systems: they call tools, follow procedures, and defer anything hard to a frontier model. We ask whether an 8B model can instead hold the \\emph{planning} role in a production incident-response pipeline, for a domain absent from public pretraining corpora. Our method combines continued pretraining over roughly 100{,}000 internal domain documents with Reinforcement Learning with Verifiable Rewards (RLVR) via GRPO against a reference-grounded judge, preceded by a diagnostic establish",
+   "ts": 1798174800,
+   "zh": "8B小模型可独立承担运维规划角色",
+   "brief": "研究显示8B小模型能在生产故障响应中担任规划角色，而非仅做执行。",
+   "why": "小模型可降低企业AI部署成本，值得评估替代大模型的场景。",
+   "score": 6
+  },
+  {
+   "id": "https://arxiv.org/abs/2612.38033",
+   "source": "arxiv",
+   "sourceName": "arXiv cs.AI",
+   "title": "Beyond Markup: Interactivity-Aware DOM Filtering for LLM-Based Web Agents",
+   "link": "https://arxiv.org/abs/2612.38033",
+   "summary": "arXiv:2612.38033v1 Announce Type: new Abstract: Web agents based on large language models (LLMs) commonly perceive user interfaces (UIs) through Document Object Model (DOM) snapshots, which enable agent task success rates comparable to those achieved with screenshots. Unlike the rendered UI, however, the DOM also encodes elements that a user cannot perceive or interact with, such as hidden modals or disabled controls. As LLMs are sensitive to irrelevant context, such elements might add noise, whilst certainly inflating snapshot size and, consequently, token costs and latency. We define a preco",
+   "ts": 1798174800,
+   "zh": "面向网页智能体的交互感知DOM过滤",
+   "brief": "提出过滤DOM快照中非交互元素的方法，提升LLM网页智能体效率。",
+   "why": "",
+   "score": 2
+  },
   {
    "id": "https://aws.amazon.com/blogs/machine-learning/bring-third-party-guardrails-to-your-ai-agents-in-amazon-bedrock-agentcore/",
    "source": "aws-ml",
@@ -4898,19 +5001,6 @@
    "brief": "Hugging Face发布文章，探讨科学家在AI智能体应用上划定的界限。",
    "why": "帮老板理解AI智能体能力边界与风险预期。",
    "score": 5
-  },
-  {
-   "id": "https://huggingface.co/blog/ibm-research/an-indic-voice-agent-with-cuga",
-   "source": "huggingface",
-   "sourceName": "Hugging Face",
-   "title": "An Indic Voice Agent with CUGA",
-   "link": "https://huggingface.co/blog/ibm-research/an-indic-voice-agent-with-cuga",
-   "summary": "",
-   "ts": 1795602129,
-   "zh": "基于CUGA的印度语语音智能体",
-   "brief": "Hugging Face展示一个使用CUGA构建的印度语语音智能体项目。",
-   "why": "",
-   "score": 3
   }
  ]
 }
