@@ -1,5 +1,5 @@
 {
- "updated": 1798195401,
+ "updated": 1798224381,
  "sources": {
   "openai": {
    "name": "OpenAI",
@@ -15,13 +15,14 @@
   },
   "anthropic-eng": {
    "name": "Anthropic 工程博客",
-   "ok": false,
-   "error": "503 Server Error: Backend.max_conn reached for url: https://raw.githubusercontent.com/Olshansk/rss-feeds/main/feeds/feed_anthropic_engineering.xml"
+   "ok": true,
+   "count": 0,
+   "new": 0
   },
   "deepmind": {
    "name": "Google DeepMind",
    "ok": true,
-   "count": 7,
+   "count": 6,
    "new": 0
   },
   "google-ai": {
@@ -58,7 +59,7 @@
    "name": "arXiv cs.AI",
    "ok": true,
    "count": 8,
-   "new": 8
+   "new": 0
   }
  },
  "items": [
