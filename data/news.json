@@ -1,5 +1,5 @@
 {
- "updated": 1798279950,
+ "updated": 1798306962,
  "sources": {
   "openai": {
    "name": "OpenAI",
@@ -59,7 +59,7 @@
    "name": "arXiv cs.AI",
    "ok": true,
    "count": 8,
-   "new": 8
+   "new": 0
   }
  },
  "items": [
@@ -4937,32 +4937,6 @@
    "brief": "Hugging Face发布文章，介绍在AWS Trainium3芯片上运行LTX-2.5模型生成视频。",
    "why": "自研芯片跑视频生成，提示企业关注推理算力成本与替代方案。",
    "score": 5
-  },
-  {
-   "id": "https://blogs.nvidia.com/blog/geforce-now-thursday-community-war-thunder-reward/",
-   "source": "nvidia",
-   "sourceName": "NVIDIA",
-   "title": "Come for the Games, Stay for the Community With GeForce NOW",
-   "link": "https://blogs.nvidia.com/blog/geforce-now-thursday-community-war-thunder-reward/",
-   "summary": "Good games bring people together. This GFN Thursday, GeForce NOW is celebrating the members, creators and community moderators who turn every session into something worth sharing. From friendships formed in online lobbies to new worlds explored on everyday devices, GeForce NOW Ambassadors share their reasons to love cloud gaming. Those ready to find their own […]",
-   "ts": 1795701622,
-   "zh": "GeForce NOW 社区与大使计划宣传",
-   "brief": "NVIDIA 介绍 GeForce NOW 云游戏平台的社区成员、创作者与版主故事。",
-   "why": "",
-   "score": 1
-  },
-  {
-   "id": "https://huggingface.co/blog/ggml-org/llamacpp-amd-bench",
-   "source": "huggingface",
-   "sourceName": "Hugging Face",
-   "title": "Introducing the llama.cpp benchmark dashboard for AMD Ryzen and Radeon",
-   "link": "https://huggingface.co/blog/ggml-org/llamacpp-amd-bench",
-   "summary": "",
-   "ts": 1795693037,
-   "zh": "llama.cpp 推出 AMD 平台基准测试面板",
-   "brief": "Hugging Face 发布面向 AMD Ryzen 与 Radeon 的 llama.cpp 性能基准看板。",
-   "why": "",
-   "score": 3
   }
  ]
 }
