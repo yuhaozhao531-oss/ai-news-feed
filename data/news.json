@@ -1,5 +1,5 @@
 {
- "updated": 1798224381,
+ "updated": 1798247761,
  "sources": {
   "openai": {
    "name": "OpenAI",
@@ -4976,32 +4976,6 @@
    "brief": "论文分析 GUI 智能体在界面动态变化时动作失效的时序原因。",
    "why": "",
    "score": 3
-  },
-  {
-   "id": "https://huggingface.co/blog/training-swarms",
-   "source": "huggingface",
-   "sourceName": "Hugging Face",
-   "title": "Swarms, Flocks, Gangs: How to build, train, and evaluate multi-agent systems",
-   "link": "https://huggingface.co/blog/training-swarms",
-   "summary": "",
-   "ts": 1795651200,
-   "zh": "如何构建、训练与评估多智能体系统",
-   "brief": "Hugging Face 文章介绍群体式多智能体系统的构建、训练与评估方法。",
-   "why": "多智能体是落地热点，可作科普素材。",
-   "score": 6
-  },
-  {
-   "id": "https://huggingface.co/blog/allenai/where-scientists-draw-the-line-on-ai-agents",
-   "source": "huggingface",
-   "sourceName": "Hugging Face",
-   "title": "Where scientists draw the line on AI agents",
-   "link": "https://huggingface.co/blog/allenai/where-scientists-draw-the-line-on-ai-agents",
-   "summary": "",
-   "ts": 1795632775,
-   "zh": "科学家为AI智能体划定边界",
-   "brief": "Hugging Face发布文章，探讨科学家在AI智能体应用上划定的界限。",
-   "why": "帮老板理解AI智能体能力边界与风险预期。",
-   "score": 5
   }
  ]
 }
