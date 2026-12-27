@@ -1,5 +1,5 @@
 {
- "updated": 1798378189,
+ "updated": 1798401060,
  "sources": {
   "openai": {
    "name": "OpenAI",
@@ -22,8 +22,8 @@
   "deepmind": {
    "name": "Google DeepMind",
    "ok": true,
-   "count": 6,
-   "new": 0
+   "count": 7,
+   "new": 1
   },
   "google-ai": {
    "name": "Google AI",
@@ -63,6 +63,19 @@
   }
  },
  "items": [
+  {
+   "id": "https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini/",
+   "source": "deepmind",
+   "sourceName": "Google DeepMind",
+   "title": "Dedicated cryptanalysis safeguards for Gemini",
+   "link": "https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini/",
+   "summary": "",
+   "ts": 1798383031,
+   "zh": "Gemini新增专用密码分析安全防护",
+   "brief": "Google DeepMind为Gemini部署专门的密码分析安全防护措施。",
+   "why": "",
+   "score": 3
+  },
   {
    "id": "https://arxiv.org/abs/2612.39780",
    "source": "arxiv",
