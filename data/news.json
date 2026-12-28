@@ -1,10 +1,10 @@
 {
- "updated": 1798401060,
+ "updated": 1798420599,
  "sources": {
   "openai": {
    "name": "OpenAI",
    "ok": true,
-   "count": 30,
+   "count": 29,
    "new": 0
   },
   "anthropic": {
@@ -23,7 +23,7 @@
    "name": "Google DeepMind",
    "ok": true,
    "count": 7,
-   "new": 1
+   "new": 0
   },
   "google-ai": {
    "name": "Google AI",
@@ -4820,19 +4820,6 @@
    "brief": "创始人Shawn Thornton用dot协调任务与跟进，帮小团队服务客户并开发SecuriNav。",
    "why": "小企业用AI智能体提效的真实案例，适合讲给老板听。",
    "score": 7
-  },
-  {
-   "id": "https://huggingface.co/blog/agent-evals-on-the-hub",
-   "source": "huggingface",
-   "sourceName": "Hugging Face",
-   "title": "Evaluating agents entirely on the Hub",
-   "link": "https://huggingface.co/blog/agent-evals-on-the-hub",
-   "summary": "",
-   "ts": 1795824000,
-   "zh": "在Hub上完整评估AI代理",
-   "brief": "Hugging Face介绍如何在Hub平台上对AI代理进行端到端评估。",
-   "why": "",
-   "score": 3
   }
  ]
 }
