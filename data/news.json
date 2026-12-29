@@ -1,10 +1,10 @@
 {
- "updated": 1798528694,
+ "updated": 1798564868,
  "sources": {
   "openai": {
    "name": "OpenAI",
    "ok": true,
-   "count": 24,
+   "count": 23,
    "new": 0
   },
   "anthropic": {
@@ -22,19 +22,19 @@
   "deepmind": {
    "name": "Google DeepMind",
    "ok": true,
-   "count": 7,
+   "count": 6,
    "new": 0
   },
   "google-ai": {
    "name": "Google AI",
    "ok": true,
-   "count": 11,
+   "count": 9,
    "new": 0
   },
   "huggingface": {
    "name": "Hugging Face",
    "ok": true,
-   "count": 11,
+   "count": 9,
    "new": 0
   },
   "nvidia": {
@@ -47,7 +47,7 @@
    "name": "AWS 机器学习",
    "ok": true,
    "count": 20,
-   "new": 0
+   "new": 2
   },
   "qwen": {
    "name": "通义千问",
@@ -63,6 +63,32 @@
   }
  },
  "items": [
+  {
+   "id": "https://aws.amazon.com/blogs/machine-learning/reuse-layer-what-compounds-when-ai-engineers-leave-the-room/",
+   "source": "aws-ml",
+   "sourceName": "AWS 机器学习",
+   "title": "Reuse Layer: What compounds when AI engineers leave the room",
+   "link": "https://aws.amazon.com/blogs/machine-learning/reuse-layer-what-compounds-when-ai-engineers-leave-the-room/",
+   "summary": "When forward-deployed AI engineers rotate off, the prompts, pipelines, and reviews they tuned leave with them. This post lays out the architecture of a Reuse Layer, a governed catalog that ingests, enriches, and surfaces validated building blocks by intent, so both engineers and AI agents can find, trust, and reuse what already exists.",
+   "ts": 1798563124,
+   "zh": "复用层：AI工程师离开后什么能沉淀",
+   "brief": "AWS博客介绍Reuse Layer架构，用受治理的目录沉淀经校验的提示词、流水线和评审，供工程师与AI代理按意图检索复用。",
+   "why": "AI能力随人流失是中小企业通病，可讲如何把经验资产化。",
+   "score": 7
+  },
+  {
+   "id": "https://aws.amazon.com/blogs/machine-learning/no-human-no-browser-no-problem-governed-model-access-with-amazon-bedrock-agentcore/",
+   "source": "aws-ml",
+   "sourceName": "AWS 机器学习",
+   "title": "No human, no browser, no problem: governed model access with Amazon Bedrock AgentCore",
+   "link": "https://aws.amazon.com/blogs/machine-learning/no-human-no-browser-no-problem-governed-model-access-with-amazon-bedrock-agentcore/",
+   "summary": "Coding agents increasingly run unattended, with no human present to complete a browser sign-in. This post shows how to give each agent its own short-lived, revocable machine identity and governed access to models through Amazon Bedrock AgentCore gateway inference targets, using the OAuth 2.0 client credentials grant.",
+   "ts": 1798563005,
+   "zh": "无人值守代理的受治理模型访问",
+   "brief": "AWS博客演示为无人值守编码代理分配短期可撤销机器身份，通过Bedrock AgentCore网关受治理访问模型，使用OAuth 2.0客户端。",
+   "why": "代理自动化的权限与审计问题，是老板关心的安全合规点。",
+   "score": 6
+  },
   {
    "id": "https://aws.amazon.com/blogs/machine-learning/how-wex-built-a-shared-identity-aware-mcp-gateway-for-people-and-agents-with-amazon-bedrock-agentcore/",
    "source": "aws-ml",
