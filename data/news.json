@@ -1,10 +1,10 @@
 {
- "updated": 1798564868,
+ "updated": 1798587867,
  "sources": {
   "openai": {
    "name": "OpenAI",
    "ok": true,
-   "count": 23,
+   "count": 21,
    "new": 0
   },
   "anthropic": {
@@ -22,14 +22,14 @@
   "deepmind": {
    "name": "Google DeepMind",
    "ok": true,
-   "count": 6,
+   "count": 4,
    "new": 0
   },
   "google-ai": {
    "name": "Google AI",
    "ok": true,
    "count": 9,
-   "new": 0
+   "new": 2
   },
   "huggingface": {
    "name": "Hugging Face",
@@ -47,7 +47,7 @@
    "name": "AWS 机器学习",
    "ok": true,
    "count": 20,
-   "new": 2
+   "new": 0
   },
   "qwen": {
    "name": "通义千问",
@@ -88,6 +88,32 @@
    "brief": "AWS博客演示为无人值守编码代理分配短期可撤销机器身份，通过Bedrock AgentCore网关受治理访问模型，使用OAuth 2.0客户端。",
    "why": "代理自动化的权限与审计问题，是老板关心的安全合规点。",
    "score": 6
+  },
+  {
+   "id": "https://blog.google/innovation-and-ai/technology/ai/google-announcements-recap-2026/",
+   "source": "google-ai",
+   "sourceName": "Google AI",
+   "title": "60 of our biggest announcements in 2026",
+   "link": "https://blog.google/innovation-and-ai/technology/ai/google-announcements-recap-2026/",
+   "summary": "Large cream 2026 over a dark grid of animated 3D colored blocks displaying Google product, hardware, and AI launch visuals",
+   "ts": 1798556400,
+   "zh": "谷歌2026年60项重大发布汇总",
+   "brief": "谷歌发布2026年全年60项重大公告的汇总盘点。",
+   "why": "可作年度AI趋势素材，帮老板看清大厂布局方向。",
+   "score": 6
+  },
+  {
+   "id": "https://blog.google/innovation-and-ai/technology/ai/google-ai-updates-december-2026/",
+   "source": "google-ai",
+   "sourceName": "Google AI",
+   "title": "The latest AI news we announced in December 2026",
+   "link": "https://blog.google/innovation-and-ai/technology/ai/google-ai-updates-december-2026/",
+   "summary": "Curved arc highlighting Frontier & creative models above cards for Gemini Titanium, Nano Banana 3, and Lyria 4 on light blue.",
+   "ts": 1798556400,
+   "zh": "谷歌2026年12月AI新品汇总",
+   "brief": "谷歌公布12月AI动态，涉及Gemini Titanium、Nano Banana 3、Lyria 4等模型。",
+   "why": "新模型能力更新，可评估企业内容与创意场景可用性。",
+   "score": 7
   },
   {
    "id": "https://aws.amazon.com/blogs/machine-learning/how-wex-built-a-shared-identity-aware-mcp-gateway-for-people-and-agents-with-amazon-bedrock-agentcore/",
