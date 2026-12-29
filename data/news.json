@@ -1,16 +1,16 @@
 {
- "updated": 1798497381,
+ "updated": 1798528694,
  "sources": {
   "openai": {
    "name": "OpenAI",
    "ok": true,
-   "count": 25,
+   "count": 24,
    "new": 0
   },
   "anthropic": {
    "name": "Anthropic",
    "ok": true,
-   "count": 8,
+   "count": 6,
    "new": 0
   },
   "anthropic-eng": {
@@ -29,12 +29,12 @@
    "name": "Google AI",
    "ok": true,
    "count": 11,
-   "new": 1
+   "new": 0
   },
   "huggingface": {
    "name": "Hugging Face",
    "ok": true,
-   "count": 13,
+   "count": 11,
    "new": 0
   },
   "nvidia": {
@@ -47,7 +47,7 @@
    "name": "AWS 机器学习",
    "ok": true,
    "count": 20,
-   "new": 3
+   "new": 0
   },
   "qwen": {
    "name": "通义千问",
