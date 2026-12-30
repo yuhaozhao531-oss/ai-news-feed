@@ -1,5 +1,5 @@
 {
- "updated": 1798612941,
+ "updated": 1798650339,
  "sources": {
   "openai": {
    "name": "OpenAI",
@@ -22,19 +22,19 @@
   "deepmind": {
    "name": "Google DeepMind",
    "ok": true,
-   "count": 4,
+   "count": 3,
    "new": 0
   },
   "google-ai": {
    "name": "Google AI",
    "ok": true,
-   "count": 9,
+   "count": 8,
    "new": 0
   },
   "huggingface": {
    "name": "Hugging Face",
    "ok": true,
-   "count": 8,
+   "count": 7,
    "new": 0
   },
   "nvidia": {
@@ -47,7 +47,7 @@
    "name": "AWS 机器学习",
    "ok": true,
    "count": 20,
-   "new": 0
+   "new": 2
   },
   "qwen": {
    "name": "通义千问",
@@ -63,6 +63,32 @@
   }
  },
  "items": [
+  {
+   "id": "https://aws.amazon.com/blogs/machine-learning/dropbox-transforms-product-launch-process-with-aws-quick/",
+   "source": "aws-ml",
+   "sourceName": "AWS 机器学习",
+   "title": "Dropbox transforms product launch process with AWS Quick",
+   "link": "https://aws.amazon.com/blogs/machine-learning/dropbox-transforms-product-launch-process-with-aws-quick/",
+   "summary": "Learn how Dropbox used AWS Quick to automate product launch readiness. The Launch Readiness Content Orchestration Platform (LRCOP) replaces a 40-hour manual process of compiling release notes, FAQs, and support guides from more than 20 systems with an AI pipeline built on AWS Quick Flows and Knowledge Bases that non-technical teams own.",
+   "ts": 1798648367,
+   "zh": "Dropbox用AWS Quick自动化产品发布流程",
+   "brief": "Dropbox用AWS Quick构建AI流水线，将40小时人工发布准备流程自动化。",
+   "why": "AI可替代重复性文档工作，中小企业可借鉴降本提效。",
+   "score": 8
+  },
+  {
+   "id": "https://aws.amazon.com/blogs/machine-learning/from-first-sign-in-to-working-app-aws-quick-user-group-bengaluru/",
+   "source": "aws-ml",
+   "sourceName": "AWS 机器学习",
+   "title": "From first sign-in to working app: AWS Quick User Group – Bengaluru",
+   "link": "https://aws.amazon.com/blogs/machine-learning/from-first-sign-in-to-working-app-aws-quick-user-group-bengaluru/",
+   "summary": "Recap of the first AWS Quick User Group meetup in India and the APAC region, held in Bengaluru on October 13, 2026. Ninety-nine attendees, most seeing agentic AI for the first time, each built a working app in one afternoon. See how a consultant uses AWS Quick each week, what beginners built, and how to start with the free web version and the self-paced workshop.",
+   "ts": 1798648252,
+   "zh": "AWS Quick用户组班加罗尔首场活动回顾",
+   "brief": "印度及亚太首场AWS Quick用户组活动，99人一下午各自做出可用应用。",
+   "why": "说明AI应用开发门槛已低，企业可让员工快速上手。",
+   "score": 6
+  },
   {
    "id": "https://aws.amazon.com/blogs/machine-learning/reuse-layer-what-compounds-when-ai-engineers-leave-the-room/",
    "source": "aws-ml",
@@ -4807,97 +4833,6 @@
    "brief": "AWS介绍在SageMaker上微调LLM时用开源工具追踪FLOPs，生成合规审计文档。",
    "why": "欧盟AI法案合规是企业出海与AI治理的实操要点",
    "score": 8
-  },
-  {
-   "id": "https://blog.google/innovation-and-ai/technology/developers-tools/google-antigravity-varun-mohan/",
-   "source": "google-ai",
-   "sourceName": "Google AI",
-   "title": "How agents are reshaping software engineering",
-   "link": "https://blog.google/innovation-and-ai/technology/developers-tools/google-antigravity-varun-mohan/",
-   "summary": "Portrait of Google Antigravity lead Varun Mohan smiling outdoors, wearing glasses and a dark green knit polo shirt.",
-   "ts": 1796058000,
-   "zh": "智能体如何重塑软件工程",
-   "brief": "Google发布文章，介绍智能体对软件工程流程的重塑及Antigravity项目负责人观点。",
-   "why": "研发团队提效与组织变革的参考素材",
-   "score": 6
-  },
-  {
-   "id": "https://huggingface.co/blog/allenai/olmicro",
-   "source": "huggingface",
-   "sourceName": "Hugging Face",
-   "title": "Introducing Olmicro: Small, efficient hybrid models built in the open",
-   "link": "https://huggingface.co/blog/allenai/olmicro",
-   "summary": "",
-   "ts": 1796055459,
-   "zh": "Olmicro：开源构建的小型高效混合模型",
-   "brief": "Hugging Face发布Olmicro系列小型高效混合模型，以开放方式构建。",
-   "why": "小模型降低企业私有化部署成本",
-   "score": 6
-  },
-  {
-   "id": "https://huggingface.co/blog/ibm-granite/granite-docling-v2-compact-vision-language-models",
-   "source": "huggingface",
-   "sourceName": "Hugging Face",
-   "title": "Granite Docling V2: Compact Vision-Language Models for End-to-End Document Conversion",
-   "link": "https://huggingface.co/blog/ibm-granite/granite-docling-v2-compact-vision-language-models",
-   "summary": "",
-   "ts": 1796051401,
-   "zh": "Granite Docling V2：端到端文档转换的紧凑视觉语言模型",
-   "brief": "Hugging Face发布Granite Docling V2，用紧凑视觉语言模型实现端到端文档转换。",
-   "why": "文档数字化可低成本落地，适合企业知识库与流程自动化场景。",
-   "score": 6
-  },
-  {
-   "id": "https://blog.google/products-and-platforms/products/search/search-services-history-controls/",
-   "source": "google-ai",
-   "sourceName": "Google AI",
-   "title": "We're rolling out a new model training control for Search Services History.",
-   "link": "https://blog.google/products-and-platforms/products/search/search-services-history-controls/",
-   "summary": "Manage your Google data with a new setting that lets you opt out of AI training while keeping your Search, Maps, and Shopping history. Update yours.",
-   "ts": 1796050800,
-   "zh": "谷歌推出搜索历史AI训练控制开关",
-   "brief": "谷歌新增设置，用户可退出AI训练同时保留搜索、地图和购物历史。",
-   "why": "数据合规与AI训练边界受关注，可作企业数据治理话题。",
-   "score": 6
-  },
-  {
-   "id": "https://huggingface.co/blog/nvidia/autofa",
-   "source": "huggingface",
-   "sourceName": "Hugging Face",
-   "title": "AutoFA: Towards Targeted AI Improvement",
-   "link": "https://huggingface.co/blog/nvidia/autofa",
-   "summary": "",
-   "ts": 1796046970,
-   "zh": "AutoFA：面向定向AI改进的方法",
-   "brief": "Hugging Face发布AutoFA，介绍一种面向定向AI改进的技术方法。",
-   "why": "",
-   "score": 3
-  },
-  {
-   "id": "https://huggingface.co/blog/Arm/edge-ai-in-wonderland",
-   "source": "huggingface",
-   "sourceName": "Hugging Face",
-   "title": "Edge AI in wonderland",
-   "link": "https://huggingface.co/blog/Arm/edge-ai-in-wonderland",
-   "summary": "",
-   "ts": 1796037392,
-   "zh": "边缘AI的奇幻之旅",
-   "brief": "Hugging Face发布博客文章，标题为Edge AI in wonderland。",
-   "why": "",
-   "score": 2
-  },
-  {
-   "id": "https://openai.com/business/customer-stories/netomi-2026",
-   "source": "openai",
-   "sourceName": "OpenAI",
-   "title": "Netomi unlocks the agentic web for the enterprise",
-   "link": "https://openai.com/business/customer-stories/netomi-2026",
-   "summary": "Netomi’s Agentic Digital Experience Studio uses OpenAI’s frontier intelligence to shape a brand’s digital world as each customer explores it.",
-   "ts": 1796025600,
-   "zh": "Netomi用OpenAI打造企业智能体数字体验",
-   "brief": "Netomi的Agentic Digital Experience Studio基于OpenAI前沿智能构建品牌数字体验。",
-   "why": "企业客服与营销智能体落地案例，可作行业参考。",
-   "score": 7
   }
  ]
 }
