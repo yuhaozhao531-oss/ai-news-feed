@@ -1,16 +1,16 @@
 {
- "updated": 1798587867,
+ "updated": 1798612941,
  "sources": {
   "openai": {
    "name": "OpenAI",
    "ok": true,
-   "count": 21,
+   "count": 19,
    "new": 0
   },
   "anthropic": {
    "name": "Anthropic",
    "ok": true,
-   "count": 6,
+   "count": 5,
    "new": 0
   },
   "anthropic-eng": {
@@ -29,12 +29,12 @@
    "name": "Google AI",
    "ok": true,
    "count": 9,
-   "new": 2
+   "new": 0
   },
   "huggingface": {
    "name": "Hugging Face",
    "ok": true,
-   "count": 9,
+   "count": 8,
    "new": 0
   },
   "nvidia": {
@@ -4897,32 +4897,6 @@
    "zh": "Netomi用OpenAI打造企业智能体数字体验",
    "brief": "Netomi的Agentic Digital Experience Studio基于OpenAI前沿智能构建品牌数字体验。",
    "why": "企业客服与营销智能体落地案例，可作行业参考。",
-   "score": 7
-  },
-  {
-   "id": "https://openai.com/index/people-must-remain-in-control-of-the-future",
-   "source": "openai",
-   "sourceName": "OpenAI",
-   "title": "People must remain in control of the future",
-   "link": "https://openai.com/index/people-must-remain-in-control-of-the-future",
-   "summary": "OpenAI proposes a starting point for shared AI safety standards to help ensure people remain in control as AI becomes more capable.",
-   "ts": 1795996800,
-   "zh": "OpenAI提出共享AI安全标准起点",
-   "brief": "OpenAI提出共享AI安全标准的起点方案，确保AI能力提升时人仍掌握控制权。",
-   "why": "AI安全与治理风向，影响企业合规预期与采购决策。",
-   "score": 7
-  },
-  {
-   "id": "https://openai.com/business/customer-stories/smart-biz-it-dots",
-   "source": "openai",
-   "sourceName": "OpenAI",
-   "title": "Smart Biz iT builds a cyber coach for small businesses with dots",
-   "link": "https://openai.com/business/customer-stories/smart-biz-it-dots",
-   "summary": "Founder Shawn Thornton’s dot coordinates tasks and follow-ups and catches issues, helping his small team serve clients while developing SecuriNav.",
-   "ts": 1795996800,
-   "zh": "Smart Biz iT用dots为小企业打造网络教练",
-   "brief": "创始人Shawn Thornton用dot协调任务与跟进，帮小团队服务客户并开发SecuriNav。",
-   "why": "小企业用AI智能体提效的真实案例，适合讲给老板听。",
    "score": 7
   }
  ]
