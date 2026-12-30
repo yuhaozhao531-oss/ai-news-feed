@@ -1,5 +1,5 @@
 {
- "updated": 1798650339,
+ "updated": 1798674137,
  "sources": {
   "openai": {
    "name": "OpenAI",
@@ -22,7 +22,7 @@
   "deepmind": {
    "name": "Google DeepMind",
    "ok": true,
-   "count": 3,
+   "count": 2,
    "new": 0
   },
   "google-ai": {
@@ -63,6 +63,32 @@
   }
  },
  "items": [
+  {
+   "id": "https://aws.amazon.com/blogs/machine-learning/amazon-sagemaker-optimized-generative-ai-inference-recommendations-are-now-available-on-your-amazon-sagemaker-hyperpod-clusters/",
+   "source": "aws-ml",
+   "sourceName": "AWS 机器学习",
+   "title": "Amazon SageMaker Optimized Generative AI inference recommendations are now available on your Amazon SageMaker HyperPod clusters",
+   "link": "https://aws.amazon.com/blogs/machine-learning/amazon-sagemaker-optimized-generative-ai-inference-recommendations-are-now-available-on-your-amazon-sagemaker-hyperpod-clusters/",
+   "summary": "Amazon SageMaker AI inference recommendations now run on your Amazon SageMaker HyperPod clusters. A recommendation job benchmarks candidate serving configurations on a node it adds to your cluster, against your own traffic, and returns a ranked, deployment-ready Kubernetes manifest for each one.",
+   "ts": 1798673418,
+   "zh": "SageMaker推理推荐支持HyperPod集群",
+   "brief": "SageMaker AI推理推荐功能现可在HyperPod集群上运行，用自有流量压测并输出排序后的K8s部署清单。",
+   "why": "自建推理集群的企业可降低选型试错成本，但偏技术运维。",
+   "score": 5
+  },
+  {
+   "id": "https://aws.amazon.com/blogs/machine-learning/how-senpex-built-a-logistics-mcp-server-on-amazon-bedrock-agentcore/",
+   "source": "aws-ml",
+   "sourceName": "AWS 机器学习",
+   "title": "How Senpex built a logistics MCP server on Amazon Bedrock AgentCore",
+   "link": "https://aws.amazon.com/blogs/machine-learning/how-senpex-built-a-logistics-mcp-server-on-amazon-bedrock-agentcore/",
+   "summary": "Senpex, a last-mile delivery platform across the US and Canada, built a self-serve logistics agent on Amazon Bedrock AgentCore. Dispatchers now query live operational data in plain language, often in under 60 seconds, and driver performance reports generate automatically. See how New Math Data built the MCP server.",
+   "ts": 1798658783,
+   "zh": "Senpex基于AgentCore搭建物流MCP服务",
+   "brief": "Senpex用Amazon Bedrock AgentCore构建自助物流智能体，调度员用自然语言查实时数据，60秒内出结果。",
+   "why": "物流等中小企业可参考的智能体落地案例，适合讲降本提效。",
+   "score": 8
+  },
   {
    "id": "https://aws.amazon.com/blogs/machine-learning/dropbox-transforms-product-launch-process-with-aws-quick/",
    "source": "aws-ml",
@@ -4807,32 +4833,6 @@
    "brief": "arXiv论文研究测试时学习让智能体自我改进后，经验究竟改变了什么并如何修复。",
    "why": "",
    "score": 2
-  },
-  {
-   "id": "https://huggingface.co/blog/huggingface/state-of-os-hf-fall-2026",
-   "source": "huggingface",
-   "sourceName": "Hugging Face",
-   "title": "State of Open Source on Hugging Face: Fall 2026",
-   "link": "https://huggingface.co/blog/huggingface/state-of-os-hf-fall-2026",
-   "summary": "",
-   "ts": 1796076902,
-   "zh": "Hugging Face开源生态现状报告（2026年秋）",
-   "brief": "Hugging Face发布2026年秋季开源生态现状报告。",
-   "why": "开源模型生态趋势可作企业选型参考",
-   "score": 6
-  },
-  {
-   "id": "https://aws.amazon.com/blogs/machine-learning/navigating-eu-ai-act-requirements-for-llm-fine-tuning-on-amazon-sagemaker-ai/",
-   "source": "aws-ml",
-   "sourceName": "AWS 机器学习",
-   "title": "Navigating EU AI Act requirements for LLM fine-tuning on Amazon SageMaker AI",
-   "link": "https://aws.amazon.com/blogs/machine-learning/navigating-eu-ai-act-requirements-for-llm-fine-tuning-on-amazon-sagemaker-ai/",
-   "summary": "In this post, we show you how to set up FLOPs tracking during LLM fine-tuning using the open source Fine-Tuning FLOPs Meter toolkit on Amazon SageMaker AI. You learn how to determine your compliance status with a single configuration flag and generate audit-ready documentation.",
-   "ts": 1796064954,
-   "zh": "Amazon SageMaker微调LLM如何满足欧盟AI法案",
-   "brief": "AWS介绍在SageMaker上微调LLM时用开源工具追踪FLOPs，生成合规审计文档。",
-   "why": "欧盟AI法案合规是企业出海与AI治理的实操要点",
-   "score": 8
   }
  ]
 }
