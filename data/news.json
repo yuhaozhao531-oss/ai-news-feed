@@ -1,5 +1,5 @@
 {
- "updated": 1798737446,
+ "updated": 1798760447,
  "sources": {
   "openai": {
    "name": "OpenAI",
@@ -34,8 +34,8 @@
   "huggingface": {
    "name": "Hugging Face",
    "ok": true,
-   "count": 5,
-   "new": 0
+   "count": 4,
+   "new": 1
   },
   "nvidia": {
    "name": "NVIDIA",
@@ -47,7 +47,7 @@
    "name": "AWS 机器学习",
    "ok": true,
    "count": 20,
-   "new": 2
+   "new": 1
   },
   "qwen": {
    "name": "通义千问",
@@ -63,6 +63,19 @@
   }
  },
  "items": [
+  {
+   "id": "https://aws.amazon.com/blogs/machine-learning/reduce-block-storage-costs-with-amazon-ebs-adaptive-volumes-and-aws-transform/",
+   "source": "aws-ml",
+   "sourceName": "AWS 机器学习",
+   "title": "Reduce block storage costs with Amazon EBS Adaptive Volumes and AWS Transform",
+   "link": "https://aws.amazon.com/blogs/machine-learning/reduce-block-storage-costs-with-amazon-ebs-adaptive-volumes-and-aws-transform/",
+   "summary": "Amazon EBS Adaptive Volumes (gp3a and io2a) bill storage on the data you store, not the capacity you provision, so migrated volumes can keep their on-premises sizes without paying for empty space. AWS Transform recommends the right EBS volume type for each workload during a migration assessment and migrates it onto adaptive volumes.",
+   "ts": 1798739775,
+   "zh": "AWS推出EBS自适应卷，按实际数据计费",
+   "brief": "Amazon EBS新增gp3a和io2a自适应卷，按实际存储数据而非预配容量计费，AWS Transform可在迁移评估中推荐卷类型。",
+   "why": "云存储成本可按实际用量优化，企业上云迁移预算更可控。",
+   "score": 5
+  },
   {
    "id": "https://aws.amazon.com/blogs/machine-learning/samsung-account-aiops-practical-use-cases-and-expanding-autonomy-with-amazon-bedrock-agentcore/",
    "source": "aws-ml",
@@ -140,6 +153,19 @@
    "brief": "印度及亚太首场AWS Quick用户组活动，99人一下午各自做出可用应用。",
    "why": "说明AI应用开发门槛已低，企业可让员工快速上手。",
    "score": 6
+  },
+  {
+   "id": "https://huggingface.co/blog/agentic-resource-discovery",
+   "source": "huggingface",
+   "sourceName": "Hugging Face",
+   "title": "Agentic Resource Discovery 1.0 and Banyan: Connecting Agents to the World's Open Data",
+   "link": "https://huggingface.co/blog/agentic-resource-discovery",
+   "summary": "",
+   "ts": 1798588800,
+   "zh": "Hugging Face发布智能体资源发现1.0与Banyan",
+   "brief": "Hugging Face发布Agentic Resource Discovery 1.0及Banyan，用于将AI智能体连接到全球开放数据。",
+   "why": "",
+   "score": 3
   },
   {
    "id": "https://aws.amazon.com/blogs/machine-learning/reuse-layer-what-compounds-when-ai-engineers-leave-the-room/",
@@ -4521,58 +4547,6 @@
    "brief": "Anthropic与其他科技公司共同发布后量子密码迁移联合声明。",
    "why": "同上，AI厂商参与安全标准，提示企业关注合规趋势。",
    "score": 6
-  },
-  {
-   "id": "https://blogs.nvidia.com/blog/gtc-washington-dc-kari-briski-open-models/",
-   "source": "nvidia",
-   "sourceName": "NVIDIA",
-   "title": "NVIDIA’s Kari Briski: Open Models Are Driving a ‘Fundamental Shift in Developing and Building Software’",
-   "link": "https://blogs.nvidia.com/blog/gtc-washington-dc-kari-briski-open-models/",
-   "summary": "“We’re going through a fundamental shift in developing and building software,” said Kari Briski, vice president of open models and software at NVIDIA, opening her spotlight session today at GTC Washington, D.C. For almost 30 years now, “developers were programming logic and instructions into computers,” she said, “and now we have software that reasons and […]",
-   "ts": 1796166837,
-   "zh": "英伟达：开放模型正改变软件开发方式",
-   "brief": "英伟达高管称软件开发正从编写逻辑指令转向开放模型驱动的基本转变。",
-   "why": "提示企业软件开发与人才技能需求将变，培训方向可调整。",
-   "score": 6
-  },
-  {
-   "id": "https://blogs.nvidia.com/blog/gtc-washington-dc-justin-boitano-agents-security/",
-   "source": "nvidia",
-   "sourceName": "NVIDIA",
-   "title": "NVIDIA’s Justin Boitano: Building the Technology Foundation for Safe, Secure Agents",
-   "link": "https://blogs.nvidia.com/blog/gtc-washington-dc-justin-boitano-agents-security/",
-   "summary": "Putting agents to work requires secure, trusted infrastructure — and NVIDIA and its partners are collaborating to build these systems for every industry, shared Justin Boitano, the company’s vice president of enterprise, Tuesday at NVIDIA GTC Washington, D.C. “Agents are the new applications putting tokens to work. Trust requires infrastructure controls built specifically for agents,” […]",
-   "ts": 1796163830,
-   "zh": "英伟达联合伙伴构建安全可信智能体基础设施",
-   "brief": "英伟达表示正与伙伴为各行业构建安全可信的基础设施以部署智能体。",
-   "why": "智能体落地需安全底座，企业选型可关注合规与信任。",
-   "score": 6
-  },
-  {
-   "id": "https://blogs.nvidia.com/blog/ian-buck-gtc-dc-26/",
-   "source": "nvidia",
-   "sourceName": "NVIDIA",
-   "title": "NVIDIA’s Ian Buck: America’s SI Infrastructure Is Being Built at Home, and Headed to Orbit",
-   "link": "https://blogs.nvidia.com/blog/ian-buck-gtc-dc-26/",
-   "summary": "NVIDIA will send its Vera Rubin supercomputer into orbit next year, NVIDIA’s Ian Buck said Tuesday at GTC Washington, D.C. Buck unveiled NVIDIA Kyber Galaxy, a full Vera Rubin NVL72 system redesigned with SpaceX for orbital computing, launching in 2027. Buck, vice president of hyperscale and high-performance computing, spoke at a livestreamed spotlight session in […]",
-   "ts": 1796163179,
-   "zh": "英伟达将把Vera Rubin超算送入轨道",
-   "brief": "英伟达宣布与SpaceX合作设计轨道计算系统，2027年发射。",
-   "why": "",
-   "score": 2
-  },
-  {
-   "id": "https://blogs.nvidia.com/blog/aws-vera-rubin-general-availability-amazon-ec2-agentic-physical-ai/",
-   "source": "nvidia",
-   "sourceName": "NVIDIA",
-   "title": "NVIDIA and AWS Bring Vera Rubin to General Availability on Amazon EC2, Advancing Agentic and Physical AI",
-   "link": "https://blogs.nvidia.com/blog/aws-vera-rubin-general-availability-amazon-ec2-agentic-physical-ai/",
-   "summary": "Amazon EC2 P7 UltraServers and instances powered by the NVIDIA Vera Rubin platform, including Vera Rubin NVL72 systems, are now generally available, expanding AWS customers’ access to accelerated computing for model training, inference and agentic AI. The new EC2 P7 UltraServers and instances give customers access to NVIDIA’s latest infrastructure through the AWS services and […]",
-   "ts": 1796148022,
-   "zh": "英伟达Vera Rubin在AWS EC2正式可用",
-   "brief": "基于英伟达Vera Rubin的AWS EC2 P7实例全面可用，支持训练、推理与智能体AI。",
-   "why": "企业可更快在云上获得更强算力，降低自建门槛。",
-   "score": 7
   }
  ]
 }
