@@ -1,16 +1,16 @@
 {
- "updated": 1798674137,
+ "updated": 1798699127,
  "sources": {
   "openai": {
    "name": "OpenAI",
    "ok": true,
-   "count": 19,
+   "count": 18,
    "new": 0
   },
   "anthropic": {
    "name": "Anthropic",
    "ok": true,
-   "count": 5,
+   "count": 4,
    "new": 0
   },
   "anthropic-eng": {
@@ -34,7 +34,7 @@
   "huggingface": {
    "name": "Hugging Face",
    "ok": true,
-   "count": 7,
+   "count": 5,
    "new": 0
   },
   "nvidia": {
@@ -47,7 +47,7 @@
    "name": "AWS 机器学习",
    "ok": true,
    "count": 20,
-   "new": 2
+   "new": 0
   },
   "qwen": {
    "name": "通义千问",
@@ -4729,110 +4729,6 @@
    "brief": "英伟达推出本地AI硬件，支持在设备上私密、安全地运行开源模型与智能体。",
    "why": "本地部署方案，契合企业数据安全诉求",
    "score": 7
-  },
-  {
-   "id": "https://arxiv.org/abs/2611.35062",
-   "source": "arxiv",
-   "sourceName": "arXiv cs.AI",
-   "title": "Toward Social World Models: Emergent Stories and Playable Cinematic Worlds",
-   "link": "https://arxiv.org/abs/2611.35062",
-   "summary": "arXiv:2611.35062v1 Announce Type: new Abstract: We envision social world models that sustain persistent, evolving virtual societies, where autonomous characters accumulate experiences, develop relationships, and create stories that people can watch, enter, and influence. Realizing this vision requires preserving the social causes and consequences that connect events, relationships, and user actions over time. We present Zoooo-WM, a step toward this vision built around three key capabilities: long-horizon social evolution, explicit state control, and multi-agent interaction. These capabilities ",
-   "ts": 1796101200,
-   "zh": "迈向社交世界模型：涌现故事与可玩电影世界",
-   "brief": "arXiv新论文提出社交世界模型构想，让自主角色积累经验、发展关系并生成可观看可介入的故事。",
-   "why": "",
-   "score": 2
-  },
-  {
-   "id": "https://arxiv.org/abs/2611.35150",
-   "source": "arxiv",
-   "sourceName": "arXiv cs.AI",
-   "title": "Trident: A Tri-LLM Architecture for Securing Dynamic Agentic AI Systems",
-   "link": "https://arxiv.org/abs/2611.35150",
-   "summary": "arXiv:2611.35150v1 Announce Type: new Abstract: AI agents are ubiquitous and form a central part of many systems, from software development to autonomous vehicles. They are most useful for data-dependent tasks, where external untrusted data can legitimately determine their next action. However, indirect prompt injection attacks exploit this dependency. Existing system-level defenses limit these attacks with planning restrictions, information-flow control, tool policies, and human approval. In this paper, we present TRIDENT, a secure agentic AI framework that supports data-dependent replanning,",
-   "ts": 1796101200,
-   "zh": "Trident：保护动态智能体系统的三LLM架构",
-   "brief": "arXiv新论文提出Trident三LLM架构，用于防御智能体系统被外部不可信数据操纵。",
-   "why": "企业部署AI智能体时需关注安全防护架构",
-   "score": 5
-  },
-  {
-   "id": "https://arxiv.org/abs/2611.35156",
-   "source": "arxiv",
-   "sourceName": "arXiv cs.AI",
-   "title": "A Preregistered Replication of TreeOPSD on Qwen3-4B",
-   "link": "https://arxiv.org/abs/2611.35156",
-   "summary": "arXiv:2611.35156v1 Announce Type: new Abstract: We preregister and run a replication of TreeOPSD (arXiv:2610.23181) on Qwen3-4B-Thinking-2507, training a search agent on HotpotQA and measuring transfer to BrowseComp-Plus (BC+, 830 questions). Against the paper's own control, unclipped TreePO, the pooled question-bootstrap exact-match gaps are +3.76 [+2.81, +4.76] on the four-set multi-hop QA average and +3.45 [+2.17, +4.78] on BC+, which passes our preregistered EM bars. It is not a mechanism pass. The posterior term changes the per-update target by a median 1.05% at the paper's dose, below ou",
-   "ts": 1796101200,
-   "zh": "TreeOPSD在Qwen3-4B上的预注册复现研究",
-   "brief": "arXiv论文对TreeOPSD方法在Qwen3-4B上进行预注册复现，测试搜索智能体迁移效果。",
-   "why": "",
-   "score": 1
-  },
-  {
-   "id": "https://arxiv.org/abs/2611.35233",
-   "source": "arxiv",
-   "sourceName": "arXiv cs.AI",
-   "title": "From Bounded to Unbounded RTL Proofs via Agentic Construction of Helper Assertions",
-   "link": "https://arxiv.org/abs/2611.35233",
-   "summary": "arXiv:2611.35233v1 Announce Type: new Abstract: Constructing helper assertions is a major challenge in scaling formal verification (FV) to complex RTL designs. Target properties can remain unresolved even if running the engine for months, and recent LLM-based approaches have had limited success on large designs. We study this challenge through proof graphs that capture dependencies among target properties and helper assertions. Our analysis identifies three recurring failure modes of LLM agents. To address them, we combine behavioral modeling and spurious-loop search to construct proofs with h",
-   "ts": 1796101200,
-   "zh": "智能体自动构造辅助断言实现无界RTL证明",
-   "brief": "arXiv论文用智能体自动生成辅助断言，将形式验证从有界扩展到无界RTL证明。",
-   "why": "",
-   "score": 1
-  },
-  {
-   "id": "https://arxiv.org/abs/2611.35311",
-   "source": "arxiv",
-   "sourceName": "arXiv cs.AI",
-   "title": "An agentic system for automated evidence-grounded echocardiography interpretation",
-   "link": "https://arxiv.org/abs/2611.35311",
-   "summary": "arXiv:2611.35311v1 Announce Type: new Abstract: Echocardiography is performed millions of times each year to monitor valvular disease, heart failure and ventricular function. Its interpretation is a demanding multi-step process requiring years of expertise and practice. The analysis is fundamentally challenging because each study comprises over a hundred videos acquired from multiple standardized views. Clinicians must gather decisive evidence across acquisition views, assess structural and functional abnormalities, and decide the next examination before making a diagnosis. Yet existing founda",
-   "ts": 1796101200,
-   "zh": "基于证据的超声心动图智能体解读系统",
-   "brief": "arXiv论文提出智能体系统，自动完成有证据支撑的超声心动图多步解读。",
-   "why": "医疗AI落地案例，可参考智能体在专业场景的应用",
-   "score": 4
-  },
-  {
-   "id": "https://arxiv.org/abs/2611.35363",
-   "source": "arxiv",
-   "sourceName": "arXiv cs.AI",
-   "title": "Knowledge Graph-Guided Temporal Behavior Interpretation with a Local LLM Agent in Smart Homes",
-   "link": "https://arxiv.org/abs/2611.35363",
-   "summary": "arXiv:2611.35363v1 Announce Type: new Abstract: With the rise in aging populations and single-person households, privacy-preserving smart-home behavior monitoring is increasingly essential for daily living analysis and home-care applications. Smart-home sensors continuously record daily activities; however, these data are typically stored as low-level event logs, which are not directly interpretable as meaningful behavioral patterns. This paper presents a knowledge graph (KG)-guided local large language model (LLM) agent for temporal behavior interpretation in smart homes. The proposed system ",
-   "ts": 1796101200,
-   "zh": "智能家居中知识图谱引导的本地LLM行为解读",
-   "brief": "arXiv论文用知识图谱加本地LLM智能体，在保护隐私前提下解读智能家居行为数据。",
-   "why": "",
-   "score": 2
-  },
-  {
-   "id": "https://arxiv.org/abs/2611.35443",
-   "source": "arxiv",
-   "sourceName": "arXiv cs.AI",
-   "title": "When Does a Memory Descendant Need Repair? Structural Lineage vs. Stale State in Persistent Agent Memory",
-   "link": "https://arxiv.org/abs/2611.35443",
-   "summary": "arXiv:2611.35443v1 Announce Type: new Abstract: Persistent LLM agents reuse intermediate conclusions stored across interactions. When a source fact is corrected, these conclusions may remain active and mislead later answers. Dependency-guided repair traces the source's structural descendants, but does reliable repair require recording the full lineage? We distinguish historical dependency, update sensitivity, and stored-state error, then compare provenance graphs under a fixed repair operator in controlled memory lifecycles and public multi-hop tasks. In the controlled testbed, LLM material-su",
-   "ts": 1796101200,
-   "zh": "持久智能体记忆何时需要修复：结构谱系与陈旧状态",
-   "brief": "arXiv论文研究持久LLM智能体记忆在源事实被更正后，哪些衍生结论需要修复。",
-   "why": "",
-   "score": 3
-  },
-  {
-   "id": "https://arxiv.org/abs/2611.35455",
-   "source": "arxiv",
-   "sourceName": "arXiv cs.AI",
-   "title": "FINDER: Studying and Repairing What Test-Time Learning Changes in Deep-Research Agents",
-   "link": "https://arxiv.org/abs/2611.35455",
-   "summary": "arXiv:2611.35455v1 Announce Type: new Abstract: Test-time learning (TTL) lets a frozen language-model agent keep improving after deployment by turning its own experience into natural-language lessons read from its context. Its accuracy gains, however, do not reveal what the learned experience changes; this question remains under-explored for deep research, where an agent must repeatedly search, verify evidence, and decide when to answer. We present a process-level study on BrowseComp-Plus: we assign every incorrect trajectory from three frozen backbones a primary failure family and use the sam",
-   "ts": 1796101200,
-   "zh": "FINDER：修复深度研究智能体测试时学习带来的变化",
-   "brief": "arXiv论文研究测试时学习让智能体自我改进后，经验究竟改变了什么并如何修复。",
-   "why": "",
-   "score": 2
   }
  ]
 }
