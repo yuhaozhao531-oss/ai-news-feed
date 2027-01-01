@@ -1,10 +1,10 @@
 {
- "updated": 1798787182,
+ "updated": 1798824745,
  "sources": {
   "openai": {
    "name": "OpenAI",
    "ok": true,
-   "count": 13,
+   "count": 10,
    "new": 0
   },
   "anthropic": {
@@ -28,7 +28,7 @@
   "google-ai": {
    "name": "Google AI",
    "ok": true,
-   "count": 5,
+   "count": 4,
    "new": 0
   },
   "huggingface": {
@@ -4417,45 +4417,6 @@
    "brief": "Leave a Nest的CIO分享其dots助手在研讨会前发现过期幻灯片并处理Slack IT请求。",
    "why": "具体企业日常AI助手案例，可作落地场景举例。",
    "score": 6
-  },
-  {
-   "id": "https://huggingface.co/blog/allenai/molmoweb2",
-   "source": "huggingface",
-   "sourceName": "Hugging Face",
-   "title": "Introducing MolmoWeb 2: Advancing open visual web agents with reinforcement learning",
-   "link": "https://huggingface.co/blog/allenai/molmoweb2",
-   "summary": "",
-   "ts": 1796227163,
-   "zh": "MolmoWeb 2：强化学习推进开放视觉网页智能体",
-   "brief": "Hugging Face发布MolmoWeb 2，用强化学习提升开放视觉网页智能体能力。",
-   "why": "",
-   "score": 3
-  },
-  {
-   "id": "https://huggingface.co/blog/ServiceNow-AI/eva-bench-goes-multilingual",
-   "source": "huggingface",
-   "sourceName": "Hugging Face",
-   "title": "EVA-Bench Goes Multilingual: What English Scores Don't Tell You",
-   "link": "https://huggingface.co/blog/ServiceNow-AI/eva-bench-goes-multilingual",
-   "summary": "",
-   "ts": 1796224007,
-   "zh": "EVA-Bench推出多语言版本",
-   "brief": "Hugging Face介绍EVA-Bench多语言版本，指出英文分数无法反映其他语言表现。",
-   "why": "",
-   "score": 3
-  },
-  {
-   "id": "https://openai.com/index/joint-statement-post-quantum-cryptography",
-   "source": "openai",
-   "sourceName": "OpenAI",
-   "title": "Joint statement on transition to post-quantum cryptography",
-   "link": "https://openai.com/index/joint-statement-post-quantum-cryptography",
-   "summary": "Amazon, Anthropic, Apple, Cloudflare, Google, Microsoft, OpenAI, and Oracle back the U.S. call for faster adoption of NIST’s post-quantum cryptography standards.",
-   "ts": 1796198400,
-   "zh": "八家科技巨头联合声明推动后量子密码迁移",
-   "brief": "亚马逊、Anthropic、苹果、谷歌、微软、OpenAI等支持美国加快采用NIST后量子密码标准。",
-   "why": "安全合规信号，企业应关注加密标准升级与数据安全规划。",
-   "score": 7
   }
  ]
 }
