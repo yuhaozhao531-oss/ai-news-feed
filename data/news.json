@@ -1,16 +1,16 @@
 {
- "updated": 1798760447,
+ "updated": 1798787182,
  "sources": {
   "openai": {
    "name": "OpenAI",
    "ok": true,
-   "count": 17,
+   "count": 13,
    "new": 0
   },
   "anthropic": {
    "name": "Anthropic",
    "ok": true,
-   "count": 4,
+   "count": 3,
    "new": 0
   },
   "anthropic-eng": {
@@ -34,8 +34,8 @@
   "huggingface": {
    "name": "Hugging Face",
    "ok": true,
-   "count": 4,
-   "new": 1
+   "count": 3,
+   "new": 0
   },
   "nvidia": {
    "name": "NVIDIA",
@@ -47,7 +47,7 @@
    "name": "AWS 机器学习",
    "ok": true,
    "count": 20,
-   "new": 1
+   "new": 0
   },
   "qwen": {
    "name": "通义千问",
@@ -4456,97 +4456,6 @@
    "brief": "亚马逊、Anthropic、苹果、谷歌、微软、OpenAI等支持美国加快采用NIST后量子密码标准。",
    "why": "安全合规信号，企业应关注加密标准升级与数据安全规划。",
    "score": 7
-  },
-  {
-   "id": "https://blogs.nvidia.com/blog/gtc-washington-dc-rev-lebaredian/",
-   "source": "nvidia",
-   "sourceName": "NVIDIA",
-   "title": "NVIDIA’s Rev Lebaredian: America’s Factory Comeback Pairs Humans With Machines",
-   "link": "https://blogs.nvidia.com/blog/gtc-washington-dc-rev-lebaredian/",
-   "summary": "The last few technology waves were digital. The next one is physical, Rev Lebaredian, vice president of physical AI simulation at NVIDIA, said Tuesday at GTC Washington, D.C., where he announced new open models for humanoid robots and navigation, a safety-certified robot chip and a research humanoid built with Agile Robots. “We have to actually […]",
-   "ts": 1796174340,
-   "zh": "英伟达发布人形机器人开放模型与安全芯片",
-   "brief": "英伟达在GTC发布人形机器人与导航开放模型、安全认证机器人芯片及研究型人形机器人。",
-   "why": "物理AI走向工厂，制造业老板可关注自动化升级窗口。",
-   "score": 6
-  },
-  {
-   "id": "https://openai.com/index/expanding-our-salesforce-partnership",
-   "source": "openai",
-   "sourceName": "OpenAI",
-   "title": "OpenAI and Salesforce expand partnership to bring Salesforce workflows to ChatGPT and dots",
-   "link": "https://openai.com/index/expanding-our-salesforce-partnership",
-   "summary": "OpenAI and Salesforce expand their partnership to bring sales, marketing, and revenue operations workflows to ChatGPT and dots through the updated plugin.",
-   "ts": 1796173500,
-   "zh": "OpenAI与Salesforce扩大合作",
-   "brief": "双方扩大合作，通过更新插件把Salesforce销售、营销和营收运营工作流接入ChatGPT和dots。",
-   "why": "主流SaaS接入AI助手，企业系统集成方向参考。",
-   "score": 8
-  },
-  {
-   "id": "https://openai.com/business/customer-stories/godaddy",
-   "source": "openai",
-   "sourceName": "OpenAI",
-   "title": "How GoDaddy brings OpenAI Daybreak into everyday security work",
-   "link": "https://openai.com/business/customer-stories/godaddy",
-   "summary": "GoDaddy uses OpenAI Daybreak to accelerate code review and vulnerability triage, strengthen red teaming, and integrate security testing into product development.",
-   "ts": 1796169600,
-   "zh": "GoDaddy用OpenAI Daybreak做安全",
-   "brief": "GoDaddy用OpenAI Daybreak加速代码审查和漏洞分类，强化红队测试并融入产品开发。",
-   "why": "安全场景AI落地案例，可讲给技术管理者。",
-   "score": 7
-  },
-  {
-   "id": "https://openai.com/business/customer-stories/momentic",
-   "source": "openai",
-   "sourceName": "OpenAI",
-   "title": "Momentic builds software tests that adapt as products change",
-   "link": "https://openai.com/business/customer-stories/momentic",
-   "summary": "Using GPT-6.2 Sol and GPT-6 Luna, Momentic’s agents test workflows, bug-bash apps, diagnose failures, and more, freeing engineers to build.",
-   "ts": 1796169600,
-   "zh": "Momentic用GPT模型构建自适应软件测试",
-   "brief": "Momentic用GPT-6.2 Sol和GPT-6 Luna的智能体测试工作流、诊断故障，释放工程师精力。",
-   "why": "AI替代测试人力，研发降本案例可引用。",
-   "score": 7
-  },
-  {
-   "id": "https://openai.com/index/bringing-dots-to-more-people-in-chatgpt",
-   "source": "openai",
-   "sourceName": "OpenAI",
-   "title": "Bringing dots to more people in ChatGPT",
-   "link": "https://openai.com/index/bringing-dots-to-more-people-in-chatgpt",
-   "summary": "Dots are now available with ChatGPT Plus worldwide. Get a proactive assistant that handles everyday tasks, works across your apps, and helps at home and at work.",
-   "ts": 1796169600,
-   "zh": "ChatGPT Plus全球上线dots助手",
-   "brief": "dots现随ChatGPT Plus全球开放，可跨应用处理日常任务，兼顾家庭与工作。",
-   "why": "助手能力向个人与企业普及，影响员工工具选择。",
-   "score": 7
-  },
-  {
-   "id": "https://huggingface.co/blog/voice-code-bench",
-   "source": "huggingface",
-   "sourceName": "Hugging Face",
-   "title": "Voice Code Bench joins the Open ASR Leaderboard",
-   "link": "https://huggingface.co/blog/voice-code-bench",
-   "summary": "",
-   "ts": 1796169600,
-   "zh": "Voice Code Bench加入开放ASR排行榜",
-   "brief": "Hugging Face宣布Voice Code Bench加入Open ASR Leaderboard。",
-   "why": "",
-   "score": 2
-  },
-  {
-   "id": "https://www.anthropic.com/news/joint-statement-post-quantum-cryptography",
-   "source": "anthropic",
-   "sourceName": "Anthropic",
-   "title": "Joint statement on transition to post-quantum cryptography",
-   "link": "https://www.anthropic.com/news/joint-statement-post-quantum-cryptography",
-   "summary": "Joint statement on transition to post-quantum cryptography",
-   "ts": 1796169600,
-   "zh": "Anthropic参与后量子密码迁移联合声明",
-   "brief": "Anthropic与其他科技公司共同发布后量子密码迁移联合声明。",
-   "why": "同上，AI厂商参与安全标准，提示企业关注合规趋势。",
-   "score": 6
   }
  ]
 }
