@@ -1,5 +1,5 @@
 {
- "updated": 1798824745,
+ "updated": 1798847291,
  "sources": {
   "openai": {
    "name": "OpenAI",
@@ -4378,45 +4378,6 @@
    "brief": "论文提出AMSAgent，结合微生物结果、病历与临床指南，辅助血培养审核和抗菌药物管理。",
    "why": "医疗AI落地案例，可作行业垂直应用参考。",
    "score": 5
-  },
-  {
-   "id": "https://blogs.nvidia.com/blog/doe-genesis-mission-gtc-dc-26/",
-   "source": "nvidia",
-   "sourceName": "NVIDIA",
-   "title": "‘What Matters Is Doing It’: US Department of Energy’s Darío Gil and NVIDIA’s Ian Buck on Genesis Mission’s First Year",
-   "link": "https://blogs.nvidia.com/blog/doe-genesis-mission-gtc-dc-26/",
-   "summary": "In just one year, the U.S. Department of Energy (DOE)’s Genesis Mission has gone from executive order to hundreds of projects ranging from fusion energy to critical materials. Darío Gil, under secretary for science at the U.S. DOE, and Ian Buck, vice president of hyperscale and high-performance computing at NVIDIA, took stock of the Genesis […]",
-   "ts": 1796248698,
-   "zh": "美能源部Genesis Mission首年进展",
-   "brief": "美能源部与NVIDIA高管回顾Genesis Mission一年内从行政令到数百个项目的进展。",
-   "why": "政府主导AI科研加速，可作政策与前沿趋势素材。",
-   "score": 5
-  },
-  {
-   "id": "https://openai.com/index/the-demand-for-frontier-intelligence",
-   "source": "openai",
-   "sourceName": "OpenAI",
-   "title": "The demand for frontier intelligence",
-   "link": "https://openai.com/index/the-demand-for-frontier-intelligence",
-   "summary": "OpenAI Economic Research examines how business use of frontier reasoning models is growing and how usage varies across roles and capabilities.",
-   "ts": 1796241600,
-   "zh": "OpenAI研究：前沿推理模型企业需求增长",
-   "brief": "OpenAI经济研究分析企业使用前沿推理模型的增长及不同岗位使用差异。",
-   "why": "直接说明企业AI采用趋势，适合给老板讲落地节奏。",
-   "score": 9
-  },
-  {
-   "id": "https://openai.com/business/customer-stories/leave-a-nest",
-   "source": "openai",
-   "sourceName": "OpenAI",
-   "title": "How Leave a Nest’s CIO caught an outdated slide with his dot",
-   "link": "https://openai.com/business/customer-stories/leave-a-nest",
-   "summary": "The day before a seminar, George Yoshida’s dot spotted an outdated slide. The CIO of Leave a Nest shares how his dot also helps him handle IT requests in Slack.",
-   "ts": 1796241600,
-   "zh": "Leave a Nest CIO用dots发现过期幻灯片",
-   "brief": "Leave a Nest的CIO分享其dots助手在研讨会前发现过期幻灯片并处理Slack IT请求。",
-   "why": "具体企业日常AI助手案例，可作落地场景举例。",
-   "score": 6
   }
  ]
 }
