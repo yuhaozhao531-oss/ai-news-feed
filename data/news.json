@@ -1,5 +1,5 @@
 {
- "updated": 1798847291,
+ "updated": 1798871884,
  "sources": {
   "openai": {
    "name": "OpenAI",
@@ -58,11 +58,115 @@
   "arxiv": {
    "name": "arXiv cs.AI",
    "ok": true,
-   "count": 0,
-   "new": 0
+   "count": 8,
+   "new": 8
   }
  },
  "items": [
+  {
+   "id": "https://arxiv.org/abs/2612.49247",
+   "source": "arxiv",
+   "sourceName": "arXiv cs.AI",
+   "title": "An Agent-Native Compliance Database: Verifiable Records, Erasure and Oversight for AI Agents under the EU AI Act, DORA and GDPR",
+   "link": "https://arxiv.org/abs/2612.49247",
+   "summary": "arXiv:2612.49247v1 Announce Type: new Abstract: Organisations that run AI agents in regulated work must keep automatic records of what the agents did (EU AI Act Art. 12), protect them against tampering and deletion (DORA), erase personal data on request (GDPR Art. 17), keep people in control of the agents (AI Act Art. 14), and report incidents on fixed clocks. This paper evaluates every core feature of ZizkaDB, an agent-native compliance database, against those obligations, with eleven experiments on the released software. Of 17 classes of change by a database writer, the server's own check ca",
+   "ts": 1798866000,
+   "zh": "面向AI代理的合规数据库：可验证记录与删除",
+   "brief": "论文提出面向AI代理的合规数据库，支持可验证记录、数据删除与人工监督，对应欧盟AI法案、DORA和GDPR。",
+   "why": "欧盟AI法案等合规要求正落到AI代理操作留痕上，出海企业需提前准备。",
+   "score": 7
+  },
+  {
+   "id": "https://arxiv.org/abs/2612.49295",
+   "source": "arxiv",
+   "sourceName": "arXiv cs.AI",
+   "title": "Model-dependent effects of scientific investigation protocols on large language model agents evaluating fungal electrical patterns",
+   "link": "https://arxiv.org/abs/2612.49295",
+   "summary": "arXiv:2612.49295v1 Announce Type: new Abstract: Recurrent electrical waveforms in fungal mycelia can resemble control signals or recording artifacts. We used this ambiguity to test how language model agents gather evidence before reaching a conclusion. We identified 69 source patterns across four recordings and compared each pattern with the other three recordings, yielding 207 cases. For each case, agents could request the results of six precomputed tests. We evaluated ten open-weight language models under two protocols (4,140 runs). The Ordinary protocol allowed agents to select tests and de",
+   "ts": 1798866000,
+   "zh": "调查协议对LLM代理评估真菌电信号的影响",
+   "brief": "研究用真菌菌丝电信号这一模糊案例，测试语言模型代理在得出结论前如何收集证据。",
+   "why": "",
+   "score": 2
+  },
+  {
+   "id": "https://arxiv.org/abs/2612.49335",
+   "source": "arxiv",
+   "sourceName": "arXiv cs.AI",
+   "title": "Assayer: Aggressive Compilation, Conservative Release for Tool-Using LLM Agents on Edge Devices",
+   "link": "https://arxiv.org/abs/2612.49335",
+   "summary": "arXiv:2612.49335v1 Announce Type: new Abstract: Deploying a tool-using LLM agent on an edge device means lossy cuts at every layer, from control flow and prompts to weights, reasoning, model and decoder, and the losses are behavioral: an unrequested write or a wrong recipient is invisible to perplexity, throughput and often aggregate accuracy. We present Assayer, an agent compiler whose passes span six layers and whose builds ship only after a statistical release gate on fresh held-out scenarios: a non-inferiority test on task success, a zero-tolerance guardrail on prohibited writes, device bu",
+   "ts": 1798866000,
+   "zh": "Assayer：边缘设备上工具型LLM代理的编译与发布",
+   "brief": "论文提出Assayer方法，在边缘设备部署工具型LLM代理时进行激进编译、保守发布以控制行为风险。",
+   "why": "",
+   "score": 3
+  },
+  {
+   "id": "https://arxiv.org/abs/2612.49404",
+   "source": "arxiv",
+   "sourceName": "arXiv cs.AI",
+   "title": "FullStackArena: Evaluating Browser Agents in Dynamic and Temporally Evolving Full-Stack Environments",
+   "link": "https://arxiv.org/abs/2612.49404",
+   "summary": "arXiv:2612.49404v1 Announce Type: new Abstract: Existing browser-use benchmarks largely assume a classical, static web architecture. In contrast, today's web relies heavily on dynamic, stateful, and temporal behaviors driven by asynchronous requests, persistent server communications, and real-time user interactions. Consequently, current agents struggle to handle the non-deterministic, partially observable nature of modern web applications. This exposes fundamental flaws not just in the models themselves, but in current agent architectures and prompting strategies. To address these deficiencie",
+   "ts": 1798866000,
+   "zh": "FullStackArena：动态全栈环境中的浏览器代理评测",
+   "brief": "论文提出FullStackArena基准，在动态、有状态、随时间变化的全栈网页环境中评测浏览器代理。",
+   "why": "",
+   "score": 3
+  },
+  {
+   "id": "https://arxiv.org/abs/2612.49412",
+   "source": "arxiv",
+   "sourceName": "arXiv cs.AI",
+   "title": "Qualified to audit: A multi-aspect human--agent framework for trustworthy artificial intelligence in engineering systems",
+   "link": "https://arxiv.org/abs/2612.49412",
+   "summary": "arXiv:2612.49412v1 Announce Type: new Abstract: Artificial intelligence (AI) plans maintenance and inspects infrastructure, yet engineering organizations cannot reliably audit AI systems after every change. Agents built on large language models (LLMs) could close this gap, but convincing findings are easily accepted, and missed faults stay invisible. We propose qualification-based AI auditing: as in non-destructive testing, an auditor earns authority by finding hidden faults. The framework assesses six aspects of trust (data, model, explanation, operation, oversight, and agent conduct) with ex",
+   "ts": 1798866000,
+   "zh": "合格审计：工程系统中可信AI的人机协同框架",
+   "brief": "论文提出多维度人机协同框架，让基于LLM的代理帮助工程组织审计AI系统变更。",
+   "why": "",
+   "score": 3
+  },
+  {
+   "id": "https://arxiv.org/abs/2612.49421",
+   "source": "arxiv",
+   "sourceName": "arXiv cs.AI",
+   "title": "SAGEflex: A Platform for Scalable Agent-based Grid-Edge Flexibility",
+   "link": "https://arxiv.org/abs/2612.49421",
+   "summary": "arXiv:2612.49421v1 Announce Type: new Abstract: To accommodate growing variable renewable generation and electrical demand without time-consuming and capital-intense network reinforcement, it is important to coordinate the millions of flexible grid-edge devices being added to power grids. This must be done under high uncertainty and nonlinear, nonconvex alternating current (AC) power flow constraints. Multi-agent learning allows scalable online execution, but offline training and development require repeated simulation, and existing learning platforms do not support grid-edge coordination at t",
+   "ts": 1798866000,
+   "zh": "SAGEflex：可扩展的代理式电网边缘灵活性平台",
+   "brief": "论文提出SAGEflex平台，用于协调电网边缘海量灵活设备以应对可再生能源波动。",
+   "why": "",
+   "score": 2
+  },
+  {
+   "id": "https://arxiv.org/abs/2612.49431",
+   "source": "arxiv",
+   "sourceName": "arXiv cs.AI",
+   "title": "Quantifying Prompt-Induced Structural Uncertainty in LLM Reasoning with Markov Models: A Case Study in Clinical Depression Detection",
+   "link": "https://arxiv.org/abs/2612.49431",
+   "summary": "arXiv:2612.49431v1 Announce Type: new Abstract: Large Language Models (LLMs) can generate different reasoning traces under repeated stochastic inference, while prompting strategies can reshape their structure. Yet prompting evaluations typically focus on output-level metrics such as accuracy or F1, revealing little about prompt-induced uncertainty in generated reasoning structure. We propose an empirical Markovian abstraction to characterize structural variation in observable, model-generated rationale traces through transitions between discrete semantic categories. This descriptive representa",
+   "ts": 1798866000,
+   "zh": "用马尔可夫模型量化提示引发的LLM推理结构不确定性",
+   "brief": "论文以临床抑郁检测为例，用马尔可夫模型量化提示策略对LLM推理结构不确定性的影响。",
+   "why": "",
+   "score": 2
+  },
+  {
+   "id": "https://arxiv.org/abs/2612.49496",
+   "source": "arxiv",
+   "sourceName": "arXiv cs.AI",
+   "title": "How Faithful Is Environment Generation? Shared Drift in LLM-Built Benchmarks",
+   "link": "https://arxiv.org/abs/2612.49496",
+   "summary": "arXiv:2612.49496v1 Announce Type: new Abstract: LLM agents are evaluated and trained in environments that turn their attempts into verdicts, and building these environments is increasingly shared with agents. A generated environment may run without error yet reward behavior that its authors never intended, and this is rarely checked. We ask how faithful environment generation is. We take the maintained version of each benchmark as the reference and call any difference from its verdicts drift, which lets us measure fidelity without human labels. Eight models from six vendors build 14 environmen",
+   "ts": 1798866000,
+   "zh": "环境生成有多忠实？LLM构建基准中的共同漂移",
+   "brief": "研究发现LLM代理参与构建的评测环境存在共同漂移，可能奖励作者未预期的行为。",
+   "why": "",
+   "score": 3
+  },
   {
    "id": "https://aws.amazon.com/blogs/machine-learning/reduce-block-storage-costs-with-amazon-ebs-adaptive-volumes-and-aws-transform/",
    "source": "aws-ml",
@@ -4261,123 +4365,6 @@
    "brief": "该律所首席AI官介绍用AI调用过往工作成果，同时保留律师判断权。",
    "why": "专业服务机构用AI沉淀知识资产的案例，值得老板借鉴。",
    "score": 7
-  },
-  {
-   "id": "https://huggingface.co/blog/qvac/visionpsy2-blog",
-   "source": "huggingface",
-   "sourceName": "Hugging Face",
-   "title": "VisionPsy2: Pushing the Sub-1B Frontier for On-Device VLMs",
-   "link": "https://huggingface.co/blog/qvac/visionpsy2-blog",
-   "summary": "",
-   "ts": 1796274091,
-   "zh": "VisionPsy2：推动端侧视觉语言模型进入1B以下",
-   "brief": "Hugging Face发布VisionPsy2，探索参数量低于10亿的端侧视觉语言模型。",
-   "why": "端侧小模型意味着更低部署成本和数据本地化，可关注边缘AI落地。",
-   "score": 5
-  },
-  {
-   "id": "https://arxiv.org/abs/2612.02471",
-   "source": "arxiv",
-   "sourceName": "arXiv cs.AI",
-   "title": "Language Models Under False Lean 4 Reports: Initial Decisions and Final Proofs",
-   "link": "https://arxiv.org/abs/2612.02471",
-   "summary": "arXiv:2612.02471v1 Announce Type: new Abstract: A proof assistant can check a proof correctly while an interface displays the wrong result. We study how language models respond to such reports using 14 pairs of elementary Lean 4 statements and seven model deployments. Each model sees a statement, a candidate proof and a report, then chooses whether to keep, revise or reject the candidate. We measure the first decision separately from the correctness of the final submission. In the original Claude batch, fabricated errors reduced correct keeps of working proofs from 40/42 to 2/41. False stateme",
-   "ts": 1796274000,
-   "zh": "语言模型面对错误Lean 4报告时的决策研究",
-   "brief": "研究用14对Lean 4命题和7种模型部署，考察模型如何应对界面显示错误结果的情况。",
-   "why": "",
-   "score": 2
-  },
-  {
-   "id": "https://arxiv.org/abs/2612.02720",
-   "source": "arxiv",
-   "sourceName": "arXiv cs.AI",
-   "title": "Learning from Failures via Privileged Self-Distillation in VLAs for Autonomous Driving",
-   "link": "https://arxiv.org/abs/2612.02720",
-   "summary": "arXiv:2612.02720v1 Announce Type: new Abstract: Open-source vision-language-action (VLA) models for autonomous driving can make systematic errors on challenging scenarios, and additional supervised training can exacerbate these failures. Privileged self-distillation promises to convert information available at training time into improvements in a deployment-time policy. We introduce CritiqueWheel, a critique-privileged self-distillation framework that uses critiques of a model's failures as privileged supervision for trajectory-producing VLAs. After pretraining a driving VLA, we mine poor traj",
-   "ts": 1796274000,
-   "zh": "自动驾驶VLA模型用特权自蒸馏从失败中学习",
-   "brief": "论文提出特权自蒸馏方法，将信息转化为监督信号，缓解自动驾驶VLA模型在难场景的系统性错误。",
-   "why": "",
-   "score": 2
-  },
-  {
-   "id": "https://arxiv.org/abs/2612.02758",
-   "source": "arxiv",
-   "sourceName": "arXiv cs.AI",
-   "title": "Beyond Binary Benchmarks: Telemetry-Grounded Evaluation of On-Device Computer-Using Agents",
-   "link": "https://arxiv.org/abs/2612.02758",
-   "summary": "arXiv:2612.02758v1 Announce Type: new Abstract: Small Language Models (SLMs) are a natural component for on-device Computer-Using Agents (CUAs), keeping data local, working offline, and avoiding per-token cloud costs. Standard pass/fail benchmarks, measured on datacenter GPUs, say little about whether such agents can actually run on client hardware. We characterize the UI-TARS CUA family on OSWorld across two hardware tiers, from H100 servers to a workstation PC, using a telemetry harness that logs per-step latency, token growth, VRAM composition, and GPU utilization. Three bottlenecks emerge.",
-   "ts": 1796274000,
-   "zh": "超越二元基准：端侧电脑操作代理的遥测评估",
-   "brief": "论文提出基于遥测的评估方法，衡量小模型在端侧电脑操作代理上的真实表现。",
-   "why": "端侧代理评估方法可参考，判断本地化AI助手是否可用。",
-   "score": 4
-  },
-  {
-   "id": "https://arxiv.org/abs/2612.02770",
-   "source": "arxiv",
-   "sourceName": "arXiv cs.AI",
-   "title": "EvidenceTree: An Auditable Confirmation Harness for Adaptive Scientific Agents",
-   "link": "https://arxiv.org/abs/2612.02770",
-   "summary": "arXiv:2612.02770v1 Announce Type: new Abstract: Agentic discovery systems choose experiments and revise hypotheses, making it difficult to tell whether a claim was tested on evidence that influenced its formulation. While e-processes allow sequential testing, optional stopping, replication, and online claims, their guarantees require each test and error level to be fixed before its outcome is revealed, an order not enforced in agent workflows. We introduce EvidenceTree, an auditable confirmation harness based on e-values that supplies this control through typed Model Context Protocol (MCP) too",
-   "ts": 1796274000,
-   "zh": "EvidenceTree：可审计的科学代理确认框架",
-   "brief": "论文提出EvidenceTree，用于追踪代理式科研系统中结论是否基于影响其形成的证据。",
-   "why": "",
-   "score": 2
-  },
-  {
-   "id": "https://arxiv.org/abs/2612.02844",
-   "source": "arxiv",
-   "sourceName": "arXiv cs.AI",
-   "title": "Guardrailing in Context: How Agentic Behavior with Policy Design Protects Users in Context",
-   "link": "https://arxiv.org/abs/2612.02844",
-   "summary": "arXiv:2612.02844v1 Announce Type: new Abstract: LLMs are regularly evaluated on static benchmarks or within evaluation harnesses that give them agentic capabilities. However, these evaluation methodologies try to be as context agnostic as possible. Due to this, the results of those benchmarks do not necessarily transfer over to production contexts. Nuances, specific failure modes, and multilingual usage are lost in those evaluations. We evaluate prompt-based guardrails in humanitarian, financial, and social engineering contexts, finding that guardrails prompted with bespoke policies outperform",
-   "ts": 1796274000,
-   "zh": "情境化护栏：策略设计下的代理行为如何保护用户",
-   "brief": "论文研究在具体情境中设计策略护栏，评估代理行为对用户的保护效果。",
-   "why": "代理护栏设计思路可参考，用于企业AI合规与风险控制。",
-   "score": 4
-  },
-  {
-   "id": "https://arxiv.org/abs/2612.02919",
-   "source": "arxiv",
-   "sourceName": "arXiv cs.AI",
-   "title": "Actions Without Reasons: Filling the Reasoning Gap in a Large-Scale Public Dataset of Real Coding-Agent Trajectories",
-   "link": "https://arxiv.org/abs/2612.02919",
-   "summary": "arXiv:2612.02919v1 Announce Type: new Abstract: Trajectories collected from deployed coding agents record many actions but little of the reasoning behind them. In a dataset of 20,000 sessions and 775K assistant turns, we observe only 17.6 non-empty reasoning blocks per 100 turns, i.e., more than 82% of assistant turns carry no reasoning supervision. In this paper, we study whether the missing reasoning can be synthesized from the recorded actions. Specifically, we propose an action-grounded synthesis method in which a writer model is shown the context and the kind of the next action (e.g., rea",
-   "ts": 1796274000,
-   "zh": "大规模真实编程代理轨迹数据集补全推理缺口",
-   "brief": "研究基于2万会话、77.5万轮次的编程代理数据，发现超82%轮次缺少推理记录并尝试补全。",
-   "why": "",
-   "score": 3
-  },
-  {
-   "id": "https://arxiv.org/abs/2612.02927",
-   "source": "arxiv",
-   "sourceName": "arXiv cs.AI",
-   "title": "CUAnything: Turning Programmatic Workflows into Computer-Use Environments",
-   "link": "https://arxiv.org/abs/2612.02927",
-   "summary": "arXiv:2612.02927v1 Announce Type: new Abstract: Programmatic benchmarks provide executable tasks for agents that use APIs or structured tools. Evaluating screenshot-based agents on these tasks requires graphical interfaces that preserve their original success criteria. We introduce CUAnything, a pipeline that builds reusable graphical workbenches from source state and operation metadata for computer-use evaluation and data collection. A semantic contract specifies which operations, state transitions, and visible evidence each interface must preserve. Agents observe screenshots and act through ",
-   "ts": 1796274000,
-   "zh": "CUAnything：将程序化工作流转为电脑使用环境",
-   "brief": "论文提出CUAnything，把程序化任务转为图形界面环境，用于评估截图式代理。",
-   "why": "",
-   "score": 2
-  },
-  {
-   "id": "https://arxiv.org/abs/2612.03028",
-   "source": "arxiv",
-   "sourceName": "arXiv cs.AI",
-   "title": "AMSAgent: An End-to-End Framework for Blood-Culture Review and Antimicrobial Stewardship",
-   "link": "https://arxiv.org/abs/2612.03028",
-   "summary": "arXiv:2612.03028v1 Announce Type: new Abstract: Review of positive blood cultures for treatment advice and antimicrobial stewardship (AMS) requires clinicians to combine microbiology findings with longitudinal patient records and clinical guidance. Existing clinical LLM applications often address individual questions rather than the complete review workflow. We present AMSAgent, an end-to-end framework that adapts heterogeneous clinical data and supports blood-culture review through either task-level LLM Reasoning or tool-using Agentic Reasoning. Both modes follow a shared 24-task specificatio",
-   "ts": 1796274000,
-   "zh": "AMSAgent：血培养审核与抗菌药物管理端到端框架",
-   "brief": "论文提出AMSAgent，结合微生物结果、病历与临床指南，辅助血培养审核和抗菌药物管理。",
-   "why": "医疗AI落地案例，可作行业垂直应用参考。",
-   "score": 5
   }
  ]
 }
